@@ -22,7 +22,7 @@ IF YOU HIT A LIMIT
 -->
 
 **DEPTH STANDARD (applies to every study, no exceptions)**
-- At least 25 verified sources per study, and at least 40 for studies marked ★.
+- At least 40 verified sources for every study. The same standard applies to all 15.
 - Every required section written in full. No shortened, summary or "lite" versions.
 - If you are running low on output space, split the report across turns with `[CONTINUES]` rather than cutting depth.
 
@@ -77,23 +77,23 @@ Run the studies **one at a time**, in the order below.
 
 **ORDER** (by importance; dependencies respected):
 
-| Run | Study | ★ = at least 40 sources |
-|---|---|---|
-| 1 | 02 Life disruptions: incidence, psychology, recovery, decisions | ★ |
-| 2 | 14 Life milestones 16–35: inclusive atlas | ★ |
-| 3 | 13 Anxiety, uncertainty and overwhelm | ★ |
-| 4 | 15 Theoretical foundations: mind stack, evidence, boundaries | ★ |
-| 5 | 03 Target audience, habits and consumer behaviour | ★ |
-| 6 | 04 Competitor and alternatives analysis | |
-| 7 | 08 Regulation, clinical safety and app store policy | |
-| 8 | 01 Market sizing, trends and timing | |
-| 9 | 09 Design psychology, UX and design language | ★ |
-| 10 | 10 Tech, platform, infrastructure, security and AI | |
-| 11 | 05 Monetisation, pricing and ethical conversion | |
-| 12 | 06 STP, positioning, 7Ps, brand and naming | |
-| 13 | 07 Go-to-market, marketing and 12-month plan | |
-| 14 | 11 Data, analytics and outcome measurement | |
-| 15 | 12 Business operations, entity, finance and projections | |
+| Run | Study |
+|---|---|
+| 1 | 02 Life disruptions: incidence, psychology, recovery, decisions |
+| 2 | 14 Life milestones 16–35: inclusive atlas |
+| 3 | 13 Anxiety, uncertainty and overwhelm |
+| 4 | 15 Theoretical foundations: mind stack, evidence, boundaries |
+| 5 | 03 Target audience, habits and consumer behaviour |
+| 6 | 04 Competitor and alternatives analysis |
+| 7 | 08 Regulation, clinical safety and app store policy |
+| 8 | 01 Market sizing, trends and timing |
+| 9 | 09 Design psychology, UX and design language |
+| 10 | 10 Tech, platform, infrastructure, security and AI |
+| 11 | 05 Monetisation, pricing and ethical conversion |
+| 12 | 06 STP, positioning, 7Ps, brand and naming |
+| 13 | 07 Go-to-market, marketing and 12-month plan |
+| 14 | 11 Data, analytics and outcome measurement |
+| 15 | 12 Business operations, entity, finance and projections |
 
 **Start now with Run 1 (Study 02).**
 

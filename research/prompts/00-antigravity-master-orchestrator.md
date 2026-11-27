@@ -38,7 +38,8 @@ research/
 5. Save the source log as `research/sources/NN-sources.csv`.
 6. **Quality gate.** A study is done only when all of these hold:
    - every required section is present
-   - at least 25 cited sources (at least 40 for 02, 03, 09, 13, 14 and 15)
+   - at least 40 verified, cited sources (the same standard for every study)
+   - every required section written in full, never shortened
    - you have re-opened a random 20% of cited URLs and confirmed they say what you claimed
    - India, the US and Europe are each addressed, or the gap is explicitly stated
    - findings are broken down by identity, relationship, income and other groups where data exists (rule 13), and missing groups are named
