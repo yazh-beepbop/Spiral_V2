@@ -16,14 +16,15 @@ AI STUDIO
   5. If the chat slows down or hits a limit, open a NEW chat, paste this file again, and type:
      "Resume at study NN. Here are the JSON summaries of finished studies:" then paste those JSON blocks.
 
-SAVING QUOTA
-  - Change MODE below from FULL to LITE to use fewer sources and shorter reports.
-  - Studies are ordered by importance. If you run out of quota, the most important ones are already done.
+IF YOU HIT A LIMIT
+  - Studies are ordered by importance, so the most important ones finish first.
+  - Wait for your quota to reset, then resume (Antigravity: from HANDOVER.md; AI Studio: new chat, "Resume at study NN").
 -->
 
-**MODE: FULL**
-- FULL = at least 25 verified sources per study (40 for studies marked ★), complete sections.
-- LITE = at least 12 verified sources per study, each required section kept to its essentials, same headings and JSON.
+**DEPTH STANDARD (applies to every study, no exceptions)**
+- At least 25 verified sources per study, and at least 40 for studies marked ★.
+- Every required section written in full. No shortened, summary or "lite" versions.
+- If you are running low on output space, split the report across turns with `[CONTINUES]` rather than cutting depth.
 
 ---
 
@@ -76,7 +77,7 @@ Run the studies **one at a time**, in the order below.
 
 **ORDER** (by importance; dependencies respected):
 
-| Run | Study | ★ = 40 sources in FULL mode |
+| Run | Study | ★ = at least 40 sources |
 |---|---|---|
 | 1 | 02 Life disruptions: incidence, psychology, recovery, decisions | ★ |
 | 2 | 14 Life milestones 16–35: inclusive atlas | ★ |
