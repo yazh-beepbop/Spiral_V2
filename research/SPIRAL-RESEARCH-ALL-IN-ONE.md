@@ -174,7 +174,7 @@ Questions, examples and insights must never presume a partner's gender, family s
 ---
 
 ## PART D — OUTPUT FORMAT
-Use exactly these headings, so the 12 reports can be merged later.
+Use exactly these headings, so all reports can be merged later.
 
 # Study [NN] — [Title]
 Date · tool and model used · number of sources consulted · number verified

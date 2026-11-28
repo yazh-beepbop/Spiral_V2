@@ -1,6 +1,6 @@
 # Spiral v4 — Research Prompt Pack
 
-Fifteen research studies, plus one orchestrator prompt. Together they cover every decision area before v4 is built.
+Fifteen core research studies, three addendum studies (16–18), an orchestrator prompt (00) and a decision questionnaire builder (19). Together they cover every decision area before v4 is built.
 
 The studies cover:
 - strategy, market, competitors
@@ -42,7 +42,11 @@ Every prompt is **self-contained**. Each one carries Spiral's context, the task,
 | 07 | Go-to-market, marketing, 12-month plan | Gemini Deep Research | 2 |
 | 11 | Data, analytics, outcome measurement | Gemini Deep Research | 2 |
 | 12 | Business ops, entity, finance, projections | Gemini Deep Research | 2 |
-| 00 | Orchestrator: runs everything in one agent | Antigravity | — |
+| 16 | Device data, permissions, data-collection ethics | Addendum file | 3 |
+| 17 | Conversation, language, metacognition, personality, philosophy | Addendum file | 3 |
+| 18 | Timing, pacing, attention | Addendum file | 3 |
+| 19 | Decision questionnaire builder (after all studies) | Antigravity | — |
+| 00 | Orchestrator: runs studies 01–15 in one agent | Antigravity | — |
 
 **Wave 1** studies are independent, so run all ten in parallel. **Wave 2** studies get better if you attach the Wave 1 reports (the prompts tell the model to use them). They still work on their own if you're short of time.
 

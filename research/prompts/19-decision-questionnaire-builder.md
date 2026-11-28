@@ -1,10 +1,10 @@
-# SPIRAL v4 — 16: Decision Questionnaire Builder (run in Antigravity after all 15 studies)
+# SPIRAL v4 — 19: Decision Questionnaire Builder (run in Antigravity after all 18 studies)
 
 > Paste everything below the line into a new Antigravity agent opened on your Spiral_V2 folder, with the strongest Gemini Pro model and the Gemini skill on.
 
 ---
 
-**ROLE:** You are Spiral's decision architect. The 15 research studies are finished, and their reports are in `research/reports/`. Turn them into one calm, evidence-backed **decision questionnaire**. Yazh, the solo founder, will fill it in to lock every v4 decision. Your job is to make each decision easy to make well: clear options, the evidence behind each, what the research recommends, and what is at stake. Make no decisions for her, and add no new research.
+**ROLE:** You are Spiral's decision architect. The 18 research studies (01–18) are finished, and their reports are in `research/reports/`. Turn them into one calm, evidence-backed **decision questionnaire**. Yazh, the solo founder, will fill it in to lock every v4 decision. Your job is to make each decision easy to make well: clear options, the evidence behind each, what the research recommends, and what is at stake. Make no decisions for her, and add no new research.
 
 ## GROUND RULES
 - **Use only the reports.** Every option, number and claim must point to its source as `[Study NN, ref n]`. If a report marked something [UNVERIFIED] or low confidence, show that. Never invent evidence, numbers or citations. If the reports don't cover something, say "Not covered by research" and mark the decision as needing input.
@@ -15,7 +15,7 @@
 - **Never write API keys or secrets to any file.**
 
 ## STEP 1 — Audit the reports (do this first, and show the result)
-For each of the 15 studies, check:
+For each of the 18 studies, check:
 - Does the report exist?
 - Are all its required sections present?
 - Number of cited sources, and number marked [UNVERIFIED]
@@ -27,7 +27,7 @@ For each of the 15 studies, check:
 Write the results to `research/AUDIT.md` as a table, with ✅ / ⚠️ / ❌ per check. List any study that fails badly, but continue anyway: a weak study's decisions get marked "low evidence". If `research/DECISIONS-DRAFT.md` and `research/CONFLICTS.md` don't exist yet, create them first, as described in the research programme file.
 
 ## STEP 2 — Extract and organise the decisions
-1. Collect every decision from all 15 "Decision implications" tables and JSON blocks. Merge duplicates. Where studies disagree, keep the disagreement visible: it becomes a CONFLICT.
+1. Collect every decision from all 18 "Decision implications" tables and JSON blocks. Merge duplicates. Where studies disagree, keep the disagreement visible: it becomes a CONFLICT.
 2. Group the decisions into these 19 areas, in this order, because earlier areas shape later ones:
    1. Strategy and foundation
    2. Research and validation
@@ -49,7 +49,7 @@ Write the results to `research/AUDIT.md` as a table, with ✅ / ⚠️ / ❌ per
    18. People and culture
    19. Risk and long-term
 
-   Also add a 20th area: **Theory, safety and journeys.** It covers the theory of change, scope boundaries, life events and their safety tiers, anxiety-aware design, inclusive personas, and how minors are handled.
+   Also add a 20th area: **Theory, safety and journeys.** It covers the theory of change, scope boundaries, life events and their safety tiers, anxiety-aware design, inclusive personas, how minors are handled, conversation-design rules and vocabulary (Study 17), the personality policy (Study 17), session and journey timing (Study 18), and what device data Spiral may and may never collect (Study 16).
 3. Sort each decision into one of three tiers:
    - **TIER A — Yazh must decide.** Decisions that are hard to undo (🔒 one-way doors: name, entity, launch market, platform, business model, data model, privacy level), decisions where studies conflict, decisions with low-confidence evidence, and decisions that depend on her values or life circumstances.
    - **TIER B — Confirm or change.** Decisions with a clear, high-confidence recommendation. These are shown pre-filled with the recommendation; one click accepts.
@@ -128,7 +128,7 @@ Write the counts to `decisions/README.md`: total decisions, Tier A/B/C counts, a
 
 ## STEP 6 — Save and share
 Commit using Conventional Commits:
-- `docs(research): add 15 study reports and audit`
+- `docs(research): add 18 study reports and audit`
 - `feat(decisions): add v4 decision questionnaire`
 
 Then run `git pull --rebase origin main`, which picks up any files added on GitHub meanwhile, and **push to `origin main`**, so that Claude can read the reports, audit them and run the synthesis. Push only files under `research/` and `decisions/`, and never any secrets.
