@@ -15,6 +15,8 @@
 - **Never write API keys or secrets to any file.**
 
 ## STEP 1 — Audit the reports (do this first, and show the result)
+**Read `research/CLAUDE-AUDIT.md` first.** It is an independent audit of all 18 reports. Apply its corrections. Treat the claims it marks as unsupported or unverified as low evidence. Add a ⏱ "re-check before launch" badge to decisions that depend on prices, fees, model versions, legal dates or helplines. Put every legal, tax, clinical or trademark decision in Tier C. Your own audit below is an additional check, not a replacement for it.
+
 For each of the 18 studies, check:
 - Does the report exist?
 - Are all its required sections present?
