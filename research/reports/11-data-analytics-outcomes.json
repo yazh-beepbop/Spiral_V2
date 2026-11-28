@@ -1,0 +1,163 @@
+{
+  "study": "11",
+  "title": "Data, analytics and outcome measurement",
+  "decisions": [
+    {
+      "id": "11-D1",
+      "area": "North Star metric and anti-metric guardrails",
+      "recommendation": "Adopt Weekly Verified Clarity Completions (WVCC: 5-session completion + >=1 quote-anchored card marked Fits/Edited + >=1 user-written 'In your words' step + zero unresolved acute distress) as weekly operational North Star, validated monthly by 30-Day Enactment & Non-Regret Rate (30D-SAER >= 70%); classify time-in-app, DAU/MAU, sessions/day, and streaks as hard anti-metrics.",
+      "confidence": "high",
+      "refs": [1, 2, 3, 9, 12, 13, 45, 46],
+      "alternative": "Use raw Day-5 completions or 30-day email reply count alone as primary North Star.",
+      "would_change_if": "30-day follow-up achieved >75% unbiased response with <7-day feedback latency (impossible for a 30-day horizon)."
+    },
+    {
+      "id": "11-D2",
+      "area": "Zero-content server-side telemetry architecture",
+      "recommendation": "Enforce a compile-time TypeScript/Zod allowlist blocking all free text, PII, URL query strings, and raw IPs from analytics; emit >90% of the 36 object_action events server-side and ban invisible 1x1 email tracking pixels.",
+      "confidence": "high",
+      "refs": [17, 18, 29, 30, 31],
+      "alternative": "Deploy client-side JS autocapture SDKs and standard email open-tracking pixels.",
+      "would_change_if": "Never—EDPB Guidelines 2/2023 and FTC Health Breach Notification Rule enforcement make client leakage and pixels high-liability risks."
+    },
+    {
+      "id": "11-D3",
+      "area": "Privacy-first analytics tool selection",
+      "recommendation": "Standardise on PostHog EU Cloud (Frankfurt eu-central-1, $0/mo up to 1M events/mo and 1M flags/mo) via a first-party server proxy in cookieless_mode for C1 public pages (or MIT Umami) and 100% server-side posthog-node ingestion for consented C2 cohorts—hard-disabling Session Replay, Autocapture, and client IP storage; reject GA4.",
+      "confidence": "high",
+      "refs": [18, 19, 20, 21, 22, 23, 24, 29, 30, 33, 34, 35, 38],
+      "alternative": "Self-host PostHog Docker ($40-$120/mo VPS + high ops burden) or use Plausible-only (no 5-day funnels or A/B flags).",
+      "would_change_if": "Monthly events exceeded 5M-10M/mo or PostHog altered EU data-isolation terms."
+    },
+    {
+      "id": "11-D4",
+      "area": "Cross-jurisdictional analytics consent model",
+      "recommendation": "Run zero cookie banners on public pages using server-proxied 24h-hash C1 counters (CNIL/UK DUAA 2025/NL compliant), and place C2 pseudonymous journey analytics behind an explicit, non-blocking toggle on the Pre-Day-1 Consent Screen to satisfy India DPDP Sec. 6 (which lacks 'legitimate interest') and GDPR.",
+      "confidence": "high",
+      "refs": [14, 18, 20, 23, 24, 25, 26, 27],
+      "alternative": "Show GDPR cookie pop-ups on landing pages or rely on 'legitimate interest' for user-level analytics in India.",
+      "would_change_if": "German DPAs required banners even for server-only zero-storage route counters (suppress C1 in DE if so)."
+    },
+    {
+      "id": "11-D5",
+      "area": "Two-track non-clinical outcome measurement",
+      "recommendation": "Deploy a <20s proprietary in-app Micro-Pulse (Track A: pre-D1/post-D5 1-7 Clarity Anchor + card Fits/Edit/Remove + 3-tap Day +30 enactment & <2% harm check; $0 fees, 0 SaMD risk) paired with periodic N=150-300 Research Validation Cohorts (Track B: SURE-4/DCS-10 + SRIS-Insight 8-item with OHRI/author clearance); reject in-app SWEMWBS (£90-£6,000+/yr fee + 14d recall mismatch), MLQ (commercial ban), and GAD-7/PHQ-4 (Class IIa SaMD).",
+      "confidence": "high",
+      "refs": [39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 55, 56],
+      "alternative": "Embed 7-item SWEMWBS or 16-item DCS into every user's commercial onboarding and Day 5 flow.",
+      "would_change_if": "OHRI granted a $0 commercial license for SURE-4 AND split tests proved <2% Day 1 onboarding drop-off."
+    },
+    {
+      "id": "11-D6",
+      "area": "Experimentation ethics and small-sample statistics",
+      "recommendation": "Enforce a Green/Amber/Red experimentation policy banning tests on safety classifiers, crisis resources, distress paywalls, AI concealment, or emotional valence; run max 1 50/50 test per stage targeting >=5-10 pp lifts using PostHog Bayesian (>=95% prob to beat, <0.25% loss) plus mSPRT sequential harm stops and zero permanent holdouts.",
+      "confidence": "high",
+      "refs": [3, 57, 58, 59, 60, 61, 77],
+      "alternative": "Use fixed-horizon frequentist t-tests or maintain permanent 5% unimproved holdouts.",
+      "would_change_if": "Monthly starters surpassed 50,000, enabling CUPED variance-reduced sequential tests on smaller 1.5-2 pp lifts."
+    },
+    {
+      "id": "11-D7",
+      "area": "Zero-decryption safety and AI quality monitoring",
+      "recommendation": "Measure safety Recall (>=99.0%) and IndiBias/WinoQueer false-positive parity (<2%) on n>=600 synthetic adversarial probes/release (<=0.5% Clopper-Pearson upper bound) + consented DC-11 snippets without decrypting private journals; enforce 0.00% exposed lexical/length violations via synchronous lints and quarterly EvalGen human calibration (Krippendorff alpha >= 0.80).",
+      "confidence": "high",
+      "refs": [62, 63, 64, 65, 66, 67, 68, 69],
+      "alternative": "Sample and decrypt 1% of live production user reflections for manual QA.",
+      "would_change_if": "Never—routine decryption of unconsented reflections breaches Spiral's privacy architecture and GDPR Art. 9."
+    },
+    {
+      "id": "11-D8",
+      "area": "Dashboard cadence and data warehouse deferral",
+      "recommendation": "Operate 4 lean views (24/7 zero-touch watchdog, 30m weekly pulse, 90m monthly clinical/outcome review, 2h quarterly board) on Postgres 16 Materialized Views + PostHog ClickHouse + local MIT DuckDB ($0/mo), deferring Google BigQuery (10 GiB / 1 TiB free tier) past 100,000 journeys and skipping MotherDuck's $250/mo tier.",
+      "confidence": "high",
+      "refs": [33, 69, 70],
+      "alternative": "Deploy BigQuery + ETL or MotherDuck Business ($250/mo) in Phase 1.",
+      "would_change_if": "Early institutional B2B contracts required cross-system billing/voucher warehouse joins before 100,000 journeys."
+    },
+    {
+      "id": "11-D9",
+      "area": "Zero-knowledge Vault, 90-day TTL, and k-anonymity governance",
+      "recommendation": "Block founder IAM decryption of DC-03 reflections; auto-shred (NIST SP 800-88) reflections 90 days post-Day-5 unless Lifetime Memory is opted in (<60s on user delete or <18 cue); require unbundled revocable consent + 3-stage generalisation for DC-11 eval snippets; enforce k>=15 internal, k>=30 public, and k>=50 B2B cell suppression.",
+      "confidence": "high",
+      "refs": [14, 26, 28, 71, 72, 73, 74, 75, 76],
+      "alternative": "Retain reflections indefinitely or rely on regex/Presidio PII scrubbing alone to treat user text as anonymous.",
+      "would_change_if": "Never on regex-only anonymisation (ICLR 2024 evidence proves LLMs re-identify free text from contextual style)."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Real-world unguided mental health app retention at Day 15 and Day 30", "market": "global", "value": "3.9% (D15) / 3.3% (D30)", "range": "93 Android apps; 4.0% median daily open rate", "year": "2019", "type": "reported", "ref": 4},
+    {"metric": "Smartphone mental health RCT dropout with vs without reminders", "market": "global", "value": "17.7% with reminders vs 32.4% without", "range": "k=70 RCTs; 24.1% raw / 35.5%-47.8% adjusted attrition", "year": "2020", "type": "reported", "ref": 5},
+    {"metric": "Median participant survival across 100,000 remote digital health participants", "market": "US", "value": "5.5 days", "range": "N=100,000 across 8 smartphone studies; >50% drop-off after Day 1", "year": "2020", "type": "reported", "ref": 6},
+    {"metric": "Target Spiral Day 1 to Day 5 journey completion rate (Base Case)", "market": "global", "value": "26%-34% IN | 27%-35% US | 29%-37% EU+UK", "range": "14%-21% Conservative to 40%-52% Optimistic; >=50%-62% D1->D2 return", "year": "2026", "type": "estimated", "ref": 5},
+    {"metric": "Swedish IMY GDPR administrative fine against Tele2 for Google Analytics", "market": "EU", "value": "SEK 12,000,000 (~€1.0M)", "range": "CDON fined SEK 300,000 alongside cessation orders (June/July 2023)", "year": "2023", "type": "reported", "ref": 21},
+    {"metric": "Maximum UK PECR fine aligned by Data (Use and Access) Act 2025 alongside first-party analytics exemption", "market": "UK", "value": "£17,500,000 or 4% global turnover", "range": "First-party aggregate statistical analytics exempt with clear notice + opt-out", "year": "2025", "type": "reported", "ref": 23},
+    {"metric": "FTC Health Breach Notification Rule & § 5 civil settlements over health analytics/ad SDKs", "market": "US", "value": "$1.5M GoodRx | $7.8M BetterHelp | $2.5M Monument | >$7M Cerebral", "range": "Enforced Feb 2023 - July 2024 HBNR expansion", "year": "2023-2024", "type": "reported", "ref": 30},
+    {"metric": "PostHog EU Cloud monthly free-tier event and feature-flag allowances", "market": "EU", "value": "1,000,000 events/mo + 1,000,000 flag requests/mo ($0)", "range": "Covers ~35,000-40,000 monthly journeys; ~$0.00005/event above free tier", "year": "2026", "type": "reported", "ref": 33},
+    {"metric": "Cochrane Patient Decision Aid meta-analytic reduction in Decisional Conflict (Uninformed & Unclear Values)", "market": "global", "value": "MD -10.02 (Uninformed) / MD -7.86 (Unclear Values)", "range": "k=209 RCTs, N=107,698; 0-100 scale", "year": "2024", "type": "reported", "ref": 44},
+    {"metric": "Hindi Meaning in Life Questionnaire (MLQ-H) internal consistency in India", "market": "IN", "value": "alpha = 0.81 (Presence) / 0.78 (Search)", "range": "Validated across urban and rural North Indian cohorts", "year": "2016", "type": "reported", "ref": 50},
+    {"metric": "University of Warwick commercial annual licence fees for WEMWBS / SWEMWBS", "market": "UK", "value": "£90 (<=30) | £1,200 (<=1k) | £3,750 (<=10k) | £6,000 (<=30k)", "range": "Annual recurring GBP fee; custom quote >30,000 commercial users", "year": "2025", "type": "reported", "ref": 52},
+    {"metric": "Meta-analytic correlation of single-item measures with multi-item construct scales", "market": "global", "value": "r = 0.63 uncorrected (rho = 0.67-0.72 corrected)", "range": "k=28 correlations, N=7,682", "year": "1997", "type": "reported", "ref": 56},
+    {"metric": "Sample size required to detect +2 pp vs +10 pp conversion lift (80% power, alpha=0.05)", "market": "global", "value": "3,842 completers/arm (+2 pp) vs 388 starters/arm (+10 pp)", "range": "~25,600 vs ~776 Day-1 starters (@ 30% D5 completion)", "year": "2026", "type": "estimated", "ref": 3},
+    {"metric": "Minimum zero-miss adversarial safety sample for <=0.5% 95% Clopper-Pearson upper risk bound", "market": "global", "value": "n = 600 probes (Rule of Three: 3/600 = 0.50%)", "range": "vs 3.0% upper risk bound at n=100", "year": "1983-2026", "type": "estimated", "ref": 63},
+    {"metric": "Estimated 5-day LLM token cost per completed Spiral journey (Gemini 2.5 Flash + 2.5 Pro synthesis)", "market": "global", "value": "$0.018-$0.042 (₹1.55-₹3.60)", "range": "With context caching ($0.03/1M Flash cached; $1.25/$10 Pro synthesis); hard cap $0.12", "year": "2026", "type": "estimated", "ref": 69},
+    {"metric": "Google BigQuery monthly free-tier storage and query allowances vs MotherDuck paid tier jump", "market": "global", "value": "10 GiB storage + 1 TiB query/mo ($0 BigQuery) vs $250/mo (MotherDuck Business)", "range": "$6.25/TiB BigQuery beyond 1 TiB; standalone DuckDB MIT $0", "year": "2026", "type": "reported", "ref": 69},
+    {"metric": "Default raw reflection retention TTL (Lifetime Memory OFF) and minimum k-anonymity cell sizes", "market": "global", "value": "90 days TTL | k>=15 internal | k>=30 public | k>=50 B2B", "range": "<60s NIST SP 800-88 crypto-shredding on 1-click delete or <18 minor cue", "year": "2026", "type": "estimated", "ref": 75}
+  ],
+  "assumptions_to_test": [
+    "Spiral's proprietary single-item 1-7 Clarity Anchor achieves |r| >= 0.62 convergent validity with the 10-item Decisional Conflict Scale (DCS) and SURE-4 across N=60-150 Indian and Western beta users.",
+    "Plain-language Pre-Day-1 C2 analytics consent copy ('Counts and timings only—never your words') sustains >=85% Session 1 starts and >=70% voluntary opt-in across India (DPDP) and EU (GDPR).",
+    "Quote-anchored Day 5 cards with Fits / Edit / Remove controls earn >=2x higher Fits endorsement than blinded Barnum decoy cards, validating WVCC against gullibility gaming.",
+    "A zero-content 3-tap Day +30 WhatsApp (India) and Email (US/EU) check-in achieves >=22% (IN) and >=14% (US/EU) response with 100% shared-phone safety comfort and <2% 'Made things harder' reports.",
+    "An unbundled, unchecked-by-default Day-5 Golden-Set snippet donation link achieves >=4% voluntary opt-in on Green/Low-Amber journeys with zero privacy complaints.",
+    "Synchronous server-side post-generation lexical and word-count lints maintain mobile 4G turn latency at p95 < 3.8s while blocking 100% of clinical, advice, and >40-word outputs."
+  ],
+  "risks": [
+    {
+      "risk": "Accidental telemetry or exception-log leakage of reflection text, URL milestone slugs, or crisis states into third-party logs (FTC HBNR / WA MHMDA / ₹250 Cr DPDP exposure).",
+      "severity": "critical",
+      "mitigation": "Enforce compile-time closed-enum TypeScript allowlists on emitTelemetry(), strip request bodies at ingress logging, ban client DOM/replay/autocapture SDKs, and ban 1x1 email pixels."
+    },
+    {
+      "risk": "Contextual re-identification of 'scrubbed' free-text user stories by frontier LLMs (Staab et al., ICLR 2024), exposing closeted LGBTQ+, IPV, or Tier-2 users.",
+      "severity": "critical",
+      "mitigation": "Deny founder IAM decryption access to DC-03 reflections, use 99% synthetic/paid research eval sets, gate DC-11 behind unbundled revocable consent (Green/Low-Amber only), and apply 3-stage NER + contextual generalisation + human scrub."
+    },
+    {
+      "risk": "False confidence from small-sample zero-miss safety checks (3/n trap) missing veiled Hinglish, izzat, or queer suicidality at midnight.",
+      "severity": "critical",
+      "mitigation": "Require n>=600 stratified multilingual adversarial safety probes per release (<=0.5% Clopper-Pearson upper miss bound) plus 100% fail-closed timeout routing."
+    },
+    {
+      "risk": "Goodhart/Barnum corruption of WVCC if prompt tuning chases 100% unedited 'Fits' clicks via sycophantic flattery.",
+      "severity": "high",
+      "mitigation": "Treat >92% unedited 'Fits' as a Barnum anomaly alert, require verbatim quote anchoring, and validate weekly WVCC against monthly Day +30 enactment and <2% harm guardrails."
+    },
+    {
+      "risk": "Commercial copyright infringement (Warwick £90-£6,000+/yr SWEMWBS fees; Steger MLQ ban) or EU Class IIa SaMD escalation (GAD-7/PHQ-4).",
+      "severity": "high",
+      "mitigation": "Use proprietary single-item Clarity/Steadiness anchors in production (Track A) and secure written OHRI/author clearance for periodic Track B validation cohorts; hard-ban clinical scales."
+    },
+    {
+      "risk": "Outbound Day +30 or Anniversary reminders outing Indian women on shared household phones (65% lack personal smartphones).",
+      "severity": "high",
+      "mitigation": "Make follow-up pings strictly opt-in, 100% content-free, App-PIN gated, and permanently disabled on Red/flagged journeys and Silent Bookmark Mode."
+    },
+    {
+      "risk": "Peeking false positives and underpowered A/B tests at solo-founder bootstrap traffic (<5,000 starters/mo).",
+      "severity": "medium",
+      "mitigation": "Run max 1 50/50 experiment per stage targeting >=5-10 pp lifts using PostHog Bayesian Expected Loss <0.25% + mSPRT sequential harm stops."
+    },
+    {
+      "risk": "LLM-as-a-Judge verbosity and Western cultural bias drifting Bridge quality scores.",
+      "severity": "medium",
+      "mitigation": "Enforce word-count and lexical bans in deterministic code, use cross-family LLM judges, and calibrate quarterly against human + Indian RCI Clinical Advisor ratings (alpha >= 0.80)."
+    }
+  ],
+  "open_questions": [
+    "What psychometric norms and convergent correlations emerge for SURE-4 and Spiral's 1-7 Clarity Anchor across Tier-2 Indian Hinglish/Tanglish, hijra/kinnar, and rural Dalit/Adivasi first-gen cohorts?",
+    "What technical API specifications will India's Data Protection Board publish for Consent Manager integration ahead of the May 13, 2027 full DPDP compliance deadline?",
+    "Will German state DPAs accept server-proxied 24h-hash route counters without banners under TDDDG § 25, or require dropping User-Agent hashing for German IP ranges?",
+    "What direction and magnitude of non-response bias appear between Day +30 WhatsApp quick-replies in India and email check-ins in the US/EU?",
+    "Does OHRI require a commercial fee if aggregate SURE-4 research validation outcomes are later cited in Phase 7 B2B sponsor materials?"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "study": "04",
+  "title": "Competitor and alternatives analysis",
+  "decisions": [
+    {
+      "id": "04-D1",
+      "area": "Core category and anti-substitute positioning",
+      "recommendation": "Position Spiral explicitly in the first 60 seconds as the finite anti-chatbot and anti-prediction self-inquiry tool: zero generic advice, zero sycophantic agreeing, zero 24/7 chat persona, zero astrological prediction—5 overnight-spaced sessions to hear your own answer, then it ends.",
+      "confidence": "high",
+      "refs": [8, 10, 11, 12, 22, 58, 59, 70],
+      "alternative": "Position generically as an 'AI mental wellness journal' or 'AI life coach'.",
+      "would_change_if": "Live split-testing showed generic 'AI wellness journal' copy outperforms anti-chatbot positioning on Day 1 completion and Day 5 trust."
+    },
+    {
+      "id": "04-D2",
+      "area": "Non-clinical and anti-companion statutory firewall",
+      "recommendation": "Enforce a strict statutory boundary: never administer PHQ-9/GAD-7, ban 'therapy/counselling/treatment/IFS' claims (satisfying Illinois WOPR, Nevada AB 406, and German Heilkunde rules), avoid anthropomorphised avatars, and display clear AI non-human disclosures (satisfying CA SB 243, NY Art. 47, and EU AI Act Art. 50).",
+      "confidence": "high",
+      "refs": [7, 31, 32, 33, 34, 35, 36, 39, 64],
+      "alternative": "Market Spiral as 'AI designed for therapy' like Ash or Sonia, or embed PHQ-4 clinical triage.",
+      "would_change_if": "Spiral raised $20M+ explicitly to pursue FDA SaMD / CE Class IIa / BfArM DiGA clearance with licensed human clinical oversight."
+    },
+    {
+      "id": "04-D3",
+      "area": "Regional pricing and local payment rails",
+      "recommendation": "Retain one-time anti-subscription pricing; lower India standard keepsake price from ₹499 to ₹299 (with ₹149-₹199 student/aspirant toggle) via 1-tap UPI QR/Intent to sit below ₹399/mo ChatGPT Go and Google AI Plus; price Western markets at $19 US, £15 UK, and €19 EU via Apple/Google Pay, iDEAL/Wero (NL), and PayPal (DE).",
+      "confidence": "high",
+      "refs": [21, 24, 25, 49, 56, 57, 59, 70, 72],
+      "alternative": "Keep Part A's flat ₹499 price in India or adopt a $9.99/mo recurring subscription.",
+      "would_change_if": "Live UPI checkout split-tests across >=1,000 Indian Day 5 completers proved ₹499 beats ₹299 on net revenue without lowering referrals."
+    },
+    {
+      "id": "04-D4",
+      "area": "Free vs paid Day 5 boundary",
+      "recommendation": "Remove the 'final hardest question' from the paid tier so the free 5-day journey delivers 100% cognitive and emotional closure; monetise strictly artifact permanence and visual synthesis (Visual Journey Map, ranked Keepsake PDF, content-free silhouette, gifting, and Archive).",
+      "confidence": "high",
+      "refs": [6, 21, 40, 42, 56, 65],
+      "alternative": "Gate a 'final hardest question' or partial synthesis behind the Day 5 paywall as sketched in Part A.",
+      "would_change_if": "User ethics testing proved gated curiosity questions cause zero anxious distress or Truity-style bait-and-switch resentment."
+    },
+    {
+      "id": "04-D5",
+      "area": "Multi-milestone architecture vs single-event churn",
+      "recommendation": "Launch Wave 1 MVP strictly on Green/Low-Amber milestones (career fog, milestone birthdays, positive role leaps, first-gen transitions, exam crossroads) and expand across 18 life milestones with opt-in cross-journey memory so users return across life chapters rather than churning permanently like Mend.",
+      "confidence": "high",
+      "refs": [5, 39, 50, 60, 61, 65],
+      "alternative": "Launch a narrow single-event app (e.g., breakup-only) or open Red bereavement/diagnosis at unvalidated MVP.",
+      "would_change_if": "External clinical safety validation for Red tiers was completed pre-MVP or Spiral pivoted to single-vertical B2B outplacement."
+    },
+    {
+      "id": "04-D6",
+      "area": "Privacy-as-a-moat and age-gate architecture",
+      "recommendation": "Architect v4 to pass Mozilla Privacy Not Included without warnings: zero third-party ad/analytics pixels (FTC BetterHelp/Cerebral rule), zero LLM training on user text, neutral pre-text 18+ birth-month/year session-locked gate + minor-cue purge (Garante Replika rule), 1-click hard delete, and shared-phone Quick-Exit + App-PIN.",
+      "confidence": "high",
+      "refs": [19, 20, 27, 28, 30, 37, 49],
+      "alternative": "Embed Meta/Google ad-conversion pixels on onboarding and rely on passive '18+' terms of service.",
+      "would_change_if": "Never on third-party ad-pixel sharing of sensitive reflection data (hard regulatory and ethical boundary)."
+    },
+    {
+      "id": "04-D7",
+      "area": "80% human-authored protocol and anti-drift output lints",
+      "recommendation": "Keep 60% core + 20% entry-point prompts human-authored, and guard the 20% adaptive AI slot and <40w Bridge with automated post-generation lints blocking imperative advice, clinical/IFS labels, sycophantic flattery, and medical/diet/legal directives (NEDA Tessa rule).",
+      "confidence": "high",
+      "refs": [8, 11, 12, 38],
+      "alternative": "Allow unconstrained multi-turn LLM generation from a single system prompt.",
+      "would_change_if": "Adversarial red-teaming across 10,000 turns showed zero advice drift or sycophancy from raw frontier models."
+    },
+    {
+      "id": "04-D8",
+      "area": "Platform and LLM supplier independence",
+      "recommendation": "Launch Web/PWA-first (avoiding 15%-30% app-store IAP commissions while reaching >93% Android India plus iOS/desktop globally with 1-tap UPI/iDEAL) backed by a model-agnostic LLM router keeping 5-day compute below $0.05.",
+      "confidence": "high",
+      "refs": [21, 25, 45, 70, 71, 72],
+      "alternative": "Build iOS-native first or lock backend exclusively to one vendor's assistant API.",
+      "would_change_if": "Live pilot telemetry showed Web/PWA + WhatsApp/push Day-2 return trails native apps by >35%."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "AI conversational agent RCT reduction in depressive symptoms (Hedges' g)", "market": "global", "value": "0.64", "range": "95% CI 0.17-1.12 (k=15 RCTs; anxiety g=0.65 NS)", "year": "2023", "type": "reported", "ref": 1},
+    {"metric": "Dartmouth Therabot generative AI RCT effect sizes (MDD and GAD, with human safety staff)", "market": "US", "value": "d=0.85-0.90 (MDD) / d=0.79-0.84 (GAD)", "range": "N=210 4-week waitlist RCT", "year": "2025", "type": "reported", "ref": 7},
+    {"metric": "Real-world unguided mental health app retention at Day 15 and Day 30", "market": "global", "value": "3.9% (D15) / 3.3% (D30)", "range": "93 Android mental health apps", "year": "2019", "type": "reported", "ref": 5},
+    {"metric": "User reviews qualitatively mined across 10 mental health chatbot apps", "market": "global", "value": "6245 reviews", "range": "3,621 Google Play + 2,624 Apple App Store", "year": "2023", "type": "reported", "ref": 6},
+    {"metric": "Mental health apps and romantic AI chatbots failing Mozilla Privacy Not Included audits", "market": "global", "value": "59% MH apps (19/32) / 100% AI companions (11/11)", "range": "28/32 MH apps in 2022; 11/11 companions in 2024", "year": "2023-2024", "type": "reported", "ref": 19},
+    {"metric": "Day 60 subscription Revenue Per Install (India/SEA vs North America)", "market": "IN", "value": "$0.11 (IN/SEA) vs $0.55 (North America)", "range": "5x monetisation gap; Health & Fitness global median $0.66", "year": "2025", "type": "reported", "ref": 21},
+    {"metric": "Share of tracked generative AI use cases in Personal & Professional Support", "market": "global", "value": "30%", "range": "Up from 17% in 2024; #1 Therapy/companionship, #2 Organize life, #3 Find purpose", "year": "2025", "type": "reported", "ref": 22},
+    {"metric": "Astrotalk FY25 annual operating revenue and Play Store scale", "market": "IN", "value": "₹1,176 crore (~$140M)", "range": "~₹250 Cr net profit; 100M+ downloads; avg ~₹200 per 10-min chat", "year": "2025", "type": "reported", "ref": 59},
+    {"metric": "Slingshot AI (Ash) venture capital raised vs Woebot Health B2C shutdown capital", "market": "US", "value": "$93M (Ash active) / ~$123.5M (Woebot B2C shut down June 2025)", "range": "Youper also shut down Sept 30, 2026", "year": "2025-2026", "type": "reported", "ref": 48},
+    {"metric": "Empathy bereavement platform cumulative equity funding", "market": "US", "value": "$162 million", "range": "$47M Series B (2024) + $72M Series C (2025)", "year": "2025", "type": "reported", "ref": 60},
+    {"metric": "Entry monthly frontier AI subscription price in India (ChatGPT Go & Google AI Plus)", "market": "IN", "value": "₹399/month", "range": "vs ₹1,950-₹2,399/mo for ChatGPT Plus / Claude Pro / Gemini AI Pro", "year": "2025-2026", "type": "reported", "ref": 70},
+    {"metric": "Rosebud and Headspace (with Ebb) annual consumer subscription prices", "market": "US", "value": "$107.99/yr (Rosebud) / $69.99/yr (Headspace)", "range": "Headspace £59.99/yr UK, €69.99/yr EU, ₹1,499/yr IN", "year": "2026", "type": "reported", "ref": 40},
+    {"metric": "Gallup CliftonStrengths and 16Personalities one-time report prices", "market": "US", "value": "$24.99-$59.99 (CliftonStrengths) / $29.00 (16Personalities Career)", "range": "Truity full report $19-$29", "year": "2026", "type": "reported", "ref": 57},
+    {"metric": "German statutory GKV negotiated reimbursement for 90-day BfArM mental health DiGAs", "market": "DE", "value": "€217.18-€241.25", "range": "€0 out-of-pocket patient copay for HelloBetter / Selfapy with Rx", "year": "2026", "type": "reported", "ref": 64},
+    {"metric": "Private out-of-pocket 1-hour therapy session benchmarks across target markets", "market": "global", "value": "IN ₹1,000-₹3,000 | US $120-$250+ | UK £60-£120 | DE/NL €90-€150", "range": "BetterHelp $280-$400/mo US, £180-£280/mo UK, €200-€280/mo EU", "year": "2025-2026", "type": "reported", "ref": 75},
+    {"metric": "Major regulatory fines and settlements on mental health and AI companion apps", "market": "global", "value": "$7.8M BetterHelp (FTC) | >$7M Cerebral (FTC/DOJ) | €5M Replika (Garante)", "range": "Plus $10K-$15K/violation state AI therapy penalties in IL/NV", "year": "2023-2025", "type": "reported", "ref": 27},
+    {"metric": "Engineering time required for a funded competitor to clone Spiral's UI and timer skeleton", "market": "global", "value": "2-4 weeks", "range": "$15K-$30K for UI/timer vs 6-9 months for 45k cultural/safety corpus", "year": "2026", "type": "estimated", "ref": 40}
+  ],
+  "assumptions_to_test": [
+    "In a blinded crossover trial (N=40), >=70% of adults at an active life crossroads rate Spiral Day 1 superior to free ChatGPT on surfacing blind spots without generic advice, and >=55% return next morning.",
+    "Anti-chatbot and anti-astrology positioning converts Indian Metro and Tier-2 search/social visitors into Day 1 completions at >=25% with >=30% Day 1 to Day 5 completion via opt-in WhatsApp reminders.",
+    "Pricing the optional Day 5 keepsake at ₹299 in India (₹149 student) and $19 / £15 / €19 in Western markets achieves >=5%-15% conversion among Day 5 completers after removing the gated 'final hardest question'.",
+    "Verbatim-anchored modular Day 5 cards with 'Fits / Edit / Remove' controls earn >=2x endorsement over polished Barnum decoy paragraphs.",
+    "At least 80% of interviewed licensed therapists and career coaches across IN, UK, NL, DE, and US endorse Spiral as a safe, non-competing pre-session or waitlist self-inquiry tool.",
+    "Zero-PII shareable Day 5 Journey Silhouettes and 'Gift a Keepsake' links drive >=12% peer forwarding/sharing among completers."
+  ],
+  "risks": [
+    {
+      "risk": "Missed veiled or culturally coded suicidality arriving at midnight, creating severe human harm and product-liability exposure (Garcia v. Character Technologies / CA SB 243 precedent).",
+      "severity": "critical",
+      "mitigation": "Restrict Wave 1 to Green/Low-Amber journeys, enforce acute-shock onboarding deferral gates, run multilingual pre-AI safety classifiers before every LLM step, route acute flags to 14416/988/111/113/116 117 with a 72-hour lock, and suppress all paywalls in distress."
+    },
+    {
+      "risk": "Regulatory enforcement under US state unlicensed AI-therapy bans (Illinois WOPR Act, Nevada AB 406) or EU/German medical-device laws if copy or prompts drift into clinical treatment.",
+      "severity": "critical",
+      "mitigation": "Never administer PHQ-9/GAD-7, hard-ban clinical/therapy/IFS vocabulary in copy and prompts, enforce post-generation output lints, and display explicit AI non-human and non-therapy disclosures."
+    },
+    {
+      "risk": "Privacy betrayal via third-party ad trackers (FTC BetterHelp/Cerebral precedent) or shared-phone household outing in India.",
+      "severity": "critical",
+      "mitigation": "Ban all third-party ad/retargeting pixels across web and app, enforce zero LLM model training, ship 1-tap Quick-Exit, App-PIN, zero-content reminders, neutral billing descriptors, and 1-click deletion."
+    },
+    {
+      "risk": "Free-ChatGPT cannibalisation if Day 1 feels indistinguishable from ad-hoc chatbot prompting.",
+      "severity": "high",
+      "mitigation": "Lead with sharp <28-word human-authored Socratic questions, refuse listicle advice, deliver a memorable <40-word Bridge, and enforce local overnight morning rollover."
+    },
+    {
+      "risk": "Under-18 age-gate bypass triggering GDPR/DPDP/CA SB 243 penalties (Italian Garante €5M Replika precedent).",
+      "severity": "high",
+      "mitigation": "Implement a neutral pre-text birth month/year gate with session-locked <18 blocking plus conversational minor-cue detection that purges data and routes warmly to youth helplines without parental-outing emails."
+    },
+    {
+      "risk": "Algorithmic cultural and structural gaslighting misreading Indian filial commitment as codependency or caste/racism/visa barriers as personal self-doubt.",
+      "severity": "high",
+      "mitigation": "Use secular three-way commitment sorting (stand behind / renegotiate / set down), embed structural-constraint validation invariants, and gate releases on 45,000 stratified synthetic journeys + 1,200 Golden Set."
+    },
+    {
+      "risk": "Single-episode post-Day-5 graduation limiting LTV (the Mend breakup-app shutdown trap).",
+      "severity": "medium",
+      "mitigation": "Keep fixed cloud burn <$200/mo and variable 5-day LLM cost <$0.05, span 18 adult milestones with opt-in lifetime memory, and add Phase-2 zero-telemetry B2B2C transition vouchers."
+    }
+  ],
+  "open_questions": [
+    "What are the true audited B2C conversion, retention, and CAC-to-LTV benchmarks inside private Indian mental-wellness platforms (Amaha, MindPeers, Evolve) beyond regional RevenueCat aggregates?",
+    "What prospective effect sizes on Decisional Conflict (DCS) and Self-Concept Clarity (SCCS) emerge from a 5-day overnight-spaced non-advising AI inquiry vs free ChatGPT or static workbooks?",
+    "How do young adults in non-Hindi Indian linguistic regions (Tamil, Malayalam, Kannada, Bengali, Marathi) and rural/marginalised caste and hijra/kinnar communities evaluate AI-guided self-inquiry?",
+    "How will US state Attorneys General (IL, NV, NY, CA) and EU AI Act national authorities interpret boundaries between AI companions, AI therapy, and structured non-persona self-reflection in 2026-2027?"
+  ]
+}

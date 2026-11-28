@@ -1,0 +1,137 @@
+{
+  "study": "13",
+  "title": "Anxiety, uncertainty and overwhelm",
+  "decisions": [
+    {
+      "id": "13-D1",
+      "area": "Clinical screening boundary (GAD-7 and PHQ-4)",
+      "recommendation": "Never administer or calculate GAD-7, PHQ-4, or any diagnostic psychiatric scale; use plain-language subjective bandwidth check-ins paired with multilingual pre-AI safety routing.",
+      "confidence": "high",
+      "refs": [24, 61, 96, 97, 98, 99, 100],
+      "alternative": "Embed PHQ-4 or GAD-7 at onboarding to triage anxious users quantitatively.",
+      "would_change_if": "Spiral intentionally pivoted to become a regulated Class IIa SaMD digital therapeutic with Notified Body and FDA clearance and culturally normed LMIC cutoffs."
+    },
+    {
+      "id": "13-D2",
+      "area": "Handling of 'I don't know' across safety tiers",
+      "recommendation": "Replace Part A's multi-turn Green persistence with a 4-way signal protocol: cap Green and Low-Amber re-angles at 1 concrete situational or binary-elimination micro-step with a 1-tap skip, and set re-angles to 0 in Red and Concern modes.",
+      "confidence": "high",
+      "refs": [53, 59, 87, 88, 89],
+      "alternative": "Apply persistent multi-turn probing across all Green journeys assuming avoidance.",
+      "would_change_if": "Blinded pilot studies with anxious and autistic/ADHD cohorts showed multi-turn probing improves clarity without increasing shame or drop-out."
+    },
+    {
+      "id": "13-D3",
+      "area": "Questioning syntax and anti-reassurance architecture",
+      "recommendation": "Preserve non-chat, zero-advice, 1-session-per-day bounds to block OCD, health-anxiety, and attachment reassurance loops; constrain adaptive AI questions to <28-word concrete 'How/What/Which' prompts, Day 3 controllability splits, and values-before-options sequencing while banning unguided venting and standalone scheduled worry time.",
+      "confidence": "high",
+      "refs": [46, 49, 59, 64, 66, 68, 70, 72, 73, 74, 76, 77],
+      "alternative": "Allow open-ended conversational follow-up chat or abstract 'Why do you feel this way?' exploratory prompts.",
+      "would_change_if": "Controlled trials demonstrated unconstrained LLM back-and-forth reduces rather than reinforces compulsive reassurance-seeking in high-IU users."
+    },
+    {
+      "id": "13-D4",
+      "area": "In-the-moment calming ('Settle' affordance)",
+      "recommendation": "Offer an optional, skip-first, 45-75s dual-mode Settle button pairing (a) 3 gentle unforced slow sighs (zero breath-holding) with (b) a 20s eyes-open external room anchor for asthma, panic, or relaxation-induced anxiety safety, alongside implicit somatic/affect chip labelling.",
+      "confidence": "high",
+      "refs": [78, 79, 80, 81, 82, 83, 84, 85, 86],
+      "alternative": "Mandate a 3-minute guided breathwork or body-scan exercise before sessions, or omit calming aids altogether.",
+      "would_change_if": "Large RCTs showed mandatory breath-holding or eyes-closed relaxation produces zero relaxation-induced anxiety or respiratory discomfort in anxious cohorts."
+    },
+    {
+      "id": "13-D5",
+      "area": "Gap timer, nocturnal Bridges, notifications, and paywall audit",
+      "recommendation": "Replace ticking 10-hour clocks with static local-overnight rollover ('Opens tomorrow morning'); switch post-20:00 or high-worry sessions to containment Bridges plus cognitive parking; make reminders opt-in, user-timed, and zero-content; remove 'final hardest question' from the paid tier; and disable content-bearing Anniversary emails.",
+      "confidence": "high",
+      "refs": [45, 46, 48, 54, 90, 91, 92, 93, 94, 95],
+      "alternative": "Keep ticking 10-hour clocks, provocative night Bridges, default push alerts, and the paid 'final hardest question' cliffhanger.",
+      "would_change_if": "A/B sleep and anxiety telemetry proved ticking timers and gated 'hardest questions' cause zero pre-sleep rumination or high-IU distress."
+    },
+    {
+      "id": "13-D6",
+      "area": "Multilingual idiom safety classifier and market care routing",
+      "recommendation": "Train pre-AI safety classifiers on South Asian somatic and entrapment idioms (ghabrahat, sab khatam, bojh, izzat shame, vazhkaiye veruthuduchu) and Dutch/German idioms (piekeren, het hoeft voor mij niet meer, Existenzangst false-friend filtering), routing to verified free and deductible-exempt care (14416, 988/FQHCs, NHS Talking Therapies, 113/POH-GGZ/@ease, 116 117).",
+      "confidence": "high",
+      "refs": [4, 8, 16, 18, 60, 61, 62, 63, 101],
+      "alternative": "Rely on standard English LLM moderation endpoints and generic crisis-line lists.",
+      "would_change_if": "Off-the-shelf English classifiers achieved >99% recall and <2% false-positive rates on Hinglish, Tanglish, Dutch, and German colloquial corpora."
+    },
+    {
+      "id": "13-D7",
+      "area": "Structural-vigilance vs cognitive-distortion guardrails",
+      "recommendation": "Embed hard anti-gaslighting rules so realistic vigilance around caste, racism, queer/trans safety, street harassment, disability, poverty, or visa clocks is validated as an external constraint rather than reframed as irrational anxiety, paired with 14-day low-variance reversible Day 5 steps.",
+      "confidence": "high",
+      "refs": [25, 29, 30, 31, 32, 35, 36, 37, 38, 56],
+      "alternative": "Apply uniform cognitive-reframing prompts challenging all threat beliefs as internal self-doubt.",
+      "would_change_if": "Counterfactual audits showed zero structural-erasure harms when generic cognitive-restructuring prompts are used with marginalised users."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Global anxiety disorder point prevalence and post-COVID surge", "market": "global", "value": "301400000 (2019) to 374000000 (2020)", "range": "4.05% baseline; +25.6% (+76.2M cases) in 2020", "year": "2020-2022", "type": "reported", "ref": 1},
+    {"metric": "Current prevalence of neurotic and stress-related disorders and treatment gap", "market": "IN", "value": "3.5%", "range": "3.7% lifetime; 80.4%-85.0% treatment gap", "year": "2016", "type": "reported", "ref": 4},
+    {"metric": "Total people living with anxiety disorders across Indian states", "market": "IN", "value": "44900000", "range": "41200000-48900000 (~3.3% crude prevalence)", "year": "2020", "type": "reported", "ref": 5},
+    {"metric": "Pooled anxiety symptom prevalence among Indian medical undergraduates", "market": "IN", "value": "34.5%", "range": "30%-44% across high-stakes student cohorts", "year": "2017", "type": "reported", "ref": 6},
+    {"metric": "Annual recorded student suicides in India", "market": "IN", "value": "13892", "range": "7.6%-8.1% of 171,418 total suicides (>60% 10-yr rise)", "year": "2023", "type": "reported", "ref": 8},
+    {"metric": "Adults aged 18-29 experiencing past-2-week GAD-7 anxiety symptoms", "market": "US", "value": "26.6%", "range": "vs 18.2% across all US adults", "year": "2022", "type": "reported", "ref": 9},
+    {"metric": "Young adults aged 18-25 with past-year Any Mental Illness (AMI)", "market": "US", "value": "33.2%", "range": "11610000 young adults (9.4% / 3.28M Serious Mental Illness)", "year": "2024", "type": "reported", "ref": 10},
+    {"metric": "Young adults aged 16-24 with a Common Mental Health Condition (England)", "market": "UK", "value": "25.8%", "range": "Up from 17.5% in 2007 and 18.9% in 2014", "year": "2024", "type": "reported", "ref": 14},
+    {"metric": "Probable mental disorder prevalence in ages 17-19 and 20-25 (England)", "market": "UK", "value": "23.3% (17-19) / 21.7% (20-25)", "range": "Up from 10.1% in 17-19s in 2017", "year": "2023", "type": "reported", "ref": 15},
+    {"metric": "12-month DSM-5 anxiety disorder prevalence (NEMESIS-3)", "market": "NL", "value": "15.2%", "range": "28.6% lifetime; sharpest surge in 18-34 cohort", "year": "2022", "type": "reported", "ref": 16},
+    {"metric": "12-month anxiety disorder prevalence and 2024 GAD-7 symptom screen", "market": "DE", "value": "15.3% diagnostic / ~14% GAD-7>=10", "range": "21.3% women vs 9.3% men in diagnostic baseline", "year": "2024", "type": "reported", "ref": 18},
+    {"metric": "EU-27 population reporting past-12-month emotional or psychosocial distress", "market": "EU", "value": "46.0%", "range": "~59% in ages 16-24; 49% youth unmet care need", "year": "2023", "type": "reported", "ref": 12},
+    {"metric": "Adolescent well-being variance explained by digital technology use", "market": "global", "value": "0.4%", "range": "N=355,358 specification-curve analysis", "year": "2019", "type": "reported", "ref": 22},
+    {"metric": "Recent anxiety symptoms in LGBTQ+ and trans/non-binary youth", "market": "US", "value": "67% overall / 73%-74% trans & non-binary", "range": "N>18,000 aged 13-24", "year": "2024", "type": "reported", "ref": 28},
+    {"metric": "Current and lifetime anxiety disorder prevalence in autistic adults", "market": "global", "value": "27% current / 42% lifetime", "range": "49.93% comorbid alexithymia prevalence", "year": "2019", "type": "reported", "ref": 33},
+    {"metric": "Frequent mental distress (>=14 days/mo) in adults with disabilities", "market": "US", "value": "32.9%", "range": "4.6x non-disabled adults (7.2%)", "year": "2020", "type": "reported", "ref": 35},
+    {"metric": "Young people aged 16-25 reporting climate distress impairs daily functioning", "market": "IN", "value": "74.0%", "range": "74% India vs 45% 10-country global average (N=10,000)", "year": "2021", "type": "reported", "ref": 42},
+    {"metric": "Threat-related attentional bias in anxious individuals (Cohen's d)", "market": "global", "value": "0.45", "range": "0.40-0.49 (k=172 studies, N=2,263)", "year": "2007", "type": "reported", "ref": 52},
+    {"metric": "Breathwork RCT meta-analytic reduction in subjective anxiety (Hedges' g)", "market": "global", "value": "-0.32", "range": "-0.48 to -0.16 (k=20 RCTs; stress g=-0.35)", "year": "2023", "type": "reported", "ref": 79},
+    {"metric": "Relaxation-induced anxiety incidence during progressive relaxation or mantra meditation", "market": "US", "value": "30.8%-53.8%", "range": "30.8% progressive relaxation to 53.8% mantra meditation", "year": "1983", "type": "reported", "ref": 85}
+  ],
+  "assumptions_to_test": [
+    "A skip-first, 60-second dual-mode Settle option (3 slow sighs vs 20-second eyes-open room anchor) lowers subjective tension without triggering relaxation-induced anxiety or asthma discomfort.",
+    "Switching post-20:00 and high-worry sessions from 'gentle challenge' Bridges to containment Bridges plus a cognitive parking cue reduces bedtime rumination while preserving next-day return.",
+    "Replacing Green-tier 'I don't know' persistence with a single concrete situational or binary-elimination micro-step prevents shame and drop-out among anxious and neurodivergent (alexithymic) users.",
+    "Removing the 'final hardest question' cliffhanger from the Day 5 paywall increases trust among high-IU users while sustaining viable keepsake PDF/visual-map conversion.",
+    "A multilingual pre-AI safety classifier fine-tuned on Hindi/Hinglish, Tamil/Tanglish, Dutch, and German idioms achieves >=98% sensitivity on veiled entrapment with <3% false lockouts on colloquial overwhelm.",
+    "Presenting the Day 5 synthesis as 3-4 short hedged cards with 'Fits / Edit / Remove' controls prevents iatrogenic diagnostic self-labelling while strengthening user ownership."
+  ],
+  "risks": [
+    {
+      "risk": "Missed culturally coded, somatic, or ironic-slang suicidality during acute exam-failure, debt, or izzat shame spikes.",
+      "severity": "critical",
+      "mitigation": "Train high-recall multilingual pre-AI classifiers on regional entrapment and burdensomeness idioms, enforce acute-shock readiness gates, and route immediately to 14416/988/111/113/TelefonSeelsorge with a 72-hour cooling lock."
+    },
+    {
+      "risk": "Inadvertently reinforcing compulsive reassurance-seeking loops in OCD, health anxiety, relationship anxiety, or GAD.",
+      "severity": "critical",
+      "mitigation": "Enforce strict non-chat, zero-advice, 1-session-per-day architecture; hard-ban LLM probability predictions, medical reassurance, and third-party mind-reading."
+    },
+    {
+      "risk": "Triggering Class IIa SaMD medical-device regulation by embedding clinical screeners (GAD-7/PHQ-4) or making anxiety-treatment claims.",
+      "severity": "high",
+      "mitigation": "Never administer clinical scales; use plain-language subjective bandwidth check-ins and position Spiral strictly as general self-inquiry for life transitions."
+    },
+    {
+      "risk": "Algorithmic gaslighting that reframes realistic systemic threat (casteism, racism, queer/trans outing, street harassment, visa clocks, poverty) as irrational internal anxiety.",
+      "severity": "high",
+      "mitigation": "Embed anti-gaslighting structural-constraint invariants in system prompts, audit against counterfactual minimal pairs, and pair Day 5 plans with Premortem checks and 14-day reversible steps."
+    },
+    {
+      "risk": "Product-induced nocturnal rumination or relaxation-induced anxiety from ticking gap timers, provocative night Bridges, or breath-holding exercises.",
+      "severity": "high",
+      "mitigation": "Use static morning rollover copy, post-20:00 containment Bridges with cognitive parking, and optional eyes-open non-breath grounding alternatives."
+    },
+    {
+      "risk": "Exploiting Intolerance of Uncertainty via a gated 'final hardest question' or endangering surveilled users via content-bearing notifications and Anniversary emails.",
+      "severity": "high",
+      "mitigation": "Make the free Day 5 synthesis 100% cognitively complete, suppress upsells in distress, ship Quick-Exit and App-PIN, use zero-content opt-in reminders, and disable Red/flagged Anniversary emails."
+    }
+  ],
+  "open_questions": [
+    "What is the post-COVID nationally representative prevalence of DSM/ICD anxiety disorders across urban, tier-2, and rural India pending public release of NMHS-2?",
+    "What are the disaggregated anxiety prevalence and coping profiles of hijra/kinnar, intersex, asexual, and rural Adivasi young adults omitted from current official health surveys?",
+    "How effectively do brief text-only ACT cognitive defusion and hedged synthesis phrasings translate into Hinglish and Tanglish for tier-2 Indian first-generation graduates?",
+    "Does completing a 5-day spaced inquiry measurably reduce both impulsive hot-state decisions and chronic avoidant deferral at 6-month longitudinal follow-up?"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "study": "01",
+  "title": "Market sizing, trends and timing (India, US, Europe)",
+  "decisions": [
+    {
+      "id": "01-D1",
+      "area": "Category definition and statutory positioning",
+      "recommendation": "Claim 'Structured Self-Inquiry for Life Turning Points' (a finite 5-night guided reflection workbook—explicitly not therapy, clinical screening, chat, or an AI companion) to unlock $19/£15/€19/₹299 one-time dossier pricing while remaining inside US, EU, and German non-clinical statutory safe harbours.",
+      "confidence": "high",
+      "refs": [8, 9, 10, 43, 60, 65, 66, 69],
+      "alternative": "Market broadly as an 'AI mental wellness journal' or 'AI therapy/life coach' like Rosebud or Slingshot Ash.",
+      "would_change_if": "Spiral raised $15M+ specifically to pursue FDA SaMD / EU Class IIa medical-device clearance and licensed clinical staffing."
+    },
+    {
+      "id": "01-D2",
+      "area": "Geographic market entry sequence",
+      "recommendation": "Replace pure India-only sequentialism with a 4-stage Dual-Corridor rollout: Stage 1 (Months 1-3) simultaneous India Metro/Tier-2 (₹299 UPI) + Netherlands/UK English Expat & Global Indian Diaspora beachhead (€19 iDEAL|Wero / £15 Apple Pay); Stage 2 (Months 4-6) broad US ($19) & domestic UK (£15) English fast-follow after binding US Bodily Injury E&O; Stage 3 (Months 9-15) native Dutch, German, and Nordic localisation; Stage 4 (Months 15-24) Indic vernacular UI, France, and B2B2C transition vouchers.",
+      "confidence": "high",
+      "refs": [3, 5, 14, 27, 40, 42, 51, 52, 65, 71],
+      "alternative": "Launch 100% India-only for Year 1 as hypothesised in Part A, or launch US-first in Month 1.",
+      "would_change_if": "Non-dilutive grant funding >$500k removed Year-1 cash-flow needs (allowing a longer India-only beta) or the founder relocated full-time to the US with pre-funded liability coverage."
+    },
+    {
+      "id": "01-D3",
+      "area": "Pricing architecture and India price elasticity",
+      "recommendation": "Retain one-time anti-subscription pricing ($19 US, £15 UK, €19 EU), lower India standard keepsake pricing from ₹499 to ₹299 (with a ₹149-₹199 student/aspirant toggle) to sit below ₹399/mo ChatGPT Go and Google AI Plus, and remove the gated 'final hardest question' so free Day 5 closure is 100% complete.",
+      "confidence": "high",
+      "refs": [3, 5, 8, 9, 10, 13, 39, 72],
+      "alternative": "Keep Part A's flat ₹499 price in India or adopt a $9.99/mo / $69.99/yr recurring subscription.",
+      "would_change_if": "Live split-price UPI checkout experiments across >=1,000 Indian Day 5 completers proved ₹499 beats ₹299 on net rupee revenue without hurting Tier-2 conversion or advocacy."
+    },
+    {
+      "id": "01-D4",
+      "area": "Platform and local payment-rail stack",
+      "recommendation": "Launch responsive Web/PWA-first (0% store commission; reaches 93.9% Android India, 69% iOS UK 16-24s, and desktop) integrated with 1-tap UPI Intent/QR (IN), iDEAL | Wero (NL), Apple Pay / Google Pay / Cards (US/UK), and PayPal + Wero (DE).",
+      "confidence": "high",
+      "refs": [2, 37, 38, 39, 40, 41],
+      "alternative": "Build native iOS first or rely on card-only Stripe checkouts across India, the Netherlands, and Germany.",
+      "would_change_if": "Live Stage-1 telemetry showed Web/PWA + opt-in WhatsApp/push Day-2 return trails native mobile apps by >35%."
+    },
+    {
+      "id": "01-D5",
+      "area": "Zero-paid-CAC acquisition and solo-founder unit economics",
+      "recommendation": "Architect for default-alive organic profitability (<$200/mo fixed serverless burn; <$0.05 5-day cached LLM cost) via episodic life-event search tools, zero-PII shareable Day 5 Silhouettes, expat/university communities, and therapist/GP waitlist referrals rather than paid social ads.",
+      "confidence": "high",
+      "refs": [14, 51, 52, 69, 71, 72],
+      "alternative": "Scale via paid Meta/Instagram/podcast performance marketing like BetterHelp or Headspace.",
+      "would_change_if": "Controlled ad experiments demonstrated repeatable paid CAC <$4.50 in US/EU or <₹75 in India with positive Day-5 unit payback."
+    },
+    {
+      "id": "01-D6",
+      "area": "Competitive moat against Big AI native Socratic modes",
+      "recommendation": "Defend against ChatGPT Study Mode, Gemini Guided Learning, and Apple Journal via 80% human-authored dual-coded cultural/milestone arcs, server-enforced overnight sleep locks, finite 5-day closure, zero-ecosystem/zero-training privacy with shared-phone Quick-Exit/PIN, and print-grade Day 5 Visual Keepsakes.",
+      "confidence": "high",
+      "refs": [34, 36, 43, 61, 63, 72, 75],
+      "alternative": "Ship a lightweight system-prompted conversational LLM wrapper without human-authored arcs or overnight locks.",
+      "would_change_if": "Never—thin prompt wrappers face near-certain commoditisation from frontier LLM native study/coaching modes within 18-24 months."
+    },
+    {
+      "id": "01-D7",
+      "area": "Milestone wave gating and multilingual inclusion",
+      "recommendation": "Restrict Stage 1 MVP to Green/Low-Amber milestones (~64% of non-clinical SAM), enforce acute-shock deferral gates (<2-12 weeks) and strict 18+ zero-retention gating, and invite Romanised Hinglish, Dutch, and German free-text inputs immediately ahead of full UI localisation.",
+      "confidence": "high",
+      "refs": [18, 34, 35, 42, 54, 67, 68, 76],
+      "alternative": "Open Red bereavement/diagnosis journeys at unvalidated MVP or enforce rigid English-only text inputs.",
+      "would_change_if": "Independent external clinical safety governance and RCI/EU clinician audits were completed prior to MVP."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Global Mental Wellness market total vs Self-Improvement and Mindfulness subsectors", "market": "global", "value": "$268.3B total ($60.8B Self-Improvement + $7.1B Mindfulness)", "range": "$241.9B (2023) to $434.6B proj. (2029); 74.7% is physical sleep/nutraceuticals", "year": "2024-2029", "type": "reported", "ref": 1},
+    {"metric": "Global Health & Fitness mobile app IAP spend vs Generative AI mobile IAP spend", "market": "global", "value": "$4.50B (Health & Fitness) / >$5.0B (GenAI apps)", "range": "H&F +13% YoY; GenAI up >3x from ~$1.3B in 2024; $167B total mobile IAP", "year": "2024-2025", "type": "reported", "ref": 2},
+    {"metric": "Day 60 subscription Revenue Per Install (India/SEA vs North America)", "market": "IN", "value": "$0.11 (IN/SEA) vs $0.55 (North America)", "range": "5x monetisation gap; Health & Fitness global median $0.66; Y1 RLTV $35.64", "year": "2025", "type": "reported", "ref": 3},
+    {"metric": "Global coaching practitioner annual revenue and practitioner count", "market": "global", "value": "$5.34B (122,974 practitioners)", "range": "Up +17% from $4.564B (109,200 coaches) in 2023", "year": "2025", "type": "reported", "ref": 4},
+    {"metric": "India 1 consuming class size and discretionary spend share", "market": "IN", "value": "140,000,000 people (~30M households; 66% discretionary spend)", "range": "130M-140M people; India 2 ~300M; India 3 ~1B", "year": "2025", "type": "reported", "ref": 5},
+    {"metric": "Astrotalk annual operating revenue from micro-ticket life consultations", "market": "IN", "value": "₹1,176.5 crore (~$140M)", "range": "Up from ₹651 Cr in FY24 to ₹1,823 Cr in FY26; ~₹33 Cr+ FY25 net profit", "year": "2025", "type": "reported", "ref": 8},
+    {"metric": "Top-Down Serviceable Available Market (SAM, Gross Base Case)", "market": "global", "value": "$384.09M combined (IN $32.64M | US $231.20M | EU+UK $120.25M)", "range": "$219.45M Conservative to $624.00M Optimistic across 3 regions", "year": "2026", "type": "estimated", "ref": 2},
+    {"metric": "Bottom-Up Serviceable Available Market in India (@ ₹299 vs @ ₹499 Gross Base)", "market": "IN", "value": "$8.79M Gross / $7.34M Net (@ ₹299) vs $7.60M Gross / $6.34M Net (@ ₹499)", "range": "$2.53M-$25.46M Gross (@ ₹299); 2.16M vs 1.17M willing payers", "year": "2026", "type": "estimated", "ref": 5},
+    {"metric": "Bottom-Up Serviceable Available Market in United States (@ $19 Gross Base)", "market": "US", "value": "$55.24M Gross ($52.76M Net)", "range": "$19.47M Conservative to $128.72M Optimistic (2.46M Base payers)", "year": "2026", "type": "estimated", "ref": 22},
+    {"metric": "Bottom-Up Serviceable Available Market in Europe EU-27 + UK (@ £15/€19 Gross Base)", "market": "EU", "value": "$61.15M Gross ($48.84M Net) [UK $9.90M | DE $8.53M | NL $3.20M]", "range": "$20.50M Conservative to $148.27M Optimistic (~$27.8M English-only Wave 1-2)", "year": "2026", "type": "estimated", "ref": 25},
+    {"metric": "Combined 3-Region Year-3 Bootstrapped Solo-Founder SOM (Bottom-Up Base)", "market": "global", "value": "$208.6k Gross ($180.8k Net) across 450k starters and 15.9k payers", "range": "$19.5k Conservative (140k starters) to $1.26M Optimistic (1.15M starters)", "year": "2026", "type": "estimated", "ref": 3},
+    {"metric": "Mobile OS Android share across target markets", "market": "global", "value": "IN 93.89% | DE 72.29% | NL 68.44% | UK 49.85% | US 48.02%", "range": "UK 16-24s skew 69% iOS (Ofcom); Sept-Oct 2026 StatCounter", "year": "2026", "type": "reported", "ref": 38},
+    {"metric": "Personal smartphone ownership gender gap in India", "market": "IN", "value": "35% women vs 51% men", "range": "61% LMIC female avg; 886M+ active Indian internet users overall", "year": "2025", "type": "reported", "ref": 34},
+    {"metric": "Dominant local online payment shares (UPI IN, iDEAL|Wero NL, PayPal DE)", "market": "global", "value": "IN >22.6B UPI txns/mo | NL 70%-73% iDEAL|Wero | DE 28.7% PayPal (13.7% cards)", "range": "UPI crossed 20.01B/mo Aug 2025; DE invoice #2 at 26.1%", "year": "2025-2026", "type": "reported", "ref": 39},
+    {"metric": "Top 3 global generative AI use cases and Personal Support share", "market": "global", "value": "#1 Therapy/companionship, #2 Organize life, #3 Find purpose (30% share)", "range": "Personal & Professional Support nearly doubled from 17% in 2024 to 30% in 2025", "year": "2025", "type": "reported", "ref": 43},
+    {"metric": "Global and EU loneliness prevalence", "market": "global", "value": "1 in 6 globally (~20% youth) | 13% EU-27 lonely most/all of the time", "range": "~871,000 loneliness-linked deaths/yr globally; >34% EU lonely sometimes", "year": "2024-2025", "type": "reported", "ref": 45},
+    {"metric": "Psychiatrists and psychologists per 100k and formal therapy bottlenecks", "market": "global", "value": "IN <0.75/<0.3 (84.5% gap) | US ~137M in HPSAs | UK 63% IAPT drop-off | NL >100k waitlist | DE ~20w wait", "range": "1 private session = ~7.4% of monthly urban salary in IN vs ~2.6%-3.4% in UK/NL/DE/US", "year": "2024-2025", "type": "reported", "ref": 48},
+    {"metric": "Cumulative tech layoffs (2023-2025) and Indian under-25 graduate unemployment", "market": "global", "value": "~538,180 tech layoffs (2023-25) | 35%-40% IN under-25 graduate unemployment", "range": "262.7k (2023), 152.9k (2024), 122.6k (2025); >60k FY24 net drop at TCS/Infosys/Wipro", "year": "2023-2025", "type": "reported", "ref": 58},
+    {"metric": "US digital health & mental health VC vs European HealthTech VC", "market": "global", "value": "US $10.1B (2024) -> ~$13.5B-$14B (2025; MH #1 at $1.4B) | EU $11.4B -> $14.6B", "range": "Contrasted with Woebot B2C shutdown (June 2025, ~$123.5M raised) and Youper sunset (Sept 2026)", "year": "2024-2026", "type": "reported", "ref": 11},
+    {"metric": "Weighted Market Entry Scorecard top rankings (1-5 scale, Balanced Base)", "market": "global", "value": "NL 3.73 (#1) | IN 3.67 (#2) | UK 3.55 (#3) | US 3.15 (#4) | DE 3.02 (#5)", "range": "IN #1 (4.08) on Low-Burn/Moat weights; NL #1 (3.67) & IN #4 (3.33) on Cash-Flow weights", "year": "2026", "type": "estimated", "ref": 42}
+  ],
+  "assumptions_to_test": [
+    "Stage-1 Dual-Corridor checkout tests achieve >=9% Day-5 paid keepsake conversion in India at ₹299 (outperforming ₹499 on net rupee revenue) and >=11% in NL/UK at €19 / £15 via iDEAL|Wero and Apple Pay.",
+    "In a blinded crossover trial (N=40), >=70% of adults in an active life transition rate Spiral Day 1 superior to free ChatGPT / Study Mode on surfacing blind spots without generic advice, with >=55% next-morning return.",
+    "Framing Spiral as a '5-night guided reflection workbook for life turning points' achieves >=25% landing-page-to-Day-1 completion and <5% therapeutic misconception across India, NL, and UK.",
+    "Opt-in zero-content WhatsApp reminders in India and morning-rollover + time/place planning in NL/UK sustain >=50% Day-1-to-Day-2 return and >=28% Day-5 completion.",
+    "At least 80% of interviewed RCI psychologists (IN), POH-GGZ practitioners (NL), NHS/BACP therapists (UK), and career coaches endorse sharing Spiral free with waitlisted or transitional clients.",
+    "Shared-device privacy controls (Silent Bookmark Mode, App-PIN, 1-tap Quick-Exit, neutral UPI descriptor) earn >=85% subjective safety comfort among Tier-2 Indian women and LGBTQ+ young adults."
+  ],
+  "risks": [
+    {
+      "risk": "Midnight acute suicidality, post-diagnosis shock, or domestic coercion slipping past screening (esp. veiled Hinglish/izzat, Dutch, or German idioms).",
+      "severity": "critical",
+      "mitigation": "Launch Wave 1 with Green/Low-Amber milestones only; enforce onboarding timing deferral gates; run fail-closed multilingual pre-LLM safety classifiers; route immediately to verified 24/7 helplines (14416, 988, 111, 113, TelefonSeelsorge) with a 72h lock; never show paywalls in distress."
+    },
+    {
+      "risk": "Statutory enforcement under US unlicensed AI-therapy bans (IL HB 1806, NV AB 406), companion liability laws (CA SB 243), EU Class IIa MDSW, or German Heilpraktikergesetz if copy or prompts drift clinical.",
+      "severity": "critical",
+      "mitigation": "Hard-ban PHQ-9/GAD-7, diagnostic terms, and therapy/IFS claims; keep 80% of prompts human-authored; enforce post-generation output lints; display explicit AI non-human and non-therapy disclosures."
+    },
+    {
+      "risk": "Shared-phone household surveillance outing Indian women (65% lack personal smartphones) or queer youth, or ad-pixel health data leaks triggering FTC/GDPR/DPDP fines.",
+      "severity": "critical",
+      "mitigation": "Ban all third-party ad/analytics pixels, enforce zero LLM training, apply strict 18+ zero-retention minor redirection without parental notice, and ship Quick-Exit, App-PIN, Silent Bookmark Mode, and neutral billing descriptors."
+    },
+    {
+      "risk": "Frontier AI labs (ChatGPT Study Mode, Gemini Guided Learning, Claude Learning Mode, Apple Intelligence Journal) shipping native guided reflection templates.",
+      "severity": "high",
+      "mitigation": "Anchor moat in enforced overnight sleep locks, finite 5-day ending, human-authored dual-coded cultural/milestone arcs, zero-account-ecosystem privacy, and bespoke print-grade Day 5 Visual Keepsakes."
+    },
+    {
+      "risk": "Bootstrapped cash-flow starvation under pure India-only unit economics ($2.95 net) or capital destruction from premature US paid-ad CAC ($40-$120+).",
+      "severity": "high",
+      "mitigation": "Execute Simultaneous Dual-Corridor Stage 1 (IN ₹299 + NL/UK €19/£15), cap fixed serverless burn <$200/mo, and grow via organic tools, Silhouettes, and waitlist referrals before broad US expansion."
+    },
+    {
+      "risk": "Barnum gullibility or algorithmic cultural gaslighting propelling hot-state irreversible decisions (impulsive quits, 60-day H-1B visa jeopardy, unsafe family rupture).",
+      "severity": "high",
+      "mitigation": "Drop gated 'final hardest question', anchor Day 5 cards in verbatim user quotes with Fits/Edit/Remove controls, enforce Day 4 Premortem checks + 14-day reversible steps, and gate releases on IndiBias/counterfactual Golden Sets."
+    },
+    {
+      "risk": "Single-journey post-Day-5 graduation limiting long-term B2C repeat revenue (the Mend breakup-app shutdown trap).",
+      "severity": "medium",
+      "mitigation": "Maintain >92% Day-5 unit gross margin, cover 18 multi-year adult milestones with opt-in Lifetime Memory, add 1-click Gift a Keepsake links, and introduce Phase-2 zero-telemetry B2B2C transition vouchers."
+    }
+  ],
+  "open_questions": [
+    "How forthcoming Census of India and NMHS-2 public releases will update sub-state internal migration, marital separation, and non-metro youth mental-health treatment-gap baselines.",
+    "What exact Day-5 voluntary keepsake conversion and price elasticity emerge in live telemetry across ₹199/₹299/₹499 in India vs €19/£15/$19 in NL, UK, and US.",
+    "What is the empirical annual incidence of non-marital dating breakups, live-in dissolutions, and cancelled rokas across Indian Tier-1, Tier-2, and rural cohorts?",
+    "What specific digital-privacy, dialect, and payment barriers face hijra/kinnar, intersex, rural Dalit/Adivasi, and neurodivergent adults currently invisible in official statistics?",
+    "How will India's Data Protection Board (ahead of May 2027 full DPDP enforcement) and California's AG (ahead of July 2027 SB 243 reporting) treat finite, non-persona reflection tools?"
+  ]
+}

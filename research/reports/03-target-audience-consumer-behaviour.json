@@ -1,0 +1,145 @@
+{
+  "study": "03",
+  "title": "Target audience, habits and consumer behaviour",
+  "decisions": [
+    {
+      "id": "03-D1",
+      "area": "Beachhead target segments and geographic rollout",
+      "recommendation": "Launch Wave 1 MVP targeting Contemplation/Preparation-stage adults (22-38) in Green/Low-Amber career, milestone-birthday, and first-gen transitions across India 1 Metro + Upper India 2, Global NRIs/Expats, and US/UK/NL/DE Waitlist or ChatGPT-dissatisfied adults, deferring Red bereavement/diagnosis to Wave 4.",
+      "confidence": "high",
+      "refs": [3, 15, 16, 24, 25, 26, 27, 63, 89],
+      "alternative": "Market broadly to all 18+ adults in acute crisis or launch India rural mass-market ('India 3') first.",
+      "would_change_if": "Pre-launch external clinical safety validation for Red tiers was completed or a vernacular voice-first subsidy model was adopted."
+    },
+    {
+      "id": "03-D2",
+      "area": "Session-return and notification architecture",
+      "recommendation": "Replace Part A's email-only default with opt-in, zero-content WhatsApp reminders as primary in India (>500M users), soft-primed PWA/mobile Push + Email/Calendar .ics in US/UK/NL/DE, and a Silent Bookmark Mode (zero outbound pings) for surveilled households.",
+      "confidence": "high",
+      "refs": [31, 32, 33, 37, 55],
+      "alternative": "Rely on email links alone across all markets as sketched in Part A.",
+      "would_change_if": "Empirical India pilot data showed personal email matches WhatsApp Day-2 return rates (>50%) among 18-30-year-olds."
+    },
+    {
+      "id": "03-D3",
+      "area": "Nocturnal acquisition and overnight gap UX",
+      "recommendation": "Optimise landing page and Day 1 for 22:00-02:00 nocturnal arrivals: replace raw 10-hour countdown clocks with next-local-morning rollover, pair post-20:00 Containment Bridges with Masicampo-Baumeister next-day time/place planning across a flexible 5-14 day window, and ban provocative night challenges.",
+      "confidence": "high",
+      "refs": [34, 35, 36, 57, 58, 76, 77],
+      "alternative": "Keep a strict ticking 10-hour timer and require 5 consecutive calendar days.",
+      "would_change_if": "Controlled A/B telemetry proved ticking 10-hour countdowns beat morning rollover on Day 5 completion without harming sleep."
+    },
+    {
+      "id": "03-D4",
+      "area": "Positioning against free ChatGPT and commercial astrology",
+      "recommendation": "Position Spiral explicitly within the first 60 seconds as the anti-chatbot, anti-prediction finite inquiry tool: zero generic advice, zero sycophantic agreeing, zero endless chat, zero model training on user words—5 nights to hear your own answer, then it ends.",
+      "confidence": "high",
+      "refs": [20, 21, 43, 44, 46, 47, 49],
+      "alternative": "Position generically as an 'AI mental wellness journal' or 'AI life coach'.",
+      "would_change_if": "Consumer testing showed generic 'AI wellness coach' framing yields higher trust and Day 5 completion than anti-chatbot framing."
+    },
+    {
+      "id": "03-D5",
+      "area": "Multilingual input and typing-first privacy defaults",
+      "recommendation": "Keep typing as primary input globally (with optional private-space speech-to-text, never voice-only) and explicitly invite Romanised Hinglish/Tanglish, Dutch, German, and code-switched L1 free-text inputs immediately in v4 while localising full UI tracks sequentially.",
+      "confidence": "high",
+      "refs": [31, 33, 38, 39, 40, 41, 42],
+      "alternative": "Ship strict English-only input expectations or build a voice-first conversational agent.",
+      "would_change_if": "Household acoustic-privacy constraints vanished in India or benchmarks showed Gemini misinterprets Hinglish/Dutch/German inputs."
+    },
+    {
+      "id": "03-D6",
+      "area": "Pricing, local payment rails, and Day 5 keepsake scope",
+      "recommendation": "Retain one-time anti-subscription pricing ($19 US, £15 UK, €19 NL/DE), lower India standard pricing from ₹499 to ₹299 (with ₹149-₹199 student/aspirant self-select), integrate 1-tap UPI Intent/QR (IN), iDEAL/Wero (NL), PayPal (DE), and Apple/Google Pay, and drop the gated 'final hardest question' so free Day 5 closure is 100% complete.",
+      "confidence": "high",
+      "refs": [21, 23, 61, 62, 63, 64, 65, 75, 80, 82, 83, 84],
+      "alternative": "Keep ₹499 flat in India, card-only Stripe checkout in Europe, or switch to a $9.99/mo subscription or gated 'hardest question' cliffhanger.",
+      "would_change_if": "Live Van Westendorp and split-price UPI checkout tests showed ₹499 matches ₹299 net revenue across Metro and Tier-2 cohorts without hurting advocacy."
+    },
+    {
+      "id": "03-D7",
+      "area": "Anti-Barnum Day 5 synthesis and household safety controls",
+      "recommendation": "Anchor Day 5 syntheses in verbatim user quotes, specific trade-offs, and Fits / Edit / Remove controls prior to 'In your words' priority authoring, and ship Quick-Exit, App-PIN, neutral billing descriptor, 1-click delete, and strict 18+ and acute-crisis exclusions at MVP.",
+      "confidence": "high",
+      "refs": [6, 33, 46, 80, 81, 85, 86, 90, 91, 93, 94, 97],
+      "alternative": "Ship uneditable 800-word prose syntheses and defer shared-device privacy features to post-MVP.",
+      "would_change_if": "Blinded decoy trials showed prose syntheses carry zero Barnum effect and zero shared-phone privacy drop-off in India."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Active internet users and Indic content preference", "market": "IN", "value": "886000000", "range": "886M in 2024 (proj. >900M in 2025); 98% Indic access, 57% urban Indic preference", "year": "2024-2025", "type": "reported", "ref": 31},
+    {"metric": "India 1 consuming class size and discretionary spend share", "market": "IN", "value": "140000000 people (~30M households)", "range": "66% of all Indian discretionary spending; India 1 Alpha = 8M-10M households", "year": "2025", "type": "reported", "ref": 63},
+    {"metric": "Monthly and annual UPI transaction volume", "market": "IN", "value": "22640000000/month (Mar 2026)", "range": "20.0B/mo (Aug 2025) to 22.64B/mo; 241.62B in FY25-26", "year": "2025-2026", "type": "reported", "ref": 64},
+    {"metric": "Astrotalk annual operating revenue from micro-ticket life consultations", "market": "IN", "value": "₹1,176 crore (FY25)", "range": "Up from ₹651 Cr in FY24; >90% live marriage/career/breakup chats; 20%-34% NRI", "year": "2024-2025", "type": "reported", "ref": 21},
+    {"metric": "Overall mental morbidity treatment gap", "market": "IN", "value": "84.5%", "range": "80.4%-85.0% for Common Mental Disorders (NMHS 2015-16 baseline)", "year": "2016-2020", "type": "reported", "ref": 17},
+    {"metric": "Female vs male smartphone ownership rate", "market": "IN", "value": "35% women vs 51% men", "range": "75% female vs 85% male any-mobile ownership; high shared-device reliance", "year": "2025", "type": "reported", "ref": 33},
+    {"metric": "Share of H-1B specialty occupation approvals born in India", "market": "US", "value": "72.3% (FY23) / ~71% (FY24)", "range": "70%-72.3% overall; ~78%-80% of continuing extensions", "year": "2023-2024", "type": "reported", "ref": 15},
+    {"metric": "ChatGPT adoption in adults under 30 vs all US adults, and AI data-security concern", "market": "US", "value": "58% (<30) / 34% (all adults)", "range": "Up from 33% (<30) in 2023; 71% say AI makes personal data less secure", "year": "2025", "type": "reported", "ref": 44},
+    {"metric": "Global #1 generative AI use case in 2025", "market": "global", "value": "#1 Therapy / companionship", "range": "#2 Organize my life, #3 Find purpose; Personal Support rose from 17% to 30%", "year": "2025", "type": "reported", "ref": 43},
+    {"metric": "6-month streaming/digital subscription cancellation churn in Gen Z and Millennials", "market": "US", "value": "50%-62%", "range": "39%-44% all US adults; 47% feel they overpay for subscriptions", "year": "2024-2025", "type": "reported", "ref": 62},
+    {"metric": "EU-27 12-month emotional/psychosocial distress and untreated share", "market": "EU", "value": "46% distressed / 54% no professional help", "range": "59% distressed in ages 16-24", "year": "2023", "type": "reported", "ref": 24},
+    {"metric": "NHS Talking Therapies referrals vs completed courses of treatment", "market": "UK", "value": "1,810,000 referrals vs 670,419 completions", "range": "~63% referral-to-completion attrition", "year": "2024-2025", "type": "reported", "ref": 25},
+    {"metric": "Mental healthcare (GGZ) waiting-list registrations and Treeknorm threshold", "market": "NL", "value": ">100,000 registrations", "range": "Structural breach of 14-week Treeknorm (4 wk intake + 10 wk treatment)", "year": "2024-2025", "type": "reported", "ref": 26},
+    {"metric": "Average wait time for statutory Richtlinienpsychotherapie", "market": "DE", "value": "~20 weeks (~5 months)", "range": "~5.7 weeks to initial Sprechstunde; 40% wait 3-9 months", "year": "2023", "type": "reported", "ref": 27},
+    {"metric": "Dominant local online payment method shares (iDEAL in NL; PayPal in DE)", "market": "EU", "value": "70%-72% iDEAL (NL) / 28.7% PayPal (DE)", "range": "DE credit/debit cards only 11%-14%", "year": "2024-2025", "type": "reported", "ref": 65},
+    {"metric": "Daily mobile phone internet time (ages 16+)", "market": "global", "value": "IN 3h57m, US 3h21m, NL 2h55m, DE 2h39m, UK 2h39m", "range": "2h39m to 3h57m national averages", "year": "2025", "type": "reported", "ref": 32},
+    {"metric": "Median post-Android 13 mobile push notification opt-in rate", "market": "global", "value": "49.9%-53.3% Android / 43.5%-48.8% iOS", "range": "Top-decile soft-primed apps reach 64%-74%", "year": "2024-2025", "type": "reported", "ref": 37},
+    {"metric": "Real-world unguided mental health app retention at Day 15 and Day 30", "market": "global", "value": "3.9% (D15) / 3.3% (D30)", "range": "93 Android apps; 4.0% median daily open rate", "year": "2019", "type": "reported", "ref": 54},
+    {"metric": "Smartphone mental health intervention RCT attrition (raw vs bias-adjusted)", "market": "global", "value": "24.1% raw / 35.5%-47.8% adjusted", "range": "17.7% dropout with reminders vs 32.4% without (k=70 RCTs)", "year": "2020", "type": "reported", "ref": 55},
+    {"metric": "Day 60 subscription Revenue Per Install (India/SEA vs North America)", "market": "IN", "value": "$0.11 (IN/SEA) vs $0.55 (North America)", "range": "5x monetisation gap; IN trial conversion <0.5x North America", "year": "2025", "type": "reported", "ref": 61},
+    {"metric": "Modelled Spiral Day 1 to Day 5 completion rate (Base Case)", "market": "global", "value": "26%-34%", "range": "13%-18% Conservative to 42%-50% Optimistic", "year": "2026", "type": "estimated", "ref": 55},
+    {"metric": "Modelled Spiral paid keepsake conversion among Day 5 completers (Base Case)", "market": "global", "value": "9%-15% of Day 5 completers", "range": "2.5%-4.8% of Day 1 starters (0.6%-11.5% across cases)", "year": "2026", "type": "estimated", "ref": 61}
+  ],
+  "assumptions_to_test": [
+    "Anti-ChatGPT positioning ('no advice, no agreeing, 5 nights then it ends') earns >=75% perceived differentiation over free chatbots on Day 1 and >=52% Day 2 return.",
+    "Opt-in zero-content WhatsApp reminders lift Indian 18-34 Day 5 completion by >=1.8x compared with personal email links alone.",
+    "Next-local-morning rollover paired with a concrete Day 1 'When tomorrow?' time/place plan outperforms a raw 10-hour countdown timer on Day 2 return and sleep quality.",
+    "Pricing India's one-time keepsake at ₹299 (with a ₹149-₹199 student/aspirant toggle) generates >=1.4x paid volume and higher net revenue + word-of-mouth than Part A's flat ₹499.",
+    "Delivering 100% complete free Day 5 closure (dropping the gated 'final hardest question') achieves >=9%-15% voluntary paid keepsake conversion via IKEA ownership and Reciprocity.",
+    "Explicitly inviting Romanised Hinglish, Dutch, and German free-text inputs in v4 yields >=85% bilingual synthesis satisfaction before full UI localisation."
+  ],
+  "risks": [
+    {
+      "risk": "Nocturnal crisis and culturally coded suicidality arriving during 22:30-02:30 rumination peaks ('Mind After Midnight').",
+      "severity": "critical",
+      "mitigation": "Enforce acute-shock onboarding deferral gates, high-recall multilingual pre-AI safety classifiers, immediate warm routing to 14416/988/NHS 111/113/TelefonSeelsorge, 72h pause locks, and zero paywalls in distress."
+    },
+    {
+      "risk": "Household, partner, or parental surveillance outing women on shared phones (65% lack personal smartphones in India) or closeted LGBTQ+ youth.",
+      "severity": "critical",
+      "mitigation": "Ship zero-content WhatsApp/email/push alerts, 1-tap Quick-Exit, App-PIN with task-switcher blur, neutral bank/UPI descriptors, Silent Bookmark Mode, and zero-parental-notice <18 redirection."
+    },
+    {
+      "risk": "Barnum/Forer gullibility in Day 5 syntheses propelling hot-state irreversible career, financial, visa, or marital mistakes.",
+      "severity": "high",
+      "mitigation": "Require verbatim user-quote anchoring, active 'Fits / Edit / Remove' modular cards, Day 4 Premortem + Consider-the-Opposite checks, and 14-day reversible Day 5 experiments."
+    },
+    {
+      "risk": "Pandora-effect anxiety from a gated 'final hardest question' or ADHD/caregiver shame drop-out from rigid 5-consecutive-day timers.",
+      "severity": "high",
+      "mitigation": "Remove 'final hardest question' from the paywall, make free Day 5 closure 100% complete, and allow 5 sessions across a flexible 5-14 day window."
+    },
+    {
+      "risk": "Algorithmic caste, religious, queer, or collectivist gaslighting misreading filial relatedness as codependency or structural barriers as self-doubt.",
+      "severity": "high",
+      "mitigation": "Keep 80% of prompts human-authored, use conscious commitment sorting ('stand behind / renegotiate / set down'), and gate releases on stratified IndiBias/WinoQueer Golden Sets."
+    },
+    {
+      "risk": "Free-rider unit economics or free-ChatGPT cannibalisation if Day 1 lacks distinct Socratic sharpness or local payment rails are missing.",
+      "severity": "medium",
+      "mitigation": "Keep 5-day LLM compute <$0.05 via prompt caching, differentiate sharply from chatbots on landing/Day 1, and support 1-tap UPI, iDEAL/Wero, PayPal, and Apple/Google Pay."
+    },
+    {
+      "risk": "Parasocial attachment attempts by lonely users or compulsive reassurance loop restarting by OCD-spectrum users.",
+      "severity": "medium",
+      "mitigation": "Enforce non-persona non-chat UI, 4-6 turn daily cap, 1 active journey limit, topic restart cool-downs, and gentle routing to human community/clinical care."
+    }
+  ],
+  "open_questions": [
+    "How India's forthcoming NMHS-2 and delayed post-2011 Census microdata will update non-metro youth mental-health literacy and treatment-gap baselines beyond NMHS 2015-16.",
+    "What exact Day 1 to Day 5 completion funnel emerges in live telemetry for a free, non-chat, overnight-locked self-inquiry product across India vs US/Europe.",
+    "How post-completion UPI conversion elasticity behaves between ₹199, ₹299, and ₹499 across Indian Metro salaried vs Tier-2 aspirant cohorts.",
+    "What digital privacy, language, and payment adaptations emerge from participatory primary research with hijra/kinnar, intersex, rural Dalit/Adivasi, and shared-phone homemaker cohorts.",
+    "How hedged epistemic phrases ('your answers suggest...') perform psychometrically across Hinglish, Hindi, Dutch, and German without sounding robotic or quasi-clinical."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "study": "08",
+  "title": "Regulation, clinical safety and app store policy",
+  "decisions": [
+    {
+      "id": "08-D1",
+      "area": "SaMD and clinical-practice statutory firewall",
+      "recommendation": "Position Spiral strictly as non-clinical structured self-inquiry for life transitions; hard-ban PHQ-9/GAD-7, diagnostic scoring, IFS/trauma excavation, and disease-treatment copy (including German Heilkunde terms) via a copy-ready DO/DON'T firewall and automated post-generation output lints.",
+      "confidence": "high",
+      "refs": [1, 2, 3, 4, 11, 14, 15],
+      "alternative": "Market Spiral as AI therapy or grief/anxiety treatment, or embed PHQ-4/GAD-7 triage scores.",
+      "would_change_if": "Spiral raised $10M+ explicitly to pursue EU Class IIa Notified Body, FDA SaMD, and licensed clinical-practice registration."
+    },
+    {
+      "id": "08-D2",
+      "area": "US state AI mental-health/companion laws and EU AI Act compliance",
+      "recommendation": "Satisfy IL HB 1806 and NV AB 406 non-therapy exemptions AND proactively comply with UT HB 452, NY Art. 47, CA SB 243, and EU AI Act Art. 50: display upfront and session-header AI non-human disclosures, publish a crisis protocol, log zero-PII referral counts for California's July 2027 report, and hard-ban audio/voice-tone emotion analysis.",
+      "confidence": "high",
+      "refs": [12, 13, 14, 15, 16, 17, 18],
+      "alternative": "Claim blanket exemption from CA SB 243 and NY Art. 47 without disclosures, or add voice-prosody sentiment analysis.",
+      "would_change_if": "State Attorneys General issued explicit statutory carve-outs for structured journaling or the EU repealed Art. 3(39) biometric emotion-recognition rules."
+    },
+    {
+      "id": "08-D3",
+      "area": "Global privacy, GDPR Art. 9, WA MHMDA, and third-party AI consent",
+      "recommendation": "Treat all user reflections as GDPR Art. 9 and WA MHMDA sensitive health data: ship standalone explicit consent checkboxes (including Apple 5.1.2(i) third-party AI data-sharing permission), ban all third-party ad pixels, isolate regional databases, translate DPDP notices into 22 Eighth Schedule languages, and auto-purge raw text 90 days post-Day-5 unless Lifetime Memory is opted in.",
+      "confidence": "high",
+      "refs": [22, 23, 25, 26, 27, 31, 32, 33, 45],
+      "alternative": "Rely on standard Terms of Service or legitimate interests, embed ad-conversion pixels, or pool all global data in one bucket.",
+      "would_change_if": "Never on ad pixels or explicit consent—statutory fines (up to ₹250 Cr IN, €20M EU, WA MHMDA private suits) and App Store rejections are existential."
+    },
+    {
+      "id": "08-D4",
+      "area": "Minor age-gating and zero-retention under-18 exclusion",
+      "recommendation": "Enforce a neutral pre-text 18+ birth month/year gate (session-locked on fail, zero ID upload) paired with runtime minor-cue detection that purges <18 data within 60 seconds and displays youth helplines without parental-outing emails; integrate store age-band APIs (TX SB 2420) if native apps ship.",
+      "confidence": "high",
+      "refs": [22, 23, 30, 36, 51],
+      "alternative": "Admit 16-17-year-olds via DPDP DigiLocker or COPPA/GDPR verifiable parental consent.",
+      "would_change_if": "Confidential minor self-consent exemptions were enacted in India and the US alongside dedicated adolescent clinical governance."
+    },
+    {
+      "id": "08-D5",
+      "area": "Dark-pattern firewall, complete free closure, and 14-day refund policy",
+      "recommendation": "Drop Part A's gated 'final hardest question', ban ticking urgency timers, suppress Day 5 paid prompts on any distress-flagged journey, and offer an unconditional 14-day 1-click refund globally rather than relying on an adversarial EU Art. 16(m) two-checkbox withdrawal waiver.",
+      "confidence": "high",
+      "refs": [16, 37, 38, 39],
+      "alternative": "Gate a cliffhanger question behind the Day 5 paywall and enforce strict no-refund digital content waivers.",
+      "would_change_if": "Live Phase 4 telemetry showed >15% abusive download-and-refund behaviour in Europe, justifying adding an EU Art. 16(m) checkout waiver."
+    },
+    {
+      "id": "08-D6",
+      "area": "Distribution channel and Apple/Google store readiness",
+      "recommendation": "Launch Web/PWA-first across Phases 3-5 (0% store fee), while building store-mandatory primitives from Phase 1: in-app + web account deletion, in-app AI output reporting button, explicit 5.1.2(i) AI permission, and a DUNS-verified Organisation account to bypass Google Play's 12-tester/14-day personal account hold.",
+      "confidence": "high",
+      "refs": [45, 46, 47, 48, 49, 50],
+      "alternative": "Build native iOS and Android apps first under a personal developer account.",
+      "would_change_if": "Phase 3 pilot data proved Web/PWA + WhatsApp/push Day-2 return trails native apps by >35%."
+    },
+    {
+      "id": "08-D7",
+      "area": "Fail-closed safety routing, verified helplines, and RCI Clinical Advisor",
+      "recommendation": "Run a dual-layer multilingual pre-LLM safety router (errors/timeouts -> concern), strip defunct KIRAN numbers in favour of verified 24/7 Tele-MANAS 14416, co-display Trevor Project and Trans Lifeline alongside 988, lock acute pauses for 72h with 3 offline Stanley & Brown micro-prompts, and engage an RCI Clinical Psychologist to co-sign a DCB0129-lite Safety Case.",
+      "confidence": "high",
+      "refs": [52, 53, 55, 56, 57, 58, 64, 69, 70],
+      "alternative": "Rely on a single LLM prompt filter, static unverified helpline lists, and founder-only safety review.",
+      "would_change_if": "Never—quarterly helpline verification and independent clinical hazard sign-off are non-negotiable life-safety obligations."
+    },
+    {
+      "id": "08-D8",
+      "area": "Clean-room IP, permissive OSS, 6-hour CERT-In SLA, and E&O Bodily Injury buyback",
+      "recommendation": "Obtain written founder employment-IP clearance in Phase 0 before writing v4 code, ban AGPL-3.0/SSPL/GPL libraries in CI, wire automated 6-hour CERT-In cloud incident alerts, and bind Tech E&O + Cyber with an explicit Bodily Injury / Mental Anguish buyback before US or Red-tier launch.",
+      "confidence": "high",
+      "refs": [24, 71, 73, 74, 75, 76],
+      "alternative": "Defer employment IP review until fundraising and purchase unendorsed off-the-shelf Tech E&O.",
+      "would_change_if": "Founder had zero concurrent or overlapping prior employment during ideation/build (removing only the employer-waiver step)."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "EU Class IIa MDSW Notified Body conformity cost if SaMD boundary crossed", "market": "EU", "value": "€50,000-€250,000+", "range": "€50,000-€250,000+ and 12-24 months review", "year": "2026", "type": "estimated", "ref": 4},
+    {"metric": "EU AI Act maximum administrative fine for Article 5 prohibited manipulative/vulnerability practices", "market": "EU", "value": "€35,000,000 or 7% global turnover", "range": "Art. 50 transparency breach up to €15M or 3%", "year": "2024-2026", "type": "reported", "ref": 12},
+    {"metric": "Postponed EU AI Act Annex III standalone high-risk compliance deadline under Digital Omnibus (2026/1744)", "market": "EU", "value": "2027-12-02", "range": "Delayed from 2026-08-02; Annex I delayed to 2028-08-02; Art. 50 active 2026-08-02", "year": "2026", "type": "reported", "ref": 13},
+    {"metric": "Civil penalties for unlicensed AI therapy or companion law breaches (IL, NV, NY, UT)", "market": "US", "value": "$10,000 IL | $15,000 NV | $15,000/day NY | $2,500 UT", "range": "$2,500 to $15,000 per violation/day plus CA SB 243 private suits", "year": "2025-2026", "type": "reported", "ref": 14},
+    {"metric": "Maximum DPDP Act penalty for security-safeguard breach vs children's data breach", "market": "IN", "value": "₹250 crore (security) / ₹200 crore (children)", "range": "Up to ₹250 crore (~$29.4M); full enforcement 2027-05-13", "year": "2023-2025", "type": "reported", "ref": 22},
+    {"metric": "CERT-In mandatory cybersecurity incident reporting window and ICT log retention", "market": "IN", "value": "6 hours", "range": "6 hours from detection; 180-day local ICT log retention", "year": "2022-2026", "type": "reported", "ref": 24},
+    {"metric": "Annual cost of GDPR Article 27 EU and UK Representatives for non-European entities", "market": "EU", "value": "€400-€1,500/yr (EU) + £400-£900/yr (UK)", "range": "€800-€2,500/yr combined EU+UK representation", "year": "2026", "type": "estimated", "ref": 25},
+    {"metric": "Italian Garante GDPR fine against Replika (Luka Inc.) for lawful-basis and minor age-gate failures", "market": "EU", "value": "€5,000,000", "range": "Final order May 2025 following emergency restriction", "year": "2025", "type": "reported", "ref": 30},
+    {"metric": "European Accessibility Act microenterprise service exemption thresholds", "market": "EU", "value": "<10 employees AND <=€2,000,000 turnover/balance sheet", "range": "Enforceable since 2025-06-28 for non-exempt services", "year": "2025", "type": "reported", "ref": 41},
+    {"metric": "Minimum statutory damages per violation under California Unruh Act web accessibility suits", "market": "US", "value": "$4,000", "range": "$4,000 minimum per violation + attorneys' fees; >4,000 US suits/yr", "year": "2024-2025", "type": "reported", "ref": 43},
+    {"metric": "Google Play mandatory closed-testing threshold for new personal developer accounts", "market": "global", "value": "12 testers for 14 consecutive days", "range": "Reduced from 20 testers; 0 testers required for DUNS Organisation accounts", "year": "2025-2026", "type": "reported", "ref": 50},
+    {"metric": "Positive Predictive Value (PPV) of suicide mortality prediction models at population rates", "market": "global", "value": "<=1.0%", "range": "0.03%-0.89% in population simulations across 64 models (k=17 studies)", "year": "2019", "type": "reported", "ref": 55},
+    {"metric": "Pooled sensitivity and non-psychiatric PPV of suicidal ideation for later suicide", "market": "global", "value": "41% sensitivity / 0.3% non-psychiatric PPV", "range": "Sensitivity 35%-48%; overall PPV 1.7% (3.9% psychiatric vs 0.3% non-psychiatric)", "year": "2019", "type": "reported", "ref": 56},
+    {"metric": "Relative risk of suicidal behaviour with safety-planning-type interventions (SPTIs)", "market": "global", "value": "0.57", "range": "95% CI 0.40-0.81 (43% relative risk reduction, N=3,536, k=6)", "year": "2021", "type": "reported", "ref": 57},
+    {"metric": "Tele-MANAS active languages and cumulative calls handled across 53 cells", "market": "IN", "value": "20 languages / 4,300,000+ calls", "range": "4.3M-4.7M calls by mid-2026 via 14416 (incorporating merged KIRAN line)", "year": "2026", "type": "reported", "ref": 69},
+    {"metric": "Fractional RCI-registered Clinical Psychologist advisory cost (milestone audit vs monthly retainer)", "market": "IN", "value": "₹45,000-₹100,000 audit | ₹25,000-₹60,000/mo retainer", "range": "₹3,000-₹5,000/hr mid-senior clinical governance rate", "year": "2026", "type": "estimated", "ref": 9},
+    {"metric": "Tech E&O + Cyber insurance annual premium (India baseline vs Global/US with Bodily Injury buyback)", "market": "global", "value": "₹35k-₹90k/yr (IN) | $2,800-$6,500/yr (US/Global BI buyback)", "range": "€1,800-€3,800/yr for EU/UK-only before US expansion", "year": "2026", "type": "estimated", "ref": 71}
+  ],
+  "assumptions_to_test": [
+    "Plain-language pre-Day-1 explicit consent modals (GDPR Art. 9 + Apple 5.1.2(i) third-party AI permission) achieve >=82% onboarding completion and >=90% comprehension.",
+    "Non-clinical scope framing ('Structured self-inquiry, not therapy' + German 'Keine Heilkunde') keeps therapeutic misconception below 5% while preserving >=65% Day 1 start intent.",
+    "A multilingual pre-LLM safety classifier fine-tuned on Hinglish, Tanglish, Dutch, and German entrapment idioms achieves >=99% acute recall with <2.5% false lockouts on queer, caste, and neurodivergent phrasing.",
+    "The acute crisis pause screen (Tele-MANAS 14416 / 988 + Trevor + 3 offline Stanley & Brown micro-prompts + Quick-Exit) earns 100% clinician safe-messaging sign-off and >=85% lived-experience dignity ratings.",
+    "Offering an unconditional 14-day 1-click keepsake refund globally maintains >=9% Day 5 paid conversion with <4% refund requests."
+  ],
+  "risks": [
+    {
+      "risk": "Missed veiled/Hinglish/izzat-coded suicidality or display of defunct helplines (KIRAN) causing unrouted crisis harm and wrongful-death exposure.",
+      "severity": "critical",
+      "mitigation": "Enforce onboarding readiness gates, fail-closed multilingual pre-LLM screening, verified 24/7 Tele-MANAS 14416 + Trevor/Trans Lifeline routing, zero LLM ingestion of acute text, 72h cooling lock, and 90-day hotline verification audits."
+    },
+    {
+      "risk": "Crossing EU Class IIa MDSW (€50k-€250k+), German Heilkunde, or IL/NV ($10k-$15k/violation) unlicensed AI-therapy prohibitions via prompt drift or marketing copy.",
+      "severity": "critical",
+      "mitigation": "Ban PHQ-9/GAD-7, IFS/trauma excavation, and disease-treatment claims; keep 80% human-authored prompts; run automated post-generation output lints; obtain pre-Phase 5 legal borderline memos."
+    },
+    {
+      "risk": "Household shared-phone surveillance or DPDP parental-consent flows outing abused women or closeted LGBTQ+ youth in India.",
+      "severity": "critical",
+      "mitigation": "Enforce strict 18+ zero-retention minor purge without parental notification, Quick-Exit, App-PIN with task-switcher blur, zero-content pings, neutral billing descriptors, and disabled Red/flagged Anniversary emails."
+    },
+    {
+      "risk": "Sensitive reflection breach or third-party ad-pixel leakage triggering ₹250 Cr DPDP, €20M GDPR, FTC HBNR, or WA MHMDA private lawsuits.",
+      "severity": "critical",
+      "mitigation": "Ban all third-party ad/analytics pixels, isolate encrypted regional databases with zero admin read-access to raw reflections, use enterprise zero-training LLM APIs, and wire 6h CERT-In + 72h GDPR/DPBI incident runbooks."
+    },
+    {
+      "risk": "False-positive safety-classifier bias disproportionately locking queer, trans, Dalit, disabled, or neurodivergent users out of benign reflection.",
+      "severity": "high",
+      "mitigation": "Benchmark Layer 2 safety classifiers against counterfactual minimal pairs (WinoQueer, IndiBias, chronic-illness/autistic narratives) prior to Phase 3 launch."
+    },
+    {
+      "risk": "Uninsured psychological-harm defense costs due to standard Tech E&O Bodily Injury / Mental Anguish exclusions (Garcia v. Character Technologies precedent).",
+      "severity": "high",
+      "mitigation": "Maintain a clinician-signed DCB0129-lite Hazard Log and Safety Case from Phase 3, and bind Tech E&O with an explicit Bodily Injury / Mental Anguish buyback before US or Red-tier launch."
+    },
+    {
+      "risk": "Pre-incorporation founder employment IP assignment claims or AGPL-3.0 / unlicensed PDF font contamination.",
+      "severity": "high",
+      "mitigation": "Complete Phase 0 employment-contract legal review and written employer clearance before git init, build on 100% personal hardware, and enforce CI licence gates allowing only MIT/Apache-2.0/BSD/SIL-OFL-1.1."
+    },
+    {
+      "risk": "Dark-pattern or vulnerable-consumer enforcement over Day 5 cliffhanger upsells or distress-state paywalls.",
+      "severity": "medium",
+      "mitigation": "Deliver 100% complete free Day 5 syntheses (drop 'final hardest question'), suppress paid upsells on all acute/concern journeys, and provide unconditional 14-day 1-click refunds."
+    }
+  ],
+  "open_questions": [
+    "What technical API standards and enforcement precedents will India's Data Protection Board issue between Consent Manager activation (Nov 2026) and full DPDP enforcement (May 13, 2027)?",
+    "How will California's Office of Suicide Prevention structure its July 1, 2027 SB 243 annual reporting template, and will state AGs formally exempt finite non-persona reflection tools?",
+    "How will pending US appellate First Amendment challenges to Texas SB 2420 and potential CJEU appeals of Latombe (EU-US DPF) resolve in 2027?",
+    "Which Indian queer- and trans-affirmative NGO crisis lines can expand to 24/7 toll-free coverage to complement state-run Tele-MANAS 14416 during midnight rumination peaks?",
+    "What exact binding premium will Lloyd's/US underwriters quote for a Bodily Injury / Mental Anguish E&O buyback once Study 12 finalises Spiral's corporate domicile?"
+  ]
+}

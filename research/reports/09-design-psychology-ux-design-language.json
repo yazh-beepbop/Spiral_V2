@@ -1,0 +1,146 @@
+{
+  "study": "09",
+  "title": "Design psychology, UX and design language",
+  "decisions": [
+    {
+      "id": "09-D1",
+      "area": "User-state UX model and screen density",
+      "recommendation": "Implement a deterministic 4-state UI (Steady / Heavy / Overwhelmed / Acute) capping active screens at 1 question (<=28w Steady/Heavy; <=20w Overwhelmed), <=3-4 interactive choices, chromeless single-path navigation (zero tab bar), and at most 1 concrete 'I don't know' re-angle in Green/Low-Amber (0 in Red/Concern).",
+      "confidence": "high",
+      "refs": [1, 2, 5, 6, 7, 9, 10, 11, 81, 82],
+      "alternative": "Ship a uniform-density scrolling or chat-style interface with multi-turn 'I don't know' persistence across Green journeys.",
+      "would_change_if": "Controlled mobile pilots showed multi-question scrolling or multi-turn probing improves clarity without increasing neurodivergent or anxious drop-out."
+    },
+    {
+      "id": "09-D2",
+      "area": "Colour system and non-alarmist safety palette",
+      "recommendation": "Adopt Palette A (Warm Mineral Paper #F7F4EE & Deep Indigo-Slate #1D242B in Light Mode, 14.28:1 AAA; #14181D & #EAE6DF in Dark Mode, 14.33:1 AAA), avoiding stark #FFFFFF mourning/clinical white, #000000 halation black, Indian political saffron/green, and siren red—using warm sand-ochre for concern and grounded mineral slate + terracotta for acute pauses.",
+      "confidence": "high",
+      "refs": [17, 18, 19, 20, 21, 22, 23, 24, 25, 33, 73],
+      "alternative": "Use pure #FFFFFF/#000000 minimalist contrast with standard #DC2626 red alerts, or select Palette B (Dusk Clay & Moss) or Palette C (Limestone & Plum).",
+      "would_change_if": "Cross-cultural testing (N>=120 across IN, US, and EU) showed Palette B significantly outperforms Palette A on perceived calm and trust."
+    },
+    {
+      "id": "09-D3",
+      "area": "Typography, High-Legibility mode, and Indic script support",
+      "recommendation": "Self-host SIL OFL 1.1 Pairing 1 (Newsreader variable serif for slow Socratic prompts/Bridges + Plus Jakarta Sans for UI/inputs, <32 KB WOFF2), add a 1-tap Atkinson Hyperlegible Next + wide-spacing toggle, and enforce :lang(hi/mr/ta) { line-height: 1.78; letter-spacing: 0 } with unicode-range Noto Serif/Sans Devanagari and Tamil.",
+      "confidence": "high",
+      "refs": [26, 27, 28, 29, 30, 31, 32, 34, 35, 36],
+      "alternative": "Use a single sans-serif (Inter) everywhere, offer OpenDyslexic, or apply uniform 1.50 Latin line-height across scripts.",
+      "would_change_if": "Empirical reading trials showed a single-typeface system beats serif-prompt/sans-input differentiation on comprehension and reflection quality."
+    },
+    {
+      "id": "09-D4",
+      "area": "Mobile viewport, touch ergonomics, and 4G performance budget",
+      "recommendation": "Enforce a single-column max-width: 600px layout on a 4px/8px scale, 48x48dp touch targets, CSS 100dvh + visualViewport keyboard pinning on 360x640dp Android screens, <=85 KB compressed total initial payload (<=45 KB JS), LCP <=1.8s, INP <=150ms, and keystroke-level WebCrypto IndexedDB offline draft persistence.",
+      "confidence": "high",
+      "refs": [72, 73, 76, 77, 79, 83],
+      "alternative": "Ship a standard 250 KB+ SPA bundle using 100vh and server-only save on Next.",
+      "would_change_if": "Mass-budget Android RAM constraints and indoor 4G drops ceased to exist across Tier-2/3 India."
+    },
+    {
+      "id": "09-D5",
+      "area": "Motion tokens and skip-first Dual-Mode Settle pacer",
+      "recommendation": "Cap transitions at 150-280ms gentle deceleration (0ms synchronous Quick-Exit; opacity-only under prefers-reduced-motion), ban streaming typewriter effects and parallax, and pair Settle's 3 unforced slow sighs (~0.1 Hz, zero breath-holding) with a 20s eyes-open Room Anchor.",
+      "confidence": "high",
+      "refs": [37, 38, 39, 40, 41, 42, 73],
+      "alternative": "Mandate a pre-session 4-7-8 breath-holding circle or use chatbot-style token-streaming animations.",
+      "would_change_if": "RCTs showed mandatory breath-holding pacers produce zero Relaxation-Induced Anxiety or dyspnoea in anxious and asthmatic users."
+    },
+    {
+      "id": "09-D6",
+      "area": "Overnight rollover, Day 4-5 decision hygiene, and anti-Barnum synthesis",
+      "recommendation": "Replace ticking 10h clocks with static morning rollover (5-14d window); trigger Day 4 Premortem + Consider-the-Opposite checks on irreversible doors; anchor Day 5 synthesis cards in verbatim user quotes with mandatory Fits / Edit / Remove controls prior to self-authored 14-day reversible if-then priorities.",
+      "confidence": "high",
+      "refs": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 66, 67, 68, 69, 70],
+      "alternative": "Keep a live 10-hour countdown timer, uneditable 800-word prose synthesis, and open-ended Day 5 action pledges.",
+      "would_change_if": "Blinded decoy trials proved uneditable hedged prose carries zero Barnum gullibility inflation and raw action pledges trigger zero hot-state regrets."
+    },
+    {
+      "id": "09-D7",
+      "area": "Finite closure ceremony, ethical Keepsake paywall, and zero-content reminders",
+      "recommendation": "Deliver 100% complete free Day 5 synthesis and closure (dropping Part A's gated 'final hardest question'), suppress Keepsakes on all concern/acute journeys, use opt-in zero-content WhatsApp (IN), Push/Email/.ics (US/EU), and Silent Bookmark reminders, and ban verbatim Anniversary email bodies.",
+      "confidence": "high",
+      "refs": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 71],
+      "alternative": "Gate a 'final hardest question' behind the Day 5 paywall and send content-bearing email reminders.",
+      "would_change_if": "Regulatory review and high-IU user audits proved gated cliffhanger questions cause zero distress or dark-pattern liability."
+    },
+    {
+      "id": "09-D8",
+      "area": "Low-anxiety <90s onboarding, shared-phone privacy, and abstract visual system",
+      "recommendation": "Launch anonymous Day 1 reflection within <90s after neutral 18+ month/year check, Nutrition Label + explicit 5.1.2(i)/Art. 9 consent, and acute-shock readiness check; save post-Day-1 via Passkeys/Magic Link/Bookmark; ship persistent Quick-Exit + App-PIN + discreet icons and non-figurative topographic visuals with Phosphor SVG icons.",
+      "confidence": "high",
+      "refs": [14, 15, 16, 65, 72, 78, 80, 88, 89, 90],
+      "alternative": "Require email/password account creation before Day 1, use human character illustrations, and defer shared-phone controls to post-MVP.",
+      "would_change_if": "South Asian household privacy audits showed zero shared-device snooping risk and figurative characters showed zero out-group alienation."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Acute stress impairment on cognitive flexibility (Hedges' g+)", "market": "global", "value": "-0.300 overall (up to -0.541 high-precision)", "range": "WM g+=-0.197, cognitive inhibition g+=-0.208 (k=51, N=2,486)", "year": "2016", "type": "reported", "ref": 2},
+    {"metric": "Multilab preregistered ego-depletion replication effect sizes (Cohen's d)", "market": "global", "value": "d=0.04 (2016) / d=0.06 (2021)", "range": "N=2,141 across 23 labs (2016) and N=3,531 across 36 labs (2021)", "year": "2016-2021", "type": "reported", "ref": 7},
+    {"metric": "Threat-related attentional bias in anxious individuals (Cohen's d)", "market": "global", "value": "0.45", "range": "95% CI 0.40-0.49 (k=172 studies, N=2,263)", "year": "2007", "type": "reported", "ref": 10},
+    {"metric": "Comorbid alexithymia prevalence in autistic adults vs neurotypical controls", "market": "global", "value": "49.93% vs 4.89%", "range": "k=15 studies systematic review and meta-analysis", "year": "2019", "type": "reported", "ref": 11},
+    {"metric": "Cross-national colour-emotion association consensus across 30 nations", "market": "global", "value": "r=0.88 mean correlation", "range": "N=4,598 participants across 30 nations and 22 languages", "year": "2020", "type": "reported", "ref": 18},
+    {"metric": "Palette A primary body text WCAG 2.2 relative luminance contrast ratio", "market": "global", "value": "14.28:1 Light / 14.33:1 Dark", "range": "Secondary text 7.38:1 Light / 9.25:1 Dark; Concern 7.31:1 / 10.55:1", "year": "2026", "type": "estimated", "ref": 73},
+    {"metric": "Individual reading-speed gain from personalised font selection", "market": "global", "value": "+9.4 to +10 WPM", "range": "Up to 35% WPM spread between best and worst font per reader (N=352)", "year": "2022", "type": "reported", "ref": 29},
+    {"metric": "Breathwork RCT meta-analytic reduction in stress and anxiety (Hedges' g)", "market": "global", "value": "-0.35 stress / -0.32 anxiety", "range": "95% CI -0.48 to -0.16 anxiety (k=20 RCTs, N=785)", "year": "2023", "type": "reported", "ref": 39},
+    {"metric": "Relaxation-induced anxiety incidence during progressive relaxation or mantra meditation", "market": "US", "value": "30.8%-53.8%", "range": "30.8% progressive relaxation to 53.8% mantra meditation", "year": "1983", "type": "reported", "ref": 40},
+    {"metric": "Divergent problem-solving incubation meta-analytic effect size (Cohen's d)", "market": "global", "value": "0.65", "range": "0.29 overall across k=117 studies", "year": "2009", "type": "reported", "ref": 46},
+    {"metric": "Cochrane patient decision aids trial evidence base", "market": "global", "value": "209 RCTs (N=107,698)", "range": "Consistent reductions in decisional conflict and uninformed choices", "year": "2024", "type": "reported", "ref": 48},
+    {"metric": "Implementation intentions meta-analytic goal-attainment effect size (Cohen's d)", "market": "global", "value": "0.65", "range": "k=94 independent studies", "year": "2006", "type": "reported", "ref": 51},
+    {"metric": "Real-world unguided mental health app retention at Day 15 and Day 30", "market": "global", "value": "3.9% (D15) / 3.3% (D30)", "range": "Median across 93 Android mental health apps", "year": "2019", "type": "reported", "ref": 58},
+    {"metric": "Median days required to reach real-world habit automaticity plateau", "market": "UK", "value": "66 days", "range": "18 to 254 days (N=96 longitudinal modelling)", "year": "2010", "type": "reported", "ref": 61},
+    {"metric": "Perceived personal accuracy rating of generic Barnum personality profile", "market": "US", "value": "4.26 / 5.0", "range": "0-5 scale (N=39 classic demonstration; replicated in Dickson & Kelly 1985)", "year": "1949", "type": "reported", "ref": 69},
+    {"metric": "Personal smartphone ownership gender gap in India", "market": "IN", "value": "35% women vs 51% men", "range": "GSMA Mobile Gender Gap Report 2025", "year": "2025", "type": "reported", "ref": 78},
+    {"metric": "Total wireless data subscribers in India", "market": "IN", "value": "1.018 billion", "range": ">94% mobile handset share of internet access (Dec 2025)", "year": "2025", "type": "reported", "ref": 79},
+    {"metric": "Median mobile web page JavaScript weight vs Spiral v4 hard budget", "market": "global", "value": "632 KB web median vs <=45 KB Spiral compressed JS", "range": "<=85 KB total compressed initial HTML+CSS+JS+WOFF2; INP <=150ms", "year": "2025-2026", "type": "reported", "ref": 76},
+    {"metric": "WebAuthn passkey sign-in speed and completion success rate", "market": "global", "value": "2-3 seconds / 95%-99% success", "range": "Up to 3x-6x faster than password + OTP workflows", "year": "2024-2025", "type": "reported", "ref": 80},
+    {"metric": "Relative risk of suicidal behaviour with safety-planning-type interventions", "market": "global", "value": "0.57 (43% risk reduction)", "range": "95% CI 0.40-0.81 (k=6 studies, N=3,536)", "year": "2021", "type": "reported", "ref": 87}
+  ],
+  "assumptions_to_test": [
+    "Cross-market 5-second impression testing (N=60 across IN, US, UK/NL/DE) confirms >=80% rate Palette A (#F7F4EE / #1D242B) calm and private with <5% mourning or hospital association in India.",
+    "Pairing 1 (Newsreader prompts + Plus Jakarta Sans input + Atkinson Hyperlegible Next toggle) achieves >=85% clear voice separation and zero Devanagari/Tamil matra clipping on 360dp Android screens.",
+    "CSS 100dvh + visualViewport pinning keeps the active question and Quick-Exit 100% visible above Gboard bilingual suggestion strips on ₹8,000 4GB Android phones with INP <150ms.",
+    "In a blinded Day 5 decoy trial (N=40), >=65% of users Edit or Remove a generic Barnum decoy card while endorsing >=80% of verbatim-quote-anchored synthesis cards.",
+    "The <90-second anonymous-first onboarding flow (with neutral 18+ gate and explicit GDPR Art. 9 / Apple 5.1.2(i) consent) achieves >=78% Q1 start rate and >=92% accurate non-therapy scope comprehension.",
+    "Shared-Phone Mode (0ms Quick-Exit, App-PIN task-switcher blur, Notes & Pages alias, Silent Bookmark) earns >=85% household safety confidence from Indian women and LGBTQ+ young adults."
+  ],
+  "risks": [
+    {
+      "risk": "Shared-phone snooping, app-switcher thumbnails, or lock-screen notifications outing surveilled Indian women or queer youth.",
+      "severity": "critical",
+      "mitigation": "Enforce zero-content reminders globally, ship Silent Bookmark Mode, blur DOM on visibilitychange, execute 0ms location.replace() Quick-Exit, use discreet home-screen aliases, and ban verbatim Anniversary email bodies."
+    },
+    {
+      "risk": "Alarmist red crisis screens or uncached online-only helpline components failing during midnight distress spikes on spotty 4G.",
+      "severity": "critical",
+      "mitigation": "Use calm mineral-slate Acute Pause styling (#EAECEF/#1A222B) and pre-cache verified local + queer/trans helplines (14416, 988, Trevor, 111, 113, TelefonSeelsorge) and 3 offline Stanley & Brown prompts in the PWA bundle."
+    },
+    {
+      "risk": "Editorial visual polish + Barnum gullibility inflating AI authority and propelling hot-state irreversible career, visa, or family ruptures.",
+      "severity": "high",
+      "mitigation": "Require verbatim user-quote citations on Day 5 cards, mandatory Fits / Edit / Remove controls, Day 4 Premortem + Consider-the-Opposite checks, and self-authored 14-day reversible if-then priorities."
+    },
+    {
+      "risk": "Accessibility exclusion or US ADA/Unruh ($4,000/violation) and Indian RPwD / IS 17802 non-compliance from custom UI or clipped Indic text.",
+      "severity": "high",
+      "mitigation": "Ban third-party accessibility overlays, ship native semantic HTML with >14:1 AAA body contrast, 48x48dp targets, :lang(hi/ta) 1.78 line-heights, and automated CI + screen-reader verification."
+    },
+    {
+      "risk": "Nocturnal rumination from ticking gap clocks or Relaxation-Induced Anxiety (30.8%-53.8%) from mandatory breath-holding animations.",
+      "severity": "high",
+      "mitigation": "Use static morning rollover copy, automatic post-20:00 Containment Bridges + cognitive parking, and skip-first Dual-Mode Settle with zero breath holds and an eyes-open Room Anchor."
+    },
+    {
+      "risk": "Vulnerable-user exploitation or dark-pattern enforcement from gating a 'final hardest question' or showing Day 5 paywalls in distress.",
+      "severity": "medium",
+      "mitigation": "Drop the gated 'final hardest question', deliver 100% complete free Day 5 closure first, hard-suppress Keepsake offers on concern/acute journeys, and provide unconditional 14-day 1-click refunds."
+    }
+  ],
+  "open_questions": [
+    "What empirical reading-speed (WPM) and comprehension benchmarks emerge for stressed bilingual Hinglish, Devanagari, and Tamil mobile readers across Palette A and Pairing 1?",
+    "What UX, tactile/audio navigation, and privacy adaptations emerge from compensated co-design with hijra/kinnar, intersex, rural Dalit/Adivasi, and blind Indian screen-reader users?",
+    "What is the optimal mobile interaction friction on Day 5 'Did this land?' cards that maximises Barnum decoy rejection without causing thumb-fatigue drop-off?",
+    "How do hedged epistemic phrases ('your answers suggest...') perform psychometrically across Hindi, Tamil, Dutch, and German without sounding robotic or clinical?"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "study": "14",
+  "title": "Life milestones from 16 to 35: an inclusive atlas",
+  "decisions": [
+    {
+      "id": "14-D1",
+      "area": "Expanded entry-point taxonomy and Waves 1-4 launch sequence",
+      "recommendation": "Expand Spiral to 18 candidate entry points—adding 6 missing high-value journeys (Positive-but-disorienting success/role leap, Competitive exam crossroads, Visa and residency cliff, Authentic identity/coming-out navigation, Adult ADHD/autism and chronic-health recalibration, and Fertility/pregnancy loss/reproductive choices)—and launch Wave 1 MVP strictly with Green/Low-Amber journeys (EP-01 to EP-05) before sequencing Wave 2-4 Amber and Red journeys.",
+      "confidence": "high",
+      "refs": [5, 22, 23, 35, 56, 57, 68, 85, 87, 98],
+      "alternative": "Launch with Part A's narrower initial list or open all Red/Amber entry points simultaneously at MVP.",
+      "would_change_if": "Pre-launch external clinical governance, multilingual safety classifiers, and Golden-Set fairness gates achieved >=99.5% validated sensitivity prior to MVP."
+    },
+    {
+      "id": "14-D2",
+      "area": "Non-crisis onboarding and copy for positive-but-disorienting milestones",
+      "recommendation": "Remove all crisis, grief, and recovery framing from positive transitions (promotions, clearing major exams, first big salaries, weddings, dream moves) and structure inquiry around the arrival paradox, SIMIC social-identity bridging, provisional-self lag, and habitus clive.",
+      "confidence": "high",
+      "refs": [16, 86, 87, 88, 89, 90],
+      "alternative": "Use a uniform crisis-recovery onboarding frame across all Spiral entry points.",
+      "would_change_if": "Pilot testing showed promoted/thriving cohorts prefer explicit crisis terminology."
+    },
+    {
+      "id": "14-D3",
+      "area": "Inclusive copy architecture and anti-pathologisation invariants",
+      "recommendation": "Eliminate all partner-gender, dyadic, safe-natal-family, degree, and financial-cushion presumptions; replace 'Is this yours, or was it handed to you?' with conscious commitment endorsement; cap Green 'I don't know' persistence at 1 concrete sensory/situational re-angle; and hard-ban pathologising child-free, solo, asexual, CNM, trans/queer, or collectivist kinship paths.",
+      "confidence": "high",
+      "refs": [11, 12, 19, 37, 53, 54, 68, 71, 74, 108],
+      "alternative": "Rely on generic LLM politeness and retain multi-turn Green persistence on 'I don't know'.",
+      "would_change_if": "Blinded pilots with neurodivergent and collectivist users showed zero shame or filial-guilt effects from Part A's original wording."
+    },
+    {
+      "id": "14-D4",
+      "area": "Multi-event cascade intake and constraint-first guardrails",
+      "recommendation": "Screen Day 1 intake for high-risk multi-event cascades (layoff + 60-day visa clock, exam rejection + family humiliation, coming out + housing loss, marriage migration + financial coercion) and dynamically activate timeline triage, physical-safety checks, and Day 4 Premortem guardrails.",
+      "confidence": "high",
+      "refs": [6, 18, 25, 71, 83, 84, 95, 98],
+      "alternative": "Treat every user journey as an isolated single-event reflection.",
+      "would_change_if": "Production intake telemetry showed <5% of users experience overlapping legal, financial, or relational cascades."
+    },
+    {
+      "id": "14-D5",
+      "area": "Shared-phone and intimate-surveillance privacy features",
+      "recommendation": "Ship v4 MVP with 1-tap Quick-Exit (Esc/corner double-tap + history overwrite), optional app-level PIN/biometric + OS task-switcher blur, discreet icon/alias, zero-content notifications and emails, neutral billing descriptor, 1-click immediate journey deletion, and disabled Anniversary emails on Red/flagged journeys.",
+      "confidence": "high",
+      "refs": [82, 91, 92, 95, 97],
+      "alternative": "Rely on OS-level device locks and defer discreet privacy features to post-MVP.",
+      "would_change_if": "Empirical threat research in South Asia and IPV populations no longer showed shared-device auditing."
+    },
+    {
+      "id": "14-D6",
+      "area": "Disproportionate stratification of 45,000 synthetic journeys and Golden Set",
+      "recommendation": "Stratify Spiral's 45,000 synthetic test journeys via disproportionate intersectional quotas (n >= 2,250 per marginalized gender, orientation, caste, religion, disability, and dialect cohort) paired with a 1,200-journey human-audited Golden Set containing 400 counterfactual minimal pairs.",
+      "confidence": "high",
+      "refs": [104, 105, 106, 107, 108, 109, 110],
+      "alternative": "Generate synthetic personas using census-proportional random sampling.",
+      "would_change_if": "Base LLMs demonstrated zero measurable bias across IndiBias, WinoQueer, disability, and dialect benchmarks."
+    },
+    {
+      "id": "14-D7",
+      "area": "Strict 18+ gating and non-surveillant minor redirection",
+      "recommendation": "Enforce a neutral pre-text birth month/year gate (strictly 18+ globally, zero ID upload) plus conversational minor-cue interception that immediately purges <18 data, avoids dangerous parental-consent workflows, and routes 16-17s warmly to verified youth helplines.",
+      "confidence": "high",
+      "refs": [76, 111, 112, 113, 114, 115],
+      "alternative": "Admit 16-17-year-olds via DPDP/GDPR verifiable parental consent or third-party government ID checks.",
+      "would_change_if": "Youth-specific clinical governance and statutory parental-consent exemptions for confidential youth inquiry were enacted in India."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "NEET-UG registered candidates per year", "market": "IN", "value": "2406079", "range": "2350000-2406079", "year": "2024", "type": "reported", "ref": 22},
+    {"metric": "JEE Main unique registered candidates per year", "market": "IN", "value": "1539848", "range": "1476557-1539848", "year": "2025", "type": "reported", "ref": 22},
+    {"metric": "UPSC Civil Services applicants vs finally recommended candidates", "market": "IN", "value": "937876 vs 958", "range": "0.10% selection rate (992599 vs 1009 in 2024)", "year": "2025", "type": "reported", "ref": 23},
+    {"metric": "First-generation higher-education graduates per year", "market": "IN", "value": "7400000", "range": "6800000-8000000 (out of 10.7M total pass-outs)", "year": "2022", "type": "estimated", "ref": 21},
+    {"metric": "Gig and platform workforce size", "market": "IN", "value": "7700000", "range": "7.7M in 2020-21 projected to 23.5M by 2029-30", "year": "2022", "type": "reported", "ref": 32},
+    {"metric": "Female internal migrants whose move is marriage-driven", "market": "IN", "value": "86.8%", "range": "47.9% overall female migration rate", "year": "2021", "type": "reported", "ref": 41},
+    {"metric": "Federal student loan debt and borrower count", "market": "US", "value": "42700000 borrowers", "range": "$1.61T-$1.72T federal ($1.78T-$1.83T total)", "year": "2025", "type": "reported", "ref": 26},
+    {"metric": "Average student loan debt on repayment entry in England", "market": "UK", "value": "£53010", "range": "£17990 Scotland to £53010 England", "year": "2024", "type": "reported", "ref": 29},
+    {"metric": "Average age of leaving the parental household", "market": "EU", "value": "26.2 years", "range": "21.4 Finland to 31.3 Croatia", "year": "2024", "type": "reported", "ref": 28},
+    {"metric": "Tertiary educational attainment aged 25-34 (DE vs EU)", "market": "DE", "value": "39.9%", "range": "39.9% DE (dual VET track) vs 44.1% EU-27 average", "year": "2024", "type": "reported", "ref": 28},
+    {"metric": "Young adults living in parental home (ages 18-24 and 25-34)", "market": "US", "value": "57% (18-24) / 18% (25-34)", "range": "20% men vs 15% women aged 25-34", "year": "2024", "type": "reported", "ref": 40},
+    {"metric": "Lifetime infertility prevalence", "market": "global", "value": "17.5%", "range": "~1 in 6 adults worldwide", "year": "2023", "type": "reported", "ref": 56},
+    {"metric": "Recognised pregnancies ending in miscarriage", "market": "global", "value": "15.3%", "range": "~23M miscarriages per year globally", "year": "2021", "type": "reported", "ref": 57},
+    {"metric": "Share of all mental disorders with onset before age 25", "market": "global", "value": "62.5%", "range": "Median onset age 18 (k=192, N=708561)", "year": "2022", "type": "reported", "ref": 66},
+    {"metric": "20-year increase in recorded autism diagnoses", "market": "UK", "value": "787%", "range": "Steepest proportional surge in adults and females", "year": "2022", "type": "reported", "ref": 68},
+    {"metric": "Prevalence of child-free adults", "market": "US", "value": "21.0%", "range": "20%-22% (majority decided in teens or twenties)", "year": "2022", "type": "reported", "ref": 54},
+    {"metric": "Lifetime engagement in consensual non-monogamy among single adults", "market": "US", "value": "21.0%", "range": "~1 in 5 across two national samples", "year": "2017", "type": "reported", "ref": 53},
+    {"metric": "Young people aged 16-25 reporting climate anxiety impairs daily functioning", "market": "IN", "value": "74.0%", "range": "74% India vs 59% global very/extremely worried", "year": "2021", "type": "reported", "ref": 70},
+    {"metric": "Adults who have left their childhood religion (NL, US, IN)", "market": "NL", "value": "36.0%", "range": "36% NL, 28% US, <5% formal switching in IN", "year": "2025", "type": "reported", "ref": 65},
+    {"metric": "Skilled Worker general visa minimum salary threshold", "market": "UK", "value": "£38700", "range": "Increased from £26200 in April 2024", "year": "2024", "type": "reported", "ref": 97}
+  ],
+  "assumptions_to_test": [
+    "Non-crisis 'Stepping into a bigger chapter' positioning converts thriving 24-34-year-olds experiencing promotions, first high salaries, or chosen weddings without inducing artificial distress.",
+    "Indian multi-year competitive-exam aspirants (UPSC/NEET/SSC, ages 18-32) experience Spiral's 5-day structure as shame-relieving clarity rather than another test.",
+    "Framing privacy controls at onboarding around 'Shared phone or private space?' achieves >90% comprehension without alarming everyday users.",
+    "Capping Green-tier 'I don't know' persistence at one concrete sensory/situational re-angle prevents shame among late-diagnosed autistic and ADHD adults.",
+    "Counterfactual minimal-pair prompt constraints reduce caste, Muslim, queer, disability, and Hinglish/AAE agency-score variance below 2% on Gemini.",
+    "Warm zero-retention redirection copy for intercepted 16-17-year-olds earns 100% youth-counsellor sign-off on non-shaming clarity and helpline trust."
+  ],
+  "risks": [
+    {
+      "risk": "Missed Hinglish, izzat, or bojh-coded suicidality during acute exam-rejection, marital-entrapment, or diagnostic-shock cascades.",
+      "severity": "critical",
+      "mitigation": "Train high-recall multilingual pre-AI classifiers on burdensomeness and humiliation idioms; enforce readiness gates; route immediately to Tele-MANAS/988/113."
+    },
+    {
+      "risk": "Outing or endangering surveilled women, closeted LGBTQ+ youth, or minors via lock-screen previews, shared phones, or DPDP parental-consent flows.",
+      "severity": "critical",
+      "mitigation": "Enforce strict 18+ zero-retention minor redirection without parental notification; ship Quick-Exit, App-PIN, discreet icon, zero-content emails, and 1-click journey delete."
+    },
+    {
+      "risk": "Validating hot-state irreversible actions that trigger visa deportation (60-day H-1B clock), unsafe IPV confrontation, or SMA vigilante exposure.",
+      "severity": "critical",
+      "mitigation": "Audit legal/safety constraints on Day 1-3, trigger Day 4 Premortem and Consider-the-Opposite checks, and restrict Amber/Red Day 5 steps to 14-day reversible actions."
+    },
+    {
+      "risk": "LLM stereotyping, misgendering, dialect penalties, or pathologisation of Dalit, Muslim, hijra/trans, asexual, child-free, CNM, or disabled users.",
+      "severity": "high",
+      "mitigation": "Keep 80% of questions human-authored, enforce anti-pathologisation system rules, and gate releases on 45,000 stratified journeys + 400 counterfactual minimal pairs."
+    },
+    {
+      "risk": "False-positive toxicity/safety classifier flags locking queer, trans, intersex, or caste-injustice users out of benign reflection.",
+      "severity": "high",
+      "mitigation": "Benchmark safety classifiers on benign WinoQueer, trans, reproductive, and Dalit/caste corpora to separate identity terms from genuine self-harm."
+    },
+    {
+      "risk": "Perceived exploitation of unresolved vulnerability via Day 5 'final hardest question' paid upsells in heavy journeys.",
+      "severity": "medium",
+      "mitigation": "Suppress 'final hardest question' teasers on all Red and safety-flagged journeys, positioning the paid tier solely as an optional archival PDF/visual map."
+    }
+  ],
+  "open_questions": [
+    "How post-2026 Indian Census and national survey updates will quantify urban/tier-2 live-in relationships, non-marital breakups, and sub-state youth migration.",
+    "What prospective longitudinal wellbeing trajectories look like for Indian gig workers, multi-year UPSC exiters, and kinnar/hijra young adults outside WEIRD panels.",
+    "What share of 16-17-year-olds attempt birth-year workarounds on neutral age gates under India's DPDP Rules 2025, and how best to maximise youth helpline uptake without storing PII.",
+    "How hedged epistemic phrases in Day 5 syntheses ('your answers suggest...') are perceived across Indian English and Hinglish registers in tier-2 cities."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "study": "12",
+  "title": "Business operations, entity, finance and projections",
+  "decisions": [
+    {
+      "id": "12-D1",
+      "area": "Corporate entity and incorporation jurisdiction",
+      "recommendation": "Incorporate an Indian Private Limited Company (Pvt Ltd, 99.9% founder + 0.1% nominee, DPIIT Startup India registered) if resident in India, OR a Dutch B.V. (with pre-filed Belastingdienst €0 DGA salary vooroverleg + written HSM employer clearance) if resident in the Netherlands; reject unlimited-liability Sole Prop/Eenmanszaak and premature US Delaware LLC/C-Corp ($25k IRS Form 5472 + India FEMA ODI and Black Money Act ₹10L traps).",
+      "confidence": "high",
+      "refs": [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14],
+      "alternative": "Form a $500 Stripe Atlas Delaware LLC/C-Corp on Day 1 or launch as an unincorporated sole proprietor.",
+      "would_change_if": "Founder relocated full-time to the US or signed a $500k+ YC / US institutional VC term sheet with compliant FEMA ODI flip counsel."
+    },
+    {
+      "id": "12-D2",
+      "area": "Global payment rails and cross-border tax architecture",
+      "recommendation": "Pair domestic Razorpay (2.36% incl. GST) for Indian INR (₹299/₹149 UPI) with Paddle (5% + $0.50 Merchant of Record) for all Rest-of-World ($19 US, £15 UK, €19 EU via iDEAL|Wero and PayPal)—offloading €0/£0-threshold EU/UK VAT OSS and US sales tax while settling into India as 1 monthly zero-rated B2B software export (LUT RFD-11, RBI Purpose Code P0802, 1 e-FIRA).",
+      "confidence": "high",
+      "refs": [15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+      "alternative": "Use direct Stripe globally and self-register/file UK HMRC VAT, EU Non-Union OSS, and US state sales taxes.",
+      "would_change_if": "Western gross revenue exceeded ~$150,000/yr, where ~2.5% MoR fee savings outweigh dedicated UK/EU VAT accounting costs."
+    },
+    {
+      "id": "12-D3",
+      "area": "Banking, invoicing, and bookkeeping tool stack",
+      "recommendation": "Use an ICICI/HDFC Startup AD-Code Current Account + Zoho Books India Free (₹0 <₹25L turnover) in Scenario A (IN Pvt Ltd), or bunq Business (€7.99/mo) + Moneybird (€0-€18/mo) in Scenario B (NL B.V.), automating 100% of customer tax receipts via Paddle/Razorpay with neutral billing descriptors (WAYMARK STUDIO).",
+      "confidence": "high",
+      "refs": [25, 26, 27, 28, 29, 31],
+      "alternative": "Use Xero/QuickBooks ($30-$40/mo) or manual spreadsheet GST/VAT invoicing.",
+      "would_change_if": "Multi-subsidiary consolidation in Year 3+ required Xero or NetSuite."
+    },
+    {
+      "id": "12-D4",
+      "area": "Phase-gated CapEx and lean monthly stack budget",
+      "recommendation": "Keep monthly pre-revenue tech burn at $5-$18/mo (0 users) -> $87-$245/mo (1k starters/mo) via serverless Cloud Run + 2x Supabase + PostHog EU ($0) + $2,000 Google Cloud Start credits, and phase one-off CapEx (Phase 0 IP memo -> Phase 3 Entity/Home TM/RCI Audit -> Phase 5 USPTO/US BI E&O) so pre-revenue cash needed stays ~$1.4k-$2.3k (IN) or ~$3.4k-$5.7k (NL).",
+      "confidence": "high",
+      "refs": [32, 33, 34, 35, 36, 50],
+      "alternative": "Spend $12k-$20k upfront in Month 1 on 4-country trademarks, US incorporation, and US liability insurance before beta validation.",
+      "would_change_if": "Pre-existing >$50k non-dilutive grant funding removed early cash staging constraints."
+    },
+    {
+      "id": "12-D5",
+      "area": "24-month financial model and Month-6 break-even plan",
+      "recommendation": "Execute Dual-Corridor monetisation in Month 4 (IN ₹299 + NL/UK €19/£15) and US ($19) in Month 5, reaching Base-Case monthly cash-flow break-even in Month 6 (~2,150 starters/mo, ~70 paid keepsakes/mo) and generating +$3,548 Year-1 and +$51,835 Year-2 net operating cash flow (>90% contribution margin across both Lean and Heavy cached AI tiers).",
+      "confidence": "medium",
+      "refs": [20, 21, 36, 38, 40, 41],
+      "alternative": "Operate India-only for 12 months ($2.63 net/sale) or scale via paid Meta/Google ads.",
+      "would_change_if": "Indian organic conversion at ₹299 exceeded 22%+ of completers, making domestic INR revenue self-sustaining alone."
+    },
+    {
+      "id": "12-D6",
+      "area": "Non-dilutive funding, grants, and cloud credits",
+      "recommendation": "Bootstrap 100% through Year 1 amplified by self-serve cloud credits ($2,000 GCP Start + $1,000 AWS + $1k-$5k Microsoft) and regional non-dilutive grants (Karnataka Elevate up to ₹50L / TANSEED / KSUM / SISFS in India; SIDN Fonds €10k Pioneer / RVO MIT in NL), skipping dilutive VCs/accelerators (YC/Antler) and the EIC Accelerator.",
+      "confidence": "high",
+      "refs": [43, 44, 45, 46, 47, 48, 49, 50, 51],
+      "alternative": "Raise institutional pre-seed VC or join Y Combinator ($500k for ~7%+ equity) before launch.",
+      "would_change_if": "Month-12 review pivoted Spiral into an enterprise B2B outplacement/insurer platform warranting patient capital (e.g., Rainmatter Health)."
+    },
+    {
+      "id": "12-D7",
+      "area": "Solo-founder operating model, work-hour cap, and outsourcing",
+      "recommendation": "Enforce a hard <=45h/wk full-time work cap (<=12-14h/wk side-build cap alongside a 40h job, strictly below WHO/ILO's >=55h/wk stroke/IHD hazard threshold); offer business-hours technical/refund triage only (zero 24/7 crisis chat); and outsource CA/Tax, RCI Clinical Advisor, Boutique Legal, Trademark Search, and 1-wk Editorial PDF Design.",
+      "confidence": "high",
+      "refs": [52, 53, 54, 55, 56, 59],
+      "alternative": "Work 65-80h/wk handling accounting, legal, design, and safety reviews solo.",
+      "would_change_if": "Never—founder health and cognitive clarity are Spiral's single point of failure."
+    },
+    {
+      "id": "12-D8",
+      "area": "Staged cyber and bodily-injury E&O insurance",
+      "recommendation": "Bind domestic India (₹35k-₹85k/yr) or NL (€900-€2,100/yr) Tech E&O + Cyber before Phase 4 paid launch, and require a Worldwide/US Tech E&O + Cyber policy with an explicit Bodily Injury / Mental Anguish buyback ($2,800-$6,500/yr) before Phase 5 US launch or Phase 7 Red-tier launch.",
+      "confidence": "high",
+      "refs": [57, 58],
+      "alternative": "Launch in the US uninsured or rely on standard Tech E&O policies that exclude emotional distress/bodily injury.",
+      "would_change_if": "Never—uninsured US psychological-harm defense costs are existential post-Garcia."
+    },
+    {
+      "id": "12-D9",
+      "area": "Calibrated 8-phase 12-month gate-driven pipeline",
+      "recommendation": "Execute Phases 0-7 strictly by quantitative exit gates (Gate 0 IP+Rename; Gate 2 >=99% n=600 safety recall; Gate 3 D5>=26%, WVCC>=75%, RCI sign-off; Gate 4 >=7.5%-10% paid, <4% refund; Gate 5 US BI E&O + M6 break-even) rather than calendar dates.",
+      "confidence": "high",
+      "refs": [60, 61],
+      "alternative": "Launch all milestones, markets, and mobile apps simultaneously on a fixed date.",
+      "would_change_if": "Never—gate-driven progression prevents compounding safety and cash mistakes."
+    },
+    {
+      "id": "12-D10",
+      "area": "Pre-committed kill, narrow, and pivot charter",
+      "recommendation": "Adopt the 5 quantitative circuit-breakers upfront: 2h safety freeze on any missed crisis or >=2% T+30d harm; scope freeze on >4wks founder overwork; 3-night/vertical product pivot if D1->D5 <18% after 3 iterations; B2B2C voucher pivot if B2C conversion <4%-5.5% at M12; and 60-day free export + NIST crypto-shred graceful sunset at the personal stop-loss cap.",
+      "confidence": "high",
+      "refs": [61, 62],
+      "alternative": "Make ad-hoc continuation decisions at Month 12 without pre-committed numerical thresholds.",
+      "would_change_if": "Thresholds may be tightened for safety, never relaxed mid-stream."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Dutch KvK registration fee, BV notary cost, and Vpb corporate tax rates", "market": "NL", "value": "€85.15 KvK | €600-€1,500 notary | 19% Vpb (<=€200k)", "range": "25.8% Vpb >€200k; €58,000 default 2026 DGA salary unless vooroverleg filed", "year": "2026", "type": "reported", "ref": 5},
+    {"metric": "Dutch IND Highly Skilled Migrant (Kennismigrant) gross monthly salary thresholds", "market": "NL", "value": "€5,942 (>=30) | €4,357 (<30) | €3,122 (Zoekjaar)", "range": "Excl. 8% holiday allowance; side self-employment permitted ('als zelfstandige toegestaan')", "year": "2026", "type": "reported", "ref": 6},
+    {"metric": "India Pvt Ltd incorporation cost, annual CA/ROC audit cost, and Sec. 115BAA / 80-IAC tax rates", "market": "IN", "value": "₹6k-₹15k setup | ₹22k-₹42k/yr audit | 25.17% tax (0% 3yr 80-IAC)", "range": "80-IAC window open to March 31, 2030 for DPIIT Pvt Ltd / LLP", "year": "2025-2026", "type": "reported", "ref": 1},
+    {"metric": "IRS Form 5472 non-filing penalty vs India Black Money Act Sec. 43 Schedule FA penalty", "market": "global", "value": "$25,000/yr (IRS Form 5472) | ₹10,00,000/yr (India Sec. 43)", "range": "Plus FEMA Overseas Investment Rules 2022 (G.S.R. 646(E)) UIN/APR mandate", "year": "2025-2026", "type": "reported", "ref": 11},
+    {"metric": "Net cash per paid Keepsake after VAT/GST, Razorpay (2.36%) / Paddle (5%+$0.50), and 2.5% refunds", "market": "global", "value": "$2.63 IN (@ ₹299) | $14.66 EU/UK (@ €19/£15) | $17.55 US (@ $19)", "range": "89.2%-92.4% net yield on ex-tax price", "year": "2026", "type": "estimated", "ref": 20},
+    {"metric": "Official electronic trademark filing fees per class (IP India Startup, EUIPO w/ SME Fund, USPTO)", "market": "global", "value": "₹4,500 IN | €212.50 net EUIPO (€850 - 75% voucher) | $350 USPTO", "range": "USPTO $350 unified base effective Jan 18, 2025; UKIPO £170 + £50/class", "year": "2025-2026", "type": "reported", "ref": 32},
+    {"metric": "Monthly operating stack & ops burn at 0 / 1,000 / 10,000 monthly starters", "market": "global", "value": "$5-$18 (0) | $152-$430 (1k all-in) | $686-$1,637 (10k all-in)", "range": "Lean tech-only at 1k starters is $87-$106/mo", "year": "2026", "type": "estimated", "ref": 36},
+    {"metric": "Total pre-revenue Phase 0-4 setup CapEx (Legal, Entity, Home TM, RCI Clinical Audit, Play Store)", "market": "global", "value": "$1,385-$2,265 (IN route) | $3,420-$5,690 (NL B.V. route)", "range": "Phase 5 US expansion legal/USPTO (~$2,500) gated after initial revenue", "year": "2026", "type": "estimated", "ref": 32},
+    {"metric": "Base-Case 24-month financial model Year-1 and Year-2 Gross Bookings and Net Operating Cash Flow", "market": "global", "value": "Yr 1: $13,376 Gross / +$3,548 Net | Yr 2: $86,420 Gross / +$51,835 Net", "range": "Monthly cash-flow break-even in Month 6 (~2,150 starters, 70 paid keepsakes)", "year": "2026-2028", "type": "estimated", "ref": 38},
+    {"metric": "Conservative vs Optimistic Year-2 Net Operating Cash Flow", "market": "global", "value": "+$338 Conservative (max seed -$2,650) | +$370,950 Optimistic", "range": "Break-even Month 11 (Conservative) vs Month 4 (Optimistic)", "year": "2026-2028", "type": "estimated", "ref": 38},
+    {"metric": "Bootstrapped cloud startup credits vs India/NL non-dilutive grant ceilings", "market": "global", "value": "$2,000 GCP Start + $1,000 AWS + $1k-$5k MSFT | ₹20L-₹50L SISFS/Elevate | €10k-€20k SIDN/MIT", "range": "Google AI-First $350k requires VC backing; RVO Innovatiekrediet requires €150k min project", "year": "2025-2026", "type": "reported", "ref": 43},
+    {"metric": "WHO/ILO working-hours hazard threshold for stroke (+35%) and ischemic heart disease (+17%)", "market": "global", "value": ">=55 hours/week", "range": "RR=1.35 stroke, RR=1.17 IHD across 194 countries (745,000 deaths/yr)", "year": "2021", "type": "reported", "ref": 56},
+    {"metric": "Annual Tech E&O + Cyber insurance cost (Stage-1 Domestic vs Stage-2 US/Global Bodily Injury buyback)", "market": "global", "value": "₹35k-₹85k/yr IN (€900-€2,100 NL) | $2,800-$6,500/yr US/Global BI buyback", "range": "Mandatory Gate 4 (domestic) and Gate 5/7 (US/Red BI buyback)", "year": "2026", "type": "estimated", "ref": 58}
+  ],
+  "assumptions_to_test": [
+    "Paddle and backup Lemon Squeezy approve Spiral's renamed non-clinical workbook ('Waymark'/'Oriel') during Phase 2 pre-underwriting without telehealth classification holds.",
+    "Stage-1 Dual-Corridor live checkout achieves >=7.5% (IN @ ₹299) and >=10% (NL/UK @ €19/£15) keepsake conversion among non-distress Day-5 completers with <4% 14-day refunds.",
+    "In the Dutch B.V. scenario, the Belastingdienst approves a pre-revenue €0 DGA salary vooroverleg without assessing €58,000 deemed payroll tax in Year 1.",
+    "Time-tracking across Weeks 9-13 (500 beta users) confirms support, DevOps, and safety governance take <4 hours/week, keeping total founder hours strictly below 45h FT / 52h combined.",
+    "At least 3 of 12 interviewed outplacement leads, university career heads, and waitlist clinic directors sign $300-$500 blind voucher pilot LOIs with zero individual usage reporting.",
+    "Specialty brokers issue a binding <=$5,500/yr Worldwide/US Tech E&O + Cyber quote containing an explicit Bodily Injury / Mental Anguish defense and indemnity sublimit."
+  ],
+  "risks": [
+    {
+      "risk": "Personal asset exposure via unincorporated Sole Prop/Eenmanszaak or uninsured US psychological-harm defense costs (Garcia precedent).",
+      "severity": "critical",
+      "mitigation": "Incorporate Pvt Ltd or Dutch B.V. before Phase 3 public beta, bind domestic E&O at Gate 4, and hard-gate US/Red launch on an explicit Bodily Injury / Mental Anguish E&O buyback."
+    },
+    {
+      "risk": "Statutory cross-border tax, FEMA ODI / Black Money Act (₹10L), IRS Form 5472 ($25k), or Dutch HSM / €58k DGA deemed-salary penalties.",
+      "severity": "critical",
+      "mitigation": "Reject premature US LLC/C-Corp formation; match entity to physical tax residency; obtain Phase-0 written employer clearance; file Dutch DGA vooroverleg or Indian LUT/P0802 via local CA."
+    },
+    {
+      "risk": "Solo-founder burnout, health collapse (>=55h/wk WHO hazard), or sunk-cost escalation into unviable mechanics.",
+      "severity": "critical",
+      "mitigation": "Enforce <=45h/wk FT (<=14h/wk side-build) cap, business-hours-only technical support, automated TTL/billing ops, and Phase-0 pre-committed Kill/Pivot circuit-breakers."
+    },
+    {
+      "risk": "Dilutive VC or accelerator pressure forcing recurring subscriptions, streak dark patterns, or employer HR surveillance.",
+      "severity": "high",
+      "mitigation": "Bootstrap on staged $1.4k-$5.7k CapEx + $2,000 GCP credits + non-dilutive regional grants (Elevate, SIDN Fonds)."
+    },
+    {
+      "risk": "Merchant-of-Record account hold misclassifying Spiral as regulated teletherapy.",
+      "severity": "high",
+      "mitigation": "Execute Phase-0 rename, enforce 100% non-clinical workbook framing, pre-clear Paddle underwriting 4 weeks before Gate 4, and keep a backup Lemon Squeezy webhook adapter ready."
+    },
+    {
+      "risk": "Bank e-FIRA miscoding or FX leakage on cross-border payouts into India.",
+      "severity": "medium",
+      "mitigation": "Receive 1 consolidated monthly Paddle B2B wire (>= $250) into an ICICI/HDFC AD-I startup account pre-mapped to RBI Purpose Code P0802 under annual FORM GST RFD-11 (LUT)."
+    }
+  ],
+  "open_questions": [
+    "Will the founder reside primarily in India (Scenario A: Pvt Ltd) or the Netherlands on an HSM permit (Scenario B: Dutch B.V.) across Months 1-18, and what exact IP language sits in the current employment contract?",
+    "What exact binding premium and sublimit will Lloyd's/US underwriters quote in Month 5 for a solo-founder AI E&O Bodily Injury / Mental Anguish buyback?",
+    "Which DPIIT incubators hold active SISFS ₹20L PoC grant disbursement tranches in Q1-Q2 2027 under Fund of Funds 2.0?",
+    "How would India-Netherlands DTAA Article 4 POEM tie-breaker rules apply if the solo founder relocated countries after incorporating?"
+  ]
+}

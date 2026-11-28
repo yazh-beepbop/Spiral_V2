@@ -1,0 +1,131 @@
+{
+  "study": "15",
+  "title": "Theoretical foundations: the mind stack, evidence and boundaries",
+  "decisions": [
+    {
+      "id": "15-D1",
+      "area": "Foundational mind-stack architecture",
+      "recommendation": "Retire the computer hardware/firmware/software metaphor externally and architect Spiral internally around a 7-Layer Bidirectional Bio-Psycho-Eco-Social Mind Stack, intervening directly only at Layers 6-4 (Narrative/Values, Appraisals/Priors, Habitual Coping), lightly/optionally at Layers 3-2 (Affect chips, <75s Settle, Sleep spacing), context-mapping Layer 7 (Culture/Constraints), and never claiming direct Layer 1 neural rewiring.",
+      "confidence": "high",
+      "refs": [1, 3, 6, 7, 8, 9, 20, 38, 93],
+      "alternative": "Retain the founder's computing stack (Active Inference = software, CBT/IFS = firmware, Neuroscience = hardware) in product docs and copy.",
+      "would_change_if": "None scientifically—hardware/software separation is refuted in biological neuroscience; user testing could only justify simplified pedagogical analogies, not biological equivalence."
+    },
+    {
+      "id": "15-D2",
+      "area": "Core questioning and dialogic engine",
+      "recommendation": "Build Spiral's prompt architecture on Grade A dialogic and behavioural foundations—Motivational Interviewing autonomy-support and zero righting reflex, ACT values-before-options and cognitive defusion, concrete how/what Socratic inquiry (<28 words), SFBT exception/scaling prompts, and Clean non-leading mirroring—using Active Inference solely as an internal pacing heuristic.",
+      "confidence": "high",
+      "refs": [11, 14, 60, 61, 62, 66, 67, 69, 70, 74, 127],
+      "alternative": "Anchor prompt generation on IFS parts dialogues, Coherence Therapy schema-erasure, or unconstrained empathetic LLM chat.",
+      "would_change_if": "Large, independent, low-bias dismantling RCTs validated self-guided AI IFS or reconsolidation protocols without adverse events."
+    },
+    {
+      "id": "15-D3",
+      "area": "Multiplicity and parts boundary",
+      "recommendation": "Ground internal ambivalence in Hermans's Dialogical Self Theory (I-positions), permitting ordinary lowercase phrasing ('part of you... while another part...') while enforcing a hard lexical and clinical ban on IFS (Managers, Firefighters, Exiles, Unburdening) and inner-child regression.",
+      "confidence": "high",
+      "refs": [52, 53, 54, 55, 56],
+      "alternative": "Incorporate self-guided IFS protector/exile mapping as Spiral's middle firmware mechanic.",
+      "would_change_if": "Multi-site active-control RCTs proved unguided digital IFS parts work is safe and superior to standard values/MI inquiry in subclinical/Amber cohorts."
+    },
+    {
+      "id": "15-D4",
+      "area": "Cultural and structural reframing of the core pattern question",
+      "recommendation": "Replace Part A's 'Is this yours, or was it handed to you?' with SDT/autonomous-relatedness three-way commitment sorting (stand behind / renegotiate / set down + real cost), enforce structural anti-gaslighting rules (caste, racism, visa law, poverty), and keep default UI copy 100% secular ('Deep Roots, Secular Surface').",
+      "confidence": "high",
+      "refs": [80, 81, 85, 86, 93, 94, 95, 121, 122],
+      "alternative": "Keep binary 'yours vs handed to you' wording or introduce explicit Sanskrit (svadharma/karma) terms in Indian UI copy.",
+      "would_change_if": "Blinded comprehension and trust trials across Hindu, Muslim, Dalit Buddhist, Christian, Sikh, and secular tier-2/metro Indian cohorts showed zero alienation or filial-guilt spikes."
+    },
+    {
+      "id": "15-D5",
+      "area": "Overnight spacing, Bridges, Settle, and 'I don't know' refinements",
+      "recommendation": "Enforce local overnight calendar rollover (across a 5-14 day flexible window) rather than a raw 10h timer; switch post-20:00/high-worry Bridges to containment + cognitive parking; offer a skip-first <75s Dual-Mode Settle (3 slow sighs OR 20s eyes-open room anchor, zero breath-holding, zero Polyvagal jargon); and cap Green 'I don't know' re-angles at 1 concrete/situational step (0 in Red/Concern).",
+      "confidence": "high",
+      "refs": [20, 24, 25, 26, 43, 44, 47, 51, 125, 132, 133],
+      "alternative": "Keep ticking 10h countdowns, night challenge Bridges, breath-only calming, and multi-turn Green persistence.",
+      "would_change_if": "Controlled sleep/anxiety telemetry proved raw 10h clocks and multi-turn 'I don't know' probing cause zero nocturnal rumination or neurodivergent drop-out."
+    },
+    {
+      "id": "15-D6",
+      "area": "Anti-Barnum Day 5 synthesis and hot-state decision guardrails",
+      "recommendation": "Anchor Day 5 syntheses (3-4 hedged cards) in verbatim user quotes with active Fits / Edit / Remove controls, keep the free synthesis 100% complete (drop gated 'final hardest question'), and pair 'In your words' priorities with Day 4 Premortem checks + 14-day reversible if-then steps.",
+      "confidence": "high",
+      "refs": [65, 67, 123, 124, 126],
+      "alternative": "Deliver a single 800-word uneditable prose narrative and tease a paid 'final hardest question' at Day 5.",
+      "would_change_if": "A/B decoy testing showed prose syntheses carry zero Barnum gullibility inflation and gated questions cause zero high-IU distress."
+    },
+    {
+      "id": "15-D7",
+      "area": "Scope-of-practice, myth-ban lints, and Theory of Change metrics",
+      "recommendation": "Enforce automated output lints blocking all 15 debunked pop-psych myths (+ TMT/reconsolidation hype); preserve finite 5-session zero-chat architecture against therapeutic misconception/parasociality; never administer GAD-7/PHQ-9; and validate Spiral's Theory of Change using Decisional Conflict Scale (DCS), SRIS-Insight, and Self-Concept Clarity (SCCS).",
+      "confidence": "high",
+      "refs": [79, 83, 84, 97, 102, 109, 112, 115, 118, 120, 130, 131, 135, 136],
+      "alternative": "Measure clinical anxiety/depression symptom reduction (GAD-7/PHQ-9) and market Spiral as an AI mental-health treatment/coach.",
+      "would_change_if": "Deliberate strategic pivot to raise capital for Class IIa SaMD regulatory clearance, licensed clinical oversight, and medical-device liability insurance."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "CBT pooled effect size vs control conditions across 409 trials (Hedges' g)", "market": "global", "value": "0.79", "range": "0.70-0.89 (N=52,702)", "year": "2023", "type": "reported", "ref": 57},
+    {"metric": "Coaching RCT-only meta-analytic effectiveness (Hedges' g)", "market": "global", "value": "0.59", "range": "k=37 RCTs (0.43 coping to 0.74 goal self-regulation in Theeboom 2014)", "year": "2023", "type": "reported", "ref": 74},
+    {"metric": "Motivational Interviewing sustain talk correlation with worse outcome (r)", "market": "global", "value": "0.19", "range": "proportion change talk r=-0.16 risk reduction (k=37, N=5,844)", "year": "2018", "type": "reported", "ref": 67},
+    {"metric": "Solution-Focused Brief Therapy controlled outcome studies reviewed globally", "market": "global", "value": "251", "range": ">40% recent trials in non-Western/Asian settings", "year": "2024", "type": "reported", "ref": 69},
+    {"metric": "Breathwork RCT meta-analytic reduction in stress and anxiety (Hedges' g)", "market": "global", "value": "-0.35 stress / -0.32 anxiety", "range": "k=12-20 RCTs", "year": "2023", "type": "reported", "ref": 43},
+    {"metric": "Relaxation-induced anxiety incidence during relaxation or mantra meditation", "market": "US", "value": "30.8%-53.8%", "range": "30.8% progressive relaxation to 53.8% mantra meditation", "year": "1983", "type": "reported", "ref": 51},
+    {"metric": "Meditation-related adverse events pooled prevalence across 83 studies", "market": "global", "value": "8.3%", "range": "6%-14% lasting negative effects in 8-week MBPs", "year": "2020-2021", "type": "reported", "ref": 89},
+    {"metric": "Meditation active-control RCT anxiety reduction at 8 weeks vs 3-6 months (d)", "market": "global", "value": "0.38 (8 wks) / 0.22 (3-6 mos)", "range": "47 RCTs, N=3,515", "year": "2014", "type": "reported", "ref": 87},
+    {"metric": "Internal Family Systems clinical trial sample sizes (RA RCT vs PTSD uncontrolled pilot)", "market": "US", "value": "N=79 (RA RCT) / N=17 (PTSD pilot)", "range": "Zero large active-comparator dismantling RCTs", "year": "2013-2022", "type": "reported", "ref": 52},
+    {"metric": "Many Labs 4 Terror Management Theory mortality salience replication effect (Hedges' g)", "market": "US", "value": "0.03 to 0.06", "range": "Null effect across 21 labs, N=2,220", "year": "2022", "type": "reported", "ref": 79},
+    {"metric": "Multilab preregistered ego-depletion replication effect sizes (Cohen's d)", "market": "global", "value": "0.04 (2016) / 0.06 (2021)", "range": "N=2,141 (23 labs) and N=3,531 (36 labs)", "year": "2016-2021", "type": "reported", "ref": 102},
+    {"metric": "Deliberate practice variance explained in professions and education performance", "market": "global", "value": "<1% professions / 4% education", "range": "18% sports, 21% music, 26% games (k=88, N=11,135)", "year": "2014", "type": "reported", "ref": 105},
+    {"metric": "Incubation effect size on divergent problem-solving (Cohen's d)", "market": "global", "value": "0.65", "range": "k=117 studies", "year": "2009", "type": "reported", "ref": 125},
+    {"metric": "Implementation intentions meta-analytic goal-attainment effect size (Cohen's d)", "market": "global", "value": "0.65", "range": "k=94 studies", "year": "2006", "type": "reported", "ref": 126},
+    {"metric": "Comorbid alexithymia prevalence in autistic adults vs neurotypical controls", "market": "global", "value": "49.93% vs 4.89%", "range": "k=15 studies meta-analysis", "year": "2019", "type": "reported", "ref": 133}
+  ],
+  "assumptions_to_test": [
+    "Secularised three-way commitment sorting ('stand behind / renegotiate / set down') earns >=85% cultural-respect ratings across Hindu, Muslim, Dalit/Navayana Buddhist, Christian, Sikh, and secular metro/tier-2 Indian young adults without triggering filial shame.",
+    "Verbatim-anchored modular Day 5 cards with 'Fits / Edit / Remove' controls defeat Barnum decoy syntheses (d >= 0.80 discrimination) and prevent quasi-diagnostic self-labelling.",
+    "Five sessions spaced across local overnight sleep (5-14 day window) produce significantly lower Decisional Conflict (DCS) and higher SRIS-Insight than a single massed 60-minute self-inquiry session without elevating bedtime rumination.",
+    "A skip-first <75s Dual-Mode Settle (3 unforced slow sighs vs 20s eyes-open room anchor) plus cognitive/situational prompt parity achieves >=90% completion and <5% discomfort among autistic, ADHD, anxious, and asthmatic adults.",
+    "The plain-language 'How Spiral Works' explanation achieves >=92% accurate non-therapy scope comprehension across IN, US, UK, NL, and DE users while preserving >=65% intent to start Day 1."
+  ],
+  "risks": [
+    {
+      "risk": "Digital therapeutic misconception and delayed clinical care among users with severe depression, OCD, PTSD, psychosis, or suicidality.",
+      "severity": "critical",
+      "mitigation": "Enforce acute-shock onboarding readiness gates, multilingual pre-AI safety screening on every input, zero chatbot persona, upfront plain-language scope disclosure, and 1-tap routing to Tele-MANAS 14416 / 988 / NHS 111 / 113 / 116 117 with a 72-hour acute pause lock."
+    },
+    {
+      "risk": "Unsupervised trauma or childhood-exile destabilisation if adaptive LLM prompts drift into IFS parts retrieval, Coherence juxtaposition, or mortality-salience shocks.",
+      "severity": "critical",
+      "mitigation": "Keep 80% of prompts human-authored; restrict the 20% adaptive slot via hard invariants (<28 words, concrete present/future how/what only, lexical bans on trauma excavation and clinical/IFS terms)."
+    },
+    {
+      "risk": "Crossing Class IIa SaMD, German Heilkunde/PsychThG, or US/UK protected clinical-practice boundaries.",
+      "severity": "high",
+      "mitigation": "Never administer GAD-7/PHQ-9 or clinical screeners, ban disease-treatment claims (keine Psychotherapie/Heilkunde in DE), and display EU AI Act Art. 50 AI disclosures."
+    },
+    {
+      "risk": "Algorithmic cultural, caste, or structural gaslighting reframing systemic oppression or visa cliffs as internal cognitive distortions, or Indian kinship as codependency.",
+      "severity": "high",
+      "mitigation": "Embed structural-vigilance validation invariants, dual individualist/collectivist pattern readings, 100% secular default copy, and audit on 45,000 stratified synthetic journeys + 400 minimal pairs."
+    },
+    {
+      "risk": "Barnum/Forer false insight in Day 5 syntheses propelling hot-state irreversible life mistakes.",
+      "severity": "high",
+      "mitigation": "Require verbatim user-quote anchoring, 'Fits / Edit / Remove' modular cards, Day 4 Premortem + Consider-the-Opposite checks on one-way doors, and 14-day reversible if-then steps."
+    },
+    {
+      "risk": "Paradoxical relaxation-induced anxiety, meditation adverse effects, asthma dyspnoea, or alexithymic frustration from somatic/breath prompts.",
+      "severity": "medium",
+      "mitigation": "Make <75s Settle optional and skip-first with eyes-open room-anchor parity and zero breath-holding; pair all feeling questions with external/cognitive routes and cap Green 'I don't know' at 1 step."
+    }
+  ],
+  "open_questions": [
+    "What is the isolated causal effect size of overnight sleep spacing vs wakeful spacing in a preregistered RCT of 5-day AI-guided self-inquiry?",
+    "How do Decisional Conflict Scale (DCS), SRIS-Insight, and Self-Concept Clarity norms perform psychometrically across Hinglish and tier-2 Indian young adult cohorts?",
+    "What specific adaptations emerge from participatory co-design with hijra/kinnar, intersex, asexual, and rural Dalit/Adivasi young adults omitted from global psychotherapy/coaching trials?",
+    "How durable are self-authorship and decisional clarity gains at 6-12 months following a finite 5-session self-inquiry journey without ongoing human coaching?"
+  ]
+}

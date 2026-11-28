@@ -1,0 +1,125 @@
+{
+  "study": "05",
+  "title": "Monetisation, pricing and ethical conversion",
+  "decisions": [
+    {
+      "id": "05-D1",
+      "area": "Core revenue model and anti-subscription rule",
+      "recommendation": "Adopt a Refined Post-Day-5 Freemium Keepsake Unlock (100% free 5-day journey + complete Day 5 synthesis + 'In your words' priorities; optional one-time Keepsake PDF, Visual Journey Map, and Silhouette), drop Part A's gated 'final hardest question', and permanently ban recurring consumer subscriptions.",
+      "confidence": "high",
+      "refs": [1, 4, 10, 29, 30, 31, 32],
+      "alternative": "Charge a $9.99/mo or $69.99/yr subscription, or gate the Day 5 synthesis or 'final hardest question' behind a hard paywall.",
+      "would_change_if": "Post-Day-5 voluntary conversion fell below 1.0% of completers across all tested price points AND user ethics panels cleared upfront workbook payment."
+    },
+    {
+      "id": "05-D2",
+      "area": "Regional price points and 3-pill equity structure",
+      "recommendation": "Lower India standard price from ₹499 to ₹299 (incl. 18% GST) to sit below ₹399/mo ChatGPT Go and Google AI Plus; price Western markets at $19 US, £15 UK, and €19 Eurozone (clean whole numbers, incl. VAT); embed a 3-Pill Selector (Equity ₹149/$12/£9/€12 · Standard · Pass-a-Lantern ₹449/$29/£23/€29) and ban crippled decoy tiers.",
+      "confidence": "high",
+      "refs": [1, 2, 4, 5, 13, 14, 18, 20, 26, 27, 28],
+      "alternative": "Keep Part A's flat ₹499 price in India or deploy an unanchored $0-floor Pay-What-You-Want slider.",
+      "would_change_if": "Live UPI split-test EXP-05-2 (N=1,350 IN completers) proved ₹499 beats ₹299 on net revenue without hurting Tier-2 access or referrals."
+    },
+    {
+      "id": "05-D3",
+      "area": "Paywall placement and distress-suppression invariant",
+      "recommendation": "Place primary checkout after full Day 5 synthesis delivery, deterministically suppress 100% of paid UI whenever safety_state != 'none' (acute or concern), and run EXP-05-1 testing a calm Day-1 post-Bridge preview (with automatic 21-day full refund on unfinished pre-orders).",
+      "confidence": "high",
+      "refs": [1, 30, 31, 33, 35, 38, 40],
+      "alternative": "Show a Day-0 hard trial paywall before Q1.",
+      "would_change_if": "EXP-05-1 (N=8,000 starters) proved Day-1 preview lifts net revenue >25% with <2.5 pp completion drop and 0 complaint increase."
+    },
+    {
+      "id": "05-D4",
+      "area": "14-day 1-click refund and dark-pattern compliance",
+      "recommendation": "Provide an unconditional 14-day 1-click automated refund globally (replacing adversarial EU CRD Art. 16(m) withdrawal waivers), display tax-inclusive prices upfront (UK DMCC Act / India CCPA), ban urgency timers and cart-abandonment nagging, and file India's CCPA self-audit declaration.",
+      "confidence": "high",
+      "refs": [36, 37, 39, 41, 42, 43, 44, 45],
+      "alternative": "Enforce no-refund digital waivers under EU Art. 16(m) and send cart-recovery email/WhatsApp sequences.",
+      "would_change_if": "Abusive download-and-refund requests exceeded 12%+ of European keepsake orders in live Phase 5 telemetry."
+    },
+    {
+      "id": "05-D5",
+      "area": "Two-rail Web/PWA payment infrastructure",
+      "recommendation": "Launch Web/PWA-first (0% app-store commission) routing Indian IPs to Razorpay (2.36% incl. GST, 1-tap UPI Intent/QR) and all non-Indian IPs to Paddle Merchant of Record (5% + $0.50 flat, iDEAL/Wero, PayPal, Apple/Google Pay, 100% automated EU/UK VAT and US state sales tax) with neutral billing descriptors.",
+      "confidence": "high",
+      "refs": [46, 47, 48, 49, 51, 52, 54, 56, 57],
+      "alternative": "Use native Apple/Google IAP (15%-30%) or direct Stripe Standard requiring solo-founder EU VAT OSS, UK VAT, and US state tax filings.",
+      "would_change_if": "Non-Indian gross revenue exceeded $250k/yr, making direct Stripe + dedicated international VAT accountant cheaper than Paddle's ~3.5% MoR spread."
+    },
+    {
+      "id": "05-D6",
+      "area": "Prompt-cached hybrid AI unit economics",
+      "recommendation": "Route daily pre-AI safety + 20% adaptive questions + Bridges to prompt-cached Gemini 2.5 Flash and Day 5 synthesis to Gemini 2.5 Pro ($0.0336 per completed 5-day journey; $0.0119 per starter), achieving 88%-95% net contribution margins and fixed-cost break-even at 19 blended paid keepsakes/month.",
+      "confidence": "high",
+      "refs": [58, 59, 60, 61],
+      "alternative": "Run un-cached flagship Claude Sonnet 4.5 or Gemini 2.5 Pro on every turn across all 5 days.",
+      "would_change_if": "Blinded quality evals showed Gemini 2.5 Flash matches 2.5 Pro on Day 5 synthesis nuance, halving completed compute to $0.013."
+    },
+    {
+      "id": "05-D7",
+      "area": "Gifting, Archive, and ethical B2B2C voucher rollout",
+      "recommendation": "Ship Gift-a-Keepsake + Pass-a-Lantern in Wave 1-2, add a one-time $29/₹699 Multi-Chapter Archive in Wave 3 (Month 9+), and introduce Blind Anonymous Prepaid B2B2C Vouchers for outplacement firms, universities, and mediators from Month 9-12 while banning active-employee HR surveillance dashboards.",
+      "confidence": "high",
+      "refs": [7, 12, 18, 21, 22, 34],
+      "alternative": "Sell enterprise HR wellbeing SaaS seats with employer utilization reporting in Year 1.",
+      "would_change_if": "Never on employer individual or small-cohort surveillance telemetry."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Health & Fitness median Day-35 download-to-paid and trial-to-paid conversion", "market": "global", "value": "2.9% D35 paid | 37.7% trial-to-paid", "range": "Top-quartile 6.2% D35 paid; 82.1% trials start on Day 0; Y1 RLTV $35.64", "year": "2025-2026", "type": "reported", "ref": 1},
+    {"metric": "Share of subscription apps mixing or adding one-time/lifetime purchases", "market": "global", "value": "23.2% lifetime/one-time hybrid", "range": "~35%-40% overall hybrid incl. consumables", "year": "2025-2026", "type": "reported", "ref": 1},
+    {"metric": "Recommended tax-inclusive Standard Keepsake prices across target markets", "market": "global", "value": "IN ₹299 | US $19 | UK £15 | EU €19", "range": "Equity self-select: IN ₹149 | US $12 | UK £9 | EU €12", "year": "2026", "type": "estimated", "ref": 14},
+    {"metric": "Total 5-day LLM compute cost (100% completed journey vs drop-off weighted Day-1 starter)", "market": "global", "value": "$0.0336 completed | $0.0119 per starter", "range": "$0.0128 (all-Flash) to $0.0485 (Haiku/Sonnet 4.5) completed", "year": "2026", "type": "estimated", "ref": 58},
+    {"metric": "Meta WhatsApp Business API Utility & Authentication message rate in India", "market": "IN", "value": "₹0.115 per message (+18% GST = ₹0.1357)", "range": "vs ₹0.8631/msg for Marketing messages (effective July 2025)", "year": "2025-2026", "type": "reported", "ref": 61},
+    {"metric": "Razorpay effective domestic fee vs Google Play India User Choice Billing (UCB)", "market": "IN", "value": "2.36% Razorpay web (2% + GST) vs 11%-26% Play UCB", "range": "5.7x lower payment cost on Web/PWA than Play Store UCB + gateway", "year": "2025-2026", "type": "reported", "ref": 49},
+    {"metric": "Paddle Merchant-of-Record all-in fee vs Lemon Squeezy EU PayPal effective rate", "market": "global", "value": "5.0% + $0.50 flat (Paddle) vs up to 8.0% + $0.50 (Lemon Squeezy int'l PayPal)", "range": "Includes 100% EU VAT OSS, UK VAT, and US state sales tax remittance", "year": "2025-2026", "type": "reported", "ref": 51},
+    {"metric": "Net contribution per paid Standard Keepsake across markets (ex-tax, fees & 2.5% refund reserve)", "market": "global", "value": "IN $2.84 (94.6%) | US $17.07 (89.8%) | UK $14.03 (88.3%) | EU $15.14 (88.5%)", "range": "$1.41 (IN ₹149 Equity) to $17.07 (US $19)", "year": "2026", "type": "estimated", "ref": 49},
+    {"metric": "Variable break-even conversion rate (% of Day-1 starters) and monthly fixed-cost break-even", "market": "global", "value": "0.57% IN | 0.086% US | 0.097% EU | 19 blended payers/mo for $165 fixed stack", "range": "10 payers/mo (US-only) to 72 payers/mo (IN-only)", "year": "2026", "type": "estimated", "ref": 58},
+    {"metric": "UK CMA direct administrative fine ceiling for drip pricing under DMCC Act 2024", "market": "UK", "value": "10% of global annual turnover", "range": "Enforceable directly without court proceedings since April 6, 2025", "year": "2025-2026", "type": "reported", "ref": 43}
+  ],
+  "assumptions_to_test": [
+    "Post-Day-5 voluntary keepsake conversion reaches >=8% in India and >=11% in NL/UK/NRI corridors after removing Part A's gated 'final hardest question'.",
+    "Pricing India's standard keepsake at ₹299 achieves >=1.15x net revenue per completer and >=1.6x more paid advocates than ₹499 in EXP-05-2 (N=1,350 completers).",
+    "The 3-Pill selector (Equity ₹149/$12 · Standard ₹299/$19 · Pass-a-Lantern ₹449/$29) preserves >=92% of single-price Net Revenue/Completer while expanding student/jobseeker keepsake access by >=30%.",
+    "Unconditional 14-day 1-click automated refunds remain below 3.5% of paid orders with <0.1% chargebacks across the first 300 Razorpay and Paddle checkouts.",
+    "At least 3 of 15 approached outplacement pods, university career/alumni offices, and therapist practices purchase $500 blind bearer voucher packs with zero individual or cohort telemetry."
+  ],
+  "risks": [
+    {
+      "risk": "Rendering a Day 5 paywall to a user in unflagged veiled distress, violating EU AI Act Art. 5, Utah HB 452, and Spiral's ethical constitution.",
+      "severity": "critical",
+      "mitigation": "Enforce fail-closed multilingual pre-AI screening, cumulative journey-level paywall suppression whenever any session triggers concern or acute, and 100% free Day 5 synthesis closure."
+    },
+    {
+      "risk": "Household financial surveillance outing Indian women (65% lack personal smartphones) or queer youth via bank/UPI statement descriptors.",
+      "severity": "high",
+      "mitigation": "Use neutral corporate billing descriptors (e.g., WAYMARK STUDIO), keep 100% of core journey free, and allow ₹0 Community-Funded Keepsake redemptions with zero bank trace."
+    },
+    {
+      "risk": "UK CMA (DMCC Act 2024, 10% turnover fine) or India CCPA enforcement over tax-exclusive drip pricing or checkout framing.",
+      "severity": "high",
+      "mitigation": "Display all-inclusive GST/VAT prices upfront (₹299, £15, €19), ban urgency timers and confirm-shaming, and file India's CCPA self-audit declaration."
+    },
+    {
+      "risk": "Merchant-of-Record (Paddle) underwriting hold if reviewers mistake Spiral for clinical telemedicine (MCC 8099).",
+      "severity": "high",
+      "mitigation": "Onboard explicitly as a non-clinical digital self-reflection workbook with prominent homepage non-therapy disclosures."
+    },
+    {
+      "risk": "Automated bot traffic abusing free multi-day LLM endpoints.",
+      "severity": "medium",
+      "mitigation": "Enforce IP/device rate limits, Cloudflare Turnstile, server-enforced overnight locks before Gemini 2.5 Pro Day 5 synthesis runs, and hard GCP daily billing circuit breakers."
+    },
+    {
+      "risk": "Excessive affluent cannibalisation on the honour-system Equity tier (₹149/$12).",
+      "severity": "medium",
+      "mitigation": "Label explicitly as 'Student, Exam Aspirant & Jobseeker Rate (Honour System)' to activate self-signalling honesty and validate in EXP-05-3."
+    }
+  ],
+  "open_questions": [
+    "What exact empirical Day-5 keepsake conversion rate emerges across Green vs Amber journeys once the gated 'final hardest question' is removed?",
+    "How does final founder corporate domicile (India vs Netherlands KvK/BV in Study 12) alter domestic Razorpay vs OIDAR/Paddle routing for Indian INR transactions?",
+    "What Month 9-12 attach rate emerges for the one-time $29/₹699 Multi-Chapter Archive among repeat life-event returners?"
+  ]
+}

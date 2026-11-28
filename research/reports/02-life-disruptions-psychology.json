@@ -1,0 +1,149 @@
+{
+  "study": "02",
+  "title": "Life disruptions: incidence, psychology, recovery and decision-making",
+  "decisions": [
+    {
+      "id": "02-D1",
+      "area": "Launch sequence across Waves 1-4",
+      "recommendation": "Launch MVP (Wave 1) with Green/Low-Amber journeys only: career fog/voluntary pivot, milestone birthdays (25/30/35/40), and first-generation graduate transitions; sequence relocation, layoffs, breakups, and empty nest in Wave 2; broken engagements, faith shifts, screened new parenthood, and divorce/separation in Wave 3; and caregiving, bereavement, and serious diagnosis in Wave 4 after external clinical safety audit.",
+      "confidence": "high",
+      "refs": [1, 10, 19, 30, 34, 73, 86, 89],
+      "alternative": "Launch immediately with bereavement, divorce, and layoffs where acute emotional distress looks highest.",
+      "would_change_if": "Pre-launch external clinical safety governance, PGD/PPD/lethality classifiers, and 24/7 crisis-routing audits were fully validated prior to MVP."
+    },
+    {
+      "id": "02-D2",
+      "area": "Session spacing and sleep-on-it mechanic",
+      "recommendation": "Replace the raw 10-hour timer with local overnight calendar rollover (unlocking after 05:00 local time plus at least 10-12 hours) to ensure sleep consolidation, and permit 5 sessions across 5 to 14 days so Amber/Red users can take restoration rest days.",
+      "confidence": "high",
+      "refs": [47, 48, 70, 71, 72],
+      "alternative": "Retain a strict 10-hour elapsed clock and encourage 5 consecutive daily sessions.",
+      "would_change_if": "Controlled pilot data showed same-day wakeful 10-hour gaps match overnight sleep on insight quality without increasing bedtime rumination."
+    },
+    {
+      "id": "02-D3",
+      "area": "Onboarding timing and acute-shock exclusion gates",
+      "recommendation": "Enforce product-level readiness gates on Amber and Red journeys, warmly deferring users inside acute shock or high-lethality windows (<2 weeks layoff/breakup, <4 weeks broken engagement/relocation, <8 weeks separation/postpartum, <12 weeks natural bereavement or serious diagnosis, <6 months sudden/violent nuclear loss) with crisis/support resources and a 4-week reminder option.",
+      "confidence": "high",
+      "refs": [34, 37, 38, 39, 73, 74, 89, 90],
+      "alternative": "Rely solely on marketing disclaimers without blocking immediate acute-phase onboarding.",
+      "would_change_if": "Randomized trials demonstrated structured AI self-inquiry during Weeks 1-4 post-trauma reduces rather than increases distress."
+    },
+    {
+      "id": "02-D4",
+      "area": "Safety tier reclassification for parenthood, caregiving, and empty nest",
+      "recommendation": "Split new parenthood into Amber (>=8-12 weeks postpartum after negative perinatal mood/trauma screen) versus Red clinical screen-out (the 17%-22% with postpartum depression, birth trauma, or perinatal loss); reclassify empty nest to Green/Low-Amber; split caregiving into ongoing Amber-High boundary inquiry versus post-death Red with explicit relief normalisation.",
+      "confidence": "high",
+      "refs": [25, 36, 42, 43, 44],
+      "alternative": "Keep all parenthood, caregiving, and empty-nest journeys uniformly inside the Red tier as hypothesised in Part A.",
+      "would_change_if": "Pilot testing showed healthy Month-4 parents and empty-nest parents require identical crisis-containment pacing as bereaved spouses."
+    },
+    {
+      "id": "02-D5",
+      "area": "Cultural framing of the core pattern question",
+      "recommendation": "Replace 'Is this yours, or was it handed to you?' with autonomous-endorsement framing ('Which carried commitments do you consciously choose to stand behind, renegotiate, or set down—and at what real cost?') and prohibit AI attributions of caste, racism, visa law, or poverty to internal limiting beliefs.",
+      "confidence": "high",
+      "refs": [9, 53, 54, 98, 100, 101],
+      "alternative": "Keep 'Is this yours, or was it handed to you?' with hidden collectivist tagging.",
+      "would_change_if": "Comprehension testing across metro and tier-2 Indian cohorts showed zero filial guilt or family-rupture bias from the original wording."
+    },
+    {
+      "id": "02-D6",
+      "area": "Questioning syntax and differentiated 5-day theoretical arcs",
+      "recommendation": "Deploy three distinct 5-day arcs (Arc A: 4S + Neutral Zone + Values; Arc B: Self-Distancing + Shattered Assumptions + Guardrails; Arc C: Dual-Process Loss/Restoration Oscillation + Self-Compassion), enforce concrete 'how' prompts over abstract 'why' rumination in the 20% adaptive slot, and ban all Post-Traumatic Growth / silver-lining prompts.",
+      "confidence": "high",
+      "refs": [45, 47, 49, 51, 52, 58, 59, 61, 64, 68],
+      "alternative": "Use one universal 5-day prompt sequence and allow unconstrained AI follow-up generation.",
+      "would_change_if": "Prospective longitudinal trials reversed current findings on illusory PTG or abstract-why rumination."
+    },
+    {
+      "id": "02-D7",
+      "area": "Day 4-5 decision-hygiene guardrails against hot-state choices",
+      "recommendation": "Separate urgent 30-day stabilisation, 14-day reversible if-then experiments, and irreversible one-way doors; trigger a Premortem and Consider-the-Opposite pair whenever an Amber/Red user contemplates an irreversible commitment, plus one cold-to-hot Ulysses if-then rule.",
+      "confidence": "high",
+      "refs": [66, 67, 79, 80, 81, 82, 83, 85],
+      "alternative": "Accept any user-written Day 5 action plan without friction to maximise perceived autonomy.",
+      "would_change_if": "30-day post-journey follow-ups showed zero impulsive resignations, confrontations, or financial regrets without guardrails."
+    },
+    {
+      "id": "02-D8",
+      "area": "Pre-AI safety screening, 72-hour acute pause lock, and Anniversary emails",
+      "recommendation": "Screen for veiled burdensomeness, entrapment, and Indian izzat/humiliation idioms; pair acute helpline routing with a 3-step Stanley & Brown micro-safety prompt, quick-hide DV button, and 72-hour cooling lock before resumption; disable Anniversary emails on all Red and safety-flagged journeys and suppress 'final hardest question' upsells in Red/Concern states.",
+      "confidence": "high",
+      "refs": [86, 90, 91, 92, 93, 94, 95],
+      "alternative": "Allow immediate resumption after acute helpline display and send verbatim Anniversary quote emails across all opt-in tiers.",
+      "would_change_if": "External clinical safety advisors validated an earlier safe re-entry check or content-bearing anniversary protocol."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Annual layoffs and discharges events (all ages)", "market": "US", "value": "20014000", "range": "19847000-20014000", "year": "2024", "type": "reported", "ref": 10},
+    {"metric": "Annual voluntary quits events (all ages)", "market": "US", "value": "39200000", "range": "39200000-44386000", "year": "2024", "type": "reported", "ref": 10},
+    {"metric": "Bereavement multiplier (close kin bereaved per death)", "market": "US", "value": "8.91", "range": "8.5-9.3", "year": "2020", "type": "reported", "ref": 13},
+    {"metric": "Adults newly bereaved of close kin per year (aged 18-45)", "market": "IN", "value": "47500000", "range": "41000000-54000000", "year": "2024", "type": "estimated", "ref": 14},
+    {"metric": "Divorced, separated, or deserted share among women aged 15-49", "market": "IN", "value": "1.1%", "range": "0.3% divorced, 0.7% separated, 0.1% deserted", "year": "2021", "type": "reported", "ref": 8},
+    {"metric": "First-generation higher-education graduates per year", "market": "IN", "value": "7400000", "range": "6800000-8000000", "year": "2022", "type": "estimated", "ref": 30},
+    {"metric": "Adults turning 30 or 40 each year", "market": "IN", "value": "45100000", "range": "44500000-46000000", "year": "2024", "type": "estimated", "ref": 19},
+    {"metric": "Unpaid adult caregivers prevalence stock", "market": "US", "value": "63000000", "range": "24% of US adults", "year": "2025", "type": "reported", "ref": 25},
+    {"metric": "Unpaid carers prevalence stock (England and Wales)", "market": "UK", "value": "5000000", "range": "9% of population", "year": "2021", "type": "reported", "ref": 27},
+    {"metric": "Divorces granted per year", "market": "DE", "value": "129008", "range": "129008-137353", "year": "2023", "type": "reported", "ref": 6},
+    {"metric": "Divorces granted per year", "market": "NL", "value": "24310", "range": "23603-24310", "year": "2023", "type": "reported", "ref": 5},
+    {"metric": "Share of live births that are first-born children", "market": "EU", "value": "46.6%", "range": "39.9%-54.6%", "year": "2023", "type": "reported", "ref": 17},
+    {"metric": "Modal resilience trajectory prevalence after potential trauma", "market": "global", "value": "65.7%", "range": "63 of 67 trajectory analyses", "year": "2018", "type": "reported", "ref": 34},
+    {"metric": "Prolonged Grief Disorder prevalence (natural vs unnatural adult loss)", "market": "global", "value": "9.8% natural / 49% unnatural", "range": "9.8%-49.0%", "year": "2020", "type": "reported", "ref": 38},
+    {"metric": "Postpartum depression pooled prevalence", "market": "IN", "value": "22.0%", "range": "19.0%-25.0%", "year": "2017", "type": "reported", "ref": 42},
+    {"metric": "Unemployment mental health impairment effect size (Cohen's d)", "market": "global", "value": "0.51", "range": "0.51-0.54 (34% vs 16% clinically distressed)", "year": "2009", "type": "reported", "ref": 40},
+    {"metric": "Implementation intentions goal-attainment effect size (Cohen's d)", "market": "global", "value": "0.65", "range": "k=94 (2006) to k=642 (2024)", "year": "2024", "type": "reported", "ref": 66},
+    {"metric": "Incubation effect size on divergent problem-solving (Cohen's d)", "market": "global", "value": "0.65", "range": "0.32 overall across k=117 studies", "year": "2009", "type": "reported", "ref": 70},
+    {"metric": "Self-compassion RCT reduction in rumination (Hedges' g)", "market": "global", "value": "1.37", "range": "k=27 RCTs", "year": "2019", "type": "reported", "ref": 64},
+    {"metric": "Annual suicide deaths and 18-45 age share", "market": "IN", "value": "171418", "range": "12.3 per 100,000; 65%-66% aged 18-45", "year": "2023", "type": "reported", "ref": 86},
+    {"metric": "Relative risk of suicide in Week 1 after cancer diagnosis", "market": "global", "value": "12.6", "range": "8.6-17.8 (4.8 across Weeks 1-12)", "year": "2012", "type": "reported", "ref": 89},
+    {"metric": "Suicidal behaviour relative risk with safety-planning interventions", "market": "global", "value": "0.57", "range": "0.40-0.81 (43% risk reduction, NNT=16)", "year": "2021", "type": "reported", "ref": 93}
+  ],
+  "assumptions_to_test": [
+    "Indian metro and tier-2 adults aged 22-34 interpret autonomous-endorsement framing ('keep, renegotiate, or set down') as culturally respectful rather than anti-family.",
+    "Adults intercepted inside acute shock windows (<2 weeks breakup/layoff; <8-12 weeks bereavement) respond positively to a warm deferral gate with a 4-week reminder opt-in.",
+    "Local overnight calendar rollover with a flexible 5-14 day completion window yields higher Day 5 completion and richer overnight insight than a rigid 10-hour consecutive-day timer.",
+    "Containment-oriented <40-word Bridges stimulate daytime/sleep incubation without triggering pre-sleep rumination or insomnia.",
+    "Day 4 Premortem + Consider-the-Opposite prompts plus 14-day reversible if-then commitments reduce impulsive one-way decisions without feeling paternalistic.",
+    "Capping Green-tier 'I don't know' persistence at a single concrete re-angle accommodates neurodivergent (alexithymic) and burned-out users without inducing shame."
+  ],
+  "risks": [
+    {
+      "risk": "Missed veiled, metaphorical, or Hinglish/izzat-coded suicidality during acute post-diagnosis, separation, debt/layoff, or broken-engagement risk windows.",
+      "severity": "critical",
+      "mitigation": "Train high-recall multilingual pre-AI classifiers on burdensomeness, entrapment, and humiliation idioms; enforce onboarding timing gates; lock paused acute journeys for 72 hours."
+    },
+    {
+      "risk": "Iatrogenic trauma/grief exacerbation from premature reflection ('AI debriefing' inside Weeks 1-4 of trauma or acute bereavement).",
+      "severity": "critical",
+      "mitigation": "Hard onboarding timing gates on Amber/Red journeys; Dual Process Model restoration oscillation in Arc C; unconditional acceptance of 'I don't know' in Red/Concern modes."
+    },
+    {
+      "risk": "Accelerating hot-state irreversible decisions (impulsive resignation, asset liquidation, unsafe marital confrontation, or visa-jeopardising moves).",
+      "severity": "high",
+      "mitigation": "Audit real-world constraints on Day 3; enforce Day 4 Premortem and Consider-the-Opposite checks on one-way doors; restrict Day 5 Amber/Red plans to 14-day reversible if-then experiments."
+    },
+    {
+      "risk": "Algorithmic cultural gaslighting—pathologising collectivist filial commitment as enmeshment or misreading caste, racism, and visa barriers as personal self-doubt.",
+      "severity": "high",
+      "mitigation": "Embed Vignoles' multidimensional selfhood and structural-barrier guardrails in system prompts; human-author 80% of base/entry prompts with cross-cultural review."
+    },
+    {
+      "risk": "Shared-device or inbox privacy leaks endangering domestic abuse survivors, closeted LGBTQ+ users, or women in coercive patrilocal households.",
+      "severity": "high",
+      "mitigation": "Neutral content-free email subjects, PIN/biometric lock, quick-hide button on helpline banners, and disabling verbatim Anniversary emails on Red/flagged journeys."
+    },
+    {
+      "risk": "Ethical perception of monetising unresolved vulnerability via Day 5 'final hardest question' upsell in heavy journeys.",
+      "severity": "medium",
+      "mitigation": "Suppress 'final hardest question' teasers across all Red journeys and any session with a concern/acute flag; position paid tier purely as archival PDF/visual keepsake."
+    }
+  ],
+  "open_questions": [
+    "What is the true annual population incidence of non-marital breakups, live-in dissolutions, and broken rokas/engagements across metro, tier-2, and rural India?",
+    "How awaiting India's delayed post-2011 Census microdata will update sub-state internal migration and marital separation stocks beyond NFHS-5 (15-49) and PLFS.",
+    "How longitudinal subjective well-being adaptation curves in India differ from Western SOEP/BHPS panels when accounting for joint-family surveillance and absence of unemployment insurance.",
+    "What exact dosage and phrasing of text-only Socratic questioning maximises cognitive reappraisal without human therapeutic alliance across English and Hinglish users?",
+    "What are the event-specific incidence and coping trajectories among hijra/kinnar, intersex, asexual, rural Adivasi, and neurodivergent adults currently omitted from official statistics?"
+  ]
+}

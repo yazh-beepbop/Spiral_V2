@@ -1,0 +1,124 @@
+{
+  "study": "07",
+  "title": "Go-to-market, marketing and 12-month plan",
+  "decisions": [
+    {
+      "id": "07-D1",
+      "area": "Primary acquisition mix and paid-UA restrictions",
+      "recommendation": "Build Year-1 GTM on four low/zero-CAC pull engines—(1) life-event SEO/AEO topic clusters with embedded Day 1 Q1 widgets, (2) founder LinkedIn + Substack essays, (3) rule-compliant Reddit + Show HN/Product Hunt, and (4) therapist-waitlist and expat (IamExpat) partnerships—banning paid Meta ads and broad Google wellness search ads ($55-$690 CAC > $2.84-$17.07 CM).",
+      "confidence": "high",
+      "refs": [2, 15, 16, 21, 22, 24],
+      "alternative": "Spend €500-€1,000/mo on Meta/Instagram conversion ads and broad Google health keywords from Month 1.",
+      "would_change_if": "Spiral pivoted to a $99+/yr recurring subscription or $500+ enterprise seat where $80+ paid CAC is recoverable."
+    },
+    {
+      "id": "07-D2",
+      "area": "Zero-pixel ad-policy and safe-messaging guardrails",
+      "recommendation": "Enforce zero third-party ad/retargeting pixels sitewide (aligned with Meta's Jan 2025 Health & Wellness restrictions and FTC/GDPR Art. 9), blocklist acute-crisis keywords from SEO/search, display verified crisis lines atop heavy-event guides, and frame all copy for the post-shock ('2+ weeks') Contemplation window.",
+      "confidence": "high",
+      "refs": [15, 16, 17, 18, 40, 48],
+      "alternative": "Install Meta Pixel and Google Remarketing tags on public marketing pages to retarget bounced visitors.",
+      "would_change_if": "Never—retargeting users on personal hardships violates Google Ads policy and destroys Spiral's privacy moat."
+    },
+    {
+      "id": "07-D3",
+      "area": "Therapist-influencer ban vs clinician waiting-room cards",
+      "recommendation": "Prohibit paid promotional sponsorships with licensed therapist-influencers (preventing parasocial therapeutic misconception and IL HB 1806 / APA 3.08 conflicts); partner instead with non-clinical career/expat/first-gen creators and distribute unpaid clinician Waiting-Room Info Cards marked 'Non-clinical reflection—not therapy'.",
+      "confidence": "high",
+      "refs": [19, 20, 36, 46],
+      "alternative": "Pay TherapyTok and Instagram psychologists per video to promote Spiral.",
+      "would_change_if": "Statutory safe harbours explicitly insulated paid clinical influencer endorsements from implied-therapy attribution."
+    },
+    {
+      "id": "07-D4",
+      "area": "Dual narrowcast and broadcast zero-PII virality",
+      "recommendation": "Ship two content-free shareable artifacts—(1) a 1-to-1 Narrowcast Question Card (sharing only the human-authored question via WhatsApp/DM, zero user text or AI Bridge) and (2) the Day 5 Topographic Journey Silhouette—paired with altruistic 'Send a 5-Night Quiet Pass' and Gift-a-Keepsake links (zero cash kickbacks).",
+      "confidence": "high",
+      "refs": [26, 27, 28, 29, 33, 47],
+      "alternative": "Encourage public sharing of AI-personalised Bridges or offer $5 cash referral rewards.",
+      "would_change_if": "Privacy red-teaming proved AI Bridges never leak identifiable context and experiments showed cash bounties beat altruistic passes on trust."
+    },
+    {
+      "id": "07-D5",
+      "area": "India WhatsApp Utility + Global Email lifecycle rules",
+      "recommendation": "Use opt-in Meta WhatsApp Cloud API Utility templates (₹0.1357/msg incl. GST) as primary session-return rail in India alongside SPF/DKIM/DMARC + RFC 8058 plain-text email globally; cap win-backs strictly at Day +3 and Day +30 then permanent silence; replace raw Anniversary quote emails with PIN-protected links and disable them on all Red/flagged journeys.",
+      "confidence": "high",
+      "refs": [30, 31, 32, 34, 50, 51],
+      "alternative": "Rely on email-only reminders in India and include verbatim past user quotes inside Yearly Anniversary emails.",
+      "would_change_if": "Live India pilot telemetry showed personal email matches WhatsApp Day-2 return (>55%) among 18-30-year-olds."
+    },
+    {
+      "id": "07-D6",
+      "area": "Seasonal Fresh-Start calendar and Blue Monday ban",
+      "recommendation": "Anchor campaigns on verified Fresh Start and structural moments—Jan New Year + Q1 layoffs, Mar H-1B lottery, Apr-Jun IN appraisals & NEET/UPSC exams, Sep EU Rentrée & US post-Labor Day, Oct-Nov Diwali/Thanksgiving family scripts, Dec Zwischen den Jahren—and ban 'Blue Monday' pseudoscience.",
+      "confidence": "high",
+      "refs": [1, 4, 7, 25],
+      "alternative": "Run flat un-themed year-round generic wellness posts or January 'Blue Monday' promotions.",
+      "would_change_if": "First-party search and conversion logs showed zero seasonal elasticity across life-event clusters."
+    },
+    {
+      "id": "07-D7",
+      "area": "Revenue-gated budget scaling and 9.5h/wk founder cap",
+      "recommendation": "Run €0/mo (Scenario A) in Months 1-3; unlock €200/mo (Scenario B) at Month 4 post-Gate-3; step up to €1,000/mo (Scenario C) in Month 6+ reinvested strictly out of earned Keepsake cash flow (contextual newsletters/podcasts/Reddit), while capping founder marketing time at 9.5 hours/week via 1-to-4 essay repurposing.",
+      "confidence": "high",
+      "refs": [21, 24],
+      "alternative": "Spend €1,000/mo out-of-pocket from Month 1 or produce daily original videos across 6 social platforms (25+ hrs/wk).",
+      "would_change_if": "Dedicated non-dilutive grant or angel growth capital was raised after proving >3x LTV:CAC."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Google Ads Health & Wellness average CPC, CTR, and CVR", "market": "US", "value": "$5.00-$6.00 CPC | 5.81%-7.18% CTR | 6.80% CVR", "range": "+23% YoY CPC inflation; implies $538-$692 paid CAC on one-time keepsake", "year": "2025", "type": "reported", "ref": 21},
+    {"metric": "Apple Search Ads Health & Fitness TTR, Tap-to-Install, and CPT", "market": "US", "value": "7.5%-9.2% TTR | 50.3% Tap-to-Install | $1.20-$3.00 CPT", "range": "$2.00-$7.00 CPI; ~7.8% category install-to-paid", "year": "2025", "type": "reported", "ref": 22},
+    {"metric": "Monthly English head-keyword search volume for 'how to get over a breakup'", "market": "global", "value": "US 60k-90k | IN 40k-60k | UK 15k-22k", "range": "340k-500k+/mo across full semantic breakup cluster", "year": "2025-2026", "type": "reported", "ref": 24},
+    {"metric": "Monthly search volume for 'quarter life crisis' and 'what to do after a layoff'", "market": "US", "value": "18k-22k ('quarter life crisis') | 12k-18k ('after a layoff')", "range": "IN 3k-5k & UK 4k-6k ('quarter life crisis'); NL strong 'dertigersdilemma' niche", "year": "2025-2026", "type": "reported", "ref": 24},
+    {"metric": "Share of top mental-health (#adhd) TikTok videos rated scientifically misleading", "market": "global", "value": "52%", "range": "Cross-sectional clinical audit of top 100 videos (~500M views)", "year": "2022", "type": "reported", "ref": 46},
+    {"metric": "Google and Yahoo bulk-sender maximum spam complaint rate ceiling", "market": "global", "value": "<0.3% hard ceiling (<0.1% recommended)", "range": "Enforced since Feb 2024 alongside SPF/DKIM/DMARC and 48h RFC 8058 1-click unsubscribe", "year": "2024-2026", "type": "reported", "ref": 30},
+    {"metric": "Referred vs non-referred customer contribution margin and retention advantage", "market": "DE", "value": "+16% contribution margin | +18% retention", "range": "Longitudinal study of N=10,000 customers", "year": "2011", "type": "reported", "ref": 29},
+    {"metric": "Modelled Year-1 cumulative Day-1 starters across budget scenarios (€0 / €200 / €1,000 per mo)", "market": "global", "value": "18,500 (€0) | 34,000 (€200/mo) | 72,000 (€1,000/mo)", "range": "Yielding 580 ($5.4k net), 1,120 ($10.9k net), and 2,650 ($27.4k net) paid keepsakes", "year": "2027", "type": "estimated", "ref": 24},
+    {"metric": "Solo-founder weekly GTM time budget ceiling", "market": "global", "value": "9.5 hours/week", "range": "3h flagship essay, 2h 3-channel repurposing, 2.5h partner outreach, 2h analytics/community", "year": "2026-2027", "type": "estimated", "ref": 68}
+  ],
+  "assumptions_to_test": [
+    "Embedding an interactive Day 1 Question 1 widget inside life-event SEO guides converts >=25% of article readers into Day 1 starters.",
+    "1-to-1 Narrowcast Question Cards (WhatsApp/DM) achieve >=3x higher peer forwarding than public Story sharing, driving combined K >= 0.15.",
+    "At least 32% (8 of 25) of approached waitlisted private therapists and coaches in IN, NL, UK, and DE actively distribute non-clinical Waiting-Room Cards.",
+    "Contextual Substack and expat newsletter sponsorships (IamExpat NL, US layoff/career Substacks) acquire Day-1 starters below €1.10 (US/EU) and ₹35 (IN).",
+    "Moderator-cleared Reddit founder AMAs in r/IndianWorkplace and r/quarterlifecrisis generate >=300 Day-1 starters per AMA with >=32% Day-5 completion and zero removals."
+  ],
+  "risks": [
+    {
+      "risk": "Inadvertently capturing acute-crisis searchers at 2 a.m. who need emergency human intervention rather than self-inquiry.",
+      "severity": "critical",
+      "mitigation": "Blocklist crisis/self-harm keywords, place verified 1-tap crisis helplines atop every heavy-event SEO guide, and enforce Day 1 acute-shock readiness deferral gates."
+    },
+    {
+      "risk": "Statutory liability (IL HB 1806, FTC, UK CMA, German HWG/UWG) triggered by creator or affiliate claims framing Spiral as 'AI therapy'.",
+      "severity": "critical",
+      "mitigation": "Ban affiliate networks and paid therapist-influencers, pre-approve all creator copy word-for-word against the non-clinical DO/DON'T list, and enforce #ad disclosures."
+    },
+    {
+      "risk": "Household outing of surveilled users via topic-revealing win-back or Yearly Anniversary notifications.",
+      "severity": "high",
+      "mitigation": "Use 100% topic-blind notifications ('Page 2 of 5 is open'), honour Silent Bookmark Mode, use PIN-gated Anniversary links (zero raw quotes), and disable Red/flagged Anniversaries."
+    },
+    {
+      "risk": "Meta reclassifying WhatsApp reminders from Utility (₹0.115) to Marketing (₹0.8631, 7.5x cost) or throttling WABA quality.",
+      "severity": "high",
+      "mitigation": "Keep WhatsApp templates strictly transactional (session-open link + STOP cue only; zero upsell or referral copy)."
+    },
+    {
+      "risk": "Reddit or Hacker News domain bans from over-zealous link dropping or upvote solicitation.",
+      "severity": "medium",
+      "mitigation": "Enforce zero upvote rings on Show HN, zero unsolicited comment links in support subreddits, and formal Modmail approval for AMAs."
+    },
+    {
+      "risk": "Solo-founder burnout from multi-platform video content demands alongside engineering.",
+      "severity": "medium",
+      "mitigation": "Enforce a hard 9.5-hour/week marketing cap built on 1 weekly essay repurposed into LinkedIn, typography carousels, and Reddit."
+    }
+  ],
+  "open_questions": [
+    "What click-through and citation share do AI Answer Engines (ChatGPT Search, Perplexity, Google AI Overviews) deliver to interactive life-event tools vs traditional blogs in 2027?",
+    "Which regional Indian languages (Hindi, Tamil, Marathi, Bengali) show the highest organic WhatsApp narrowcast forwarding in Phase 4-6 telemetry?",
+    "Can Dutch POH-GGZ GP practices distribute non-clinical reflection cards informally, or do regional primary-care collectives require formal insurer validation?"
+  ]
+}

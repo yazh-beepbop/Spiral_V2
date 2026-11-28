@@ -1,0 +1,144 @@
+{
+  "study": "06",
+  "title": "STP, positioning, 7Ps, brand and naming",
+  "decisions": [
+    {
+      "id": "06-D1",
+      "area": "Beachhead targeting and expansion sequence",
+      "recommendation": "Run Phase 3 free calibration beta in India (S1 Metro + S2 First-Gen/Exam), then launch Wave 1 Paid simultaneously across three English/Hinglish corridors—India S1/S2 (₹299/₹149 UPI), Global NRIs (S4), and NL/UK English Expats & locals (S5/S6 at €19 iDEAL/Wero and £15 Apple Pay)—on Green/Low-Amber journeys (EP-01 to EP-06), adding US mid-career pivoters (S7) in Wave 2 post-E&O bind and native NL/DE UI in Wave 3.",
+      "confidence": "high",
+      "refs": [1, 13, 15, 16, 17, 18, 25, 26, 28, 78],
+      "alternative": "Launch sequentially in India-only for Months 1-6 before enabling Western FX checkout.",
+      "would_change_if": "Indian Day 5 paid conversion at ₹299-₹499 exceeded 25%+, making domestic INR revenue self-sustaining alone."
+    },
+    {
+      "id": "06-D2",
+      "area": "Category frame of reference and anti-substitute positioning",
+      "recommendation": "Claim the single primary frame 'A 5-night guided self-inquiry workbook for life turning points', anchored to concrete life-event Category Entry Points and paired within 10 seconds with explicit contrast mapping: 'Not therapy. Not a chatbot. No advice. Five nights, then it ends.'",
+      "confidence": "high",
+      "refs": [22, 31, 32, 33, 34, 49, 50, 51],
+      "alternative": "Position broadly as an 'AI mental wellness companion' or 'AI journaling and coaching app'.",
+      "would_change_if": "Split-testing proved 'AI journaling app' beats '5-night guided self-inquiry workbook' on Day 1 starts and Day 5 trust without triggering statutory scrutiny."
+    },
+    {
+      "id": "06-D3",
+      "area": "Cross-cultural positioning value calibration",
+      "recommendation": "Keep mechanics unified globally while calibrating value framing per market: India = responsible discernment honouring chosen family ties (vs Astrotalk fate); US = self-authorship and regret-tested clarity (vs sycophantic chatbots and $70/yr subscriptions); EU/UK = understated, zero-tracking, evidence-grounded reflection (Keine Heilkunde in DE).",
+      "confidence": "high",
+      "refs": [16, 17, 21, 27, 35, 36, 51],
+      "alternative": "Deploy uniform US individualist 'break free and find your true self' copy across India and Europe.",
+      "would_change_if": "Cross-cultural comprehension and conversion trials in Tier-1/2 India and Germany showed identical performance from US individualist copy."
+    },
+    {
+      "id": "06-D4",
+      "area": "7Ps product-price boundary and channels",
+      "recommendation": "Remove Part A's gated 'final hardest question' so the free Actual product delivers 100% cognitive closure; anchor the optional paid Augmented tier (₹299 IN / ₹149 student; $19 US; £15 UK; €19 EU, 14-day 1-click refund) strictly on tangible Physical Evidence (Keepsake PDF, Visual Journey Map, zero-PII Silhouette), delivered Web/PWA-first with opt-in zero-content WhatsApp in India and Silent Bookmark Mode.",
+      "confidence": "high",
+      "refs": [25, 27, 28, 29, 38, 39, 42, 43],
+      "alternative": "Gate a 'final hardest question' behind a ₹499/$19 paywall and rely on email-only session reminders.",
+      "would_change_if": "User ethics testing proved gated cliffhangers cause zero high-IU anxiety and personal email matches WhatsApp Day-2 return in India."
+    },
+    {
+      "id": "06-D5",
+      "area": "Brand personality and Distinctive Brand Assets",
+      "recommendation": "Anchor brand personality on Geuens et al.'s cross-cultural High Responsibility + High Simplicity dimensions and engineer 5 Distinctive Brand Assets (5-Night Linear Arc, 'Opens tomorrow morning', <40w Serif Bridge Card, 'In your words', Topographic Silhouette), using Jungian archetypes (Quiet Sage) only as an internal copy aid.",
+      "confidence": "high",
+      "refs": [34, 45, 46, 47, 48],
+      "alternative": "Build segmentation and brand tracking around Jungian archetypes or Aaker's US 5-factor traits.",
+      "would_change_if": "Cross-national psychometric replications overturned Ehrenberg-Bass findings on brand personality differentiation."
+    },
+    {
+      "id": "06-D6",
+      "area": "Primary brand name decision",
+      "recommendation": "Rename 'Spiral' before v4 public launch due to Dutch/German IUD medical meaning (spiraal/Spirale), 7-language panic-loop idioms, direct Class 9/42/44 collisions (Every's Spiral, Spiral.ai, Don't Spiral, Outspiral, Spiral Up!, Learning Spiral), and domain lockout; advance Waymark (#1), Oriel (#2), and Morrowmark/Clearwake (#3) to trademark counsel clearance across IN, EU, UK, and US.",
+      "confidence": "high",
+      "refs": [52, 53, 54, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67],
+      "alternative": "Keep standalone 'Spiral' globally or defer renaming until post-launch traction.",
+      "would_change_if": "Trademark counsel cleared a composite mark (e.g., Spiral Five) in all 4 jurisdictions AND Dutch/German/anxious-user tests showed zero IUD or panic-loop bounce."
+    },
+    {
+      "id": "06-D7",
+      "area": "Journey naming register",
+      "recommendation": "Enforce a Two-Tier Plain-Language Descriptive Register across all 18 entry points (Everyday Situational Title + Inclusive Readiness-Aware Subtitle, e.g., 'After a layoff or job loss'), rejecting poetic or cryptic labels ('The Unmooring', 'The Fog').",
+      "confidence": "high",
+      "refs": [34, 56, 73, 74],
+      "alternative": "Use evocative literary chapter titles ('The Ending', 'The Threshold') for emotional mystique.",
+      "would_change_if": "Onboarding A/B tests with stressed, neurodivergent, and L2-English users showed evocative titles match or beat descriptive titles on selection speed and Day 1 completion."
+    },
+    {
+      "id": "06-D8",
+      "area": "Trust-signal architecture for solo founder",
+      "recommendation": "Deploy an 'Institutional Frontstage, Accountable Human Backstage' model: lead hero and onboarding screens with cryptographic privacy proof (even founder cannot read answers, 0 ad pixels, 0 AI training), licensed RCI/EU clinical safety sign-off, German Impressum/Keine Heilkunde, and interactive sample questions; place Yazh's solo-founder manifesto on /about and earned media.",
+      "confidence": "high",
+      "refs": [29, 44, 45, 68, 69, 70, 71, 75],
+      "alternative": "Lead homepage hero with solo-founder personal video storytelling or hide founder behind an anonymous corporate brand.",
+      "would_change_if": "Landing-page A/B tests across IN, US, NL, and DE proved a founder-story hero outperforms architectural privacy + sample-question proof on Day 1 completion."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Top-scoring beachhead segment attractiveness (Global NRIs, EU Expats, IN Metro, US Pivot)", "market": "global", "value": "4.32 (NRIs) | 4.28 (EU Expats) | 4.19 (IN Metro) | 4.14 (US Pivot)", "range": "2.96 (Wave 4 Red) to 4.32 out of 5.00", "year": "2026", "type": "estimated", "ref": 15},
+    {"metric": "India Metro career/milestone (S1) and First-Gen/Exam (S2) annual addressable inflows", "market": "IN", "value": "4.5M-7.5M (S1) | 3.2M-5.8M (S2)", "range": "7.7M-13.3M combined Wave 1 India beachhead", "year": "2026", "type": "estimated", "ref": 26},
+    {"metric": "European English-speaking expat (S5) and Global NRI diaspora (S4) annual addressable inflows", "market": "EU", "value": "1.5M-2.6M (EU Expats) | 0.85M-1.50M (Global NRIs)", "range": "2.35M-4.10M cross-border FX beachhead", "year": "2026", "type": "estimated", "ref": 11},
+    {"metric": "Edelman Institutional Trust Index divergence across target markets", "market": "global", "value": "IN 73-75 | NL 53-57 | US 44-46 | DE 41-44 | UK 41-42", "range": "41 (UK/DE) to 75 (India)", "year": "2025-2026", "type": "reported", "ref": 70},
+    {"metric": "Consumer trust in AI across Western markets vs rejection rate in US", "market": "US", "value": "32% US AI trust (49% reject vs 17% embrace)", "range": "UK 36% AI trust, DE 39% AI trust vs IN ~65%-70% adoption", "year": "2025", "type": "reported", "ref": 70},
+    {"metric": "USPTO base electronic trademark filing fee per class (effective Jan 2025)", "market": "US", "value": "$350 per class", "range": "$350 base + custom-text surcharges if non-ID-Manual", "year": "2025-2026", "type": "reported", "ref": 67},
+    {"metric": "EUIPO EUTM and UKIPO electronic trademark filing fees", "market": "EU", "value": "€850 (1st class) + €50 (2nd) + €150 (3rd+)", "range": "€1,050 for 3 classes EUIPO; £170 + £50/class UKIPO", "year": "2025-2026", "type": "reported", "ref": 67},
+    {"metric": "IP India Form TM-A electronic trademark filing fee per class (Startup/Individual vs Corporate)", "market": "IN", "value": "₹4,500 per class (Individual/Startup/MSME)", "range": "₹4,500 concessional vs ₹9,000 non-MSME corporate", "year": "2025-2026", "type": "reported", "ref": 67}
+  ],
+  "assumptions_to_test": [
+    "Rename finalists Waymark and Oriel achieve >=80% calm/trustworthy valence, 0% IUD medical misassociation in NL/DE, and >=25% higher preview clicks than Spiral in a 4-market 5-second test (N=120).",
+    "Category framing ('5-night guided self-inquiry workbook' + 'Not therapy, not chat, no advice') achieves >=85% 5-second non-chatbot/non-therapy comprehension across IN, US, and EU visitors.",
+    "Plain-language descriptive journey titles ('After a layoff or job loss') outperform poetic titles ('The Unmooring') by >=20% faster selection and >=15% higher Day 1 completion.",
+    "Primary tagline 'Five nights to hear your own answer.' earns >=80% clarity and <10% anti-family or guru reactance across Indian Metro/Tier-2 and German/Dutch cohorts.",
+    "Frontstage architectural privacy proof ('Encrypted so even our founder cannot read your words' + 0 ad pixels) outperforms a Frontstage solo-founder story hero on Day 1 completion and reflection depth.",
+    "Simultaneous Wave 1 launch across India (₹299 UPI) and NL/UK Expats + NRIs (€19 iDEAL/Wero, £15 Apple Pay) achieves >=28% Day 5 completion and >=8%-11% voluntary keepsake conversion."
+  ],
+  "risks": [
+    {
+      "risk": "Cross-linguistic medical confusion (Dutch spiraal / German Spirale = contraceptive IUD) and anxious panic-loop priming if launched unrenamed as 'Spiral'.",
+      "severity": "critical",
+      "mitigation": "Rename to Waymark, Oriel, or Clearwake/Morrowmark in Phase 0 prior to v4 build and trademark filing."
+    },
+    {
+      "risk": "Trademark infringement opposition or App Store takedown in Nice Classes 9, 42, or 44 from Every's Spiral, Spiral.ai, Don't Spiral, Spiral Up!, or Learning Spiral India.",
+      "severity": "critical",
+      "mitigation": "Run formal trademark attorney knock-out searches in IP India, EUIPO, UKIPO, and USPTO on top 3 rename finalists before brand lock."
+    },
+    {
+      "risk": "Crossing US AI-therapy bans (IL HB 1806, NV AB 406), EU MDR Class IIa, or German Heilkunde boundaries via sloppy brand, tagline, or creator copy.",
+      "severity": "critical",
+      "mitigation": "Enforce lexical bans on therapy/healing/symptom-cure language, display AI non-human disclosures, and include German Keine Heilkunde + § 5 DDG Impressum."
+    },
+    {
+      "risk": "Shared-phone household outing in India (65% of women lack personal smartphones) via indiscreet app icons, tab titles, WhatsApp alerts, or UPI descriptors.",
+      "severity": "high",
+      "mitigation": "Use a neutral brand name (Waymark/Oriel), discreet PWA icon, 1-tap Quick-Exit, App-PIN, zero-content reminders, and neutral corporate billing descriptors."
+    },
+    {
+      "risk": "Filial-shame backlash in India from Western individualist 'break free from family' brand positioning.",
+      "severity": "high",
+      "mitigation": "Frame Indian copy around autonomous-related commitment sorting (stand behind / renegotiate / set down) audited by diverse local reviewers."
+    },
+    {
+      "risk": "Day 1 bounce from ChatGPT habituation when users expect instant advice rather than 5 questions + overnight sleep.",
+      "severity": "high",
+      "mitigation": "Foreground 'No advice — 5 nights, then it ends' and a 3-question interactive preview above the fold before Q1."
+    },
+    {
+      "risk": "Privacy-calculus skepticism toward a solo founder holding database access.",
+      "severity": "medium",
+      "mitigation": "Implement per-user envelope encryption so even the founder cannot read raw reflections, lead with architectural proof frontstage, and keep founder story on /about."
+    },
+    {
+      "risk": "Barnum/Forer cynicism if Day 5 syntheses sound generically flattering across friends.",
+      "severity": "medium",
+      "mitigation": "Mandate verbatim user-quote citations and editable Fits / Edit / Remove synthesis cards."
+    }
+  ],
+  "open_questions": [
+    "Which of Waymark, Oriel, or Morrowmark/Clearwake clears full attorney phonetic and Vienna-code trademark searches across IP India, EUIPO/BOIP/DPMA, UKIPO, and USPTO in Classes 9, 41, 42, and 44?",
+    "How do 'guided self-inquiry' and 'commitment sorting' translate idiomatically into Tamil, Marathi, Bengali, Telugu, and Malayalam without sounding Sanskritised or clinical?",
+    "What brand-trust and naming preferences emerge from participatory co-design with hijra/kinnar, rural Dalit/Adivasi, and 46-65-year-old cohorts?",
+    "Does German 'Du' or selectable 'Sie' maximise Day 5 completion and keepsake conversion among 30-45-year-old German career/separation users?"
+  ]
+}

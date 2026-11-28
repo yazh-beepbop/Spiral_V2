@@ -1,0 +1,147 @@
+{
+  "study": "10",
+  "title": "Tech, platform, infrastructure, security and AI architecture",
+  "decisions": [
+    {
+      "id": "10-D1",
+      "area": "Platform and rollout sequence",
+      "recommendation": "Launch as a responsive PWA (<150 KB JS, HttpOnly server cookies, Quick-Exit + App-PIN, email + Silent Bookmark + optional Web Push); add Google Play TWA under a D-U-N-S Organization account in Phase 2 and an Expo (React Native New Architecture + Hermes) universal client in Phase 3.",
+      "confidence": "high",
+      "refs": [1, 2, 3, 4, 8, 10, 11, 12, 13, 14, 82, 94],
+      "alternative": "Launch native/cross-platform mobile apps (Expo or Flutter) alongside web on Day 1.",
+      "would_change_if": "Early pilot shows >40% Day 2-5 return drop-off specifically attributable to missing native iOS/Android push notifications."
+    },
+    {
+      "id": "10-D2",
+      "area": "Application framework, API contracts, and compute hosting",
+      "recommendation": "Build a TypeScript modular monolith on Next.js App Router (Node.js 22 LTS runtime, explicit /api/v1 Route Handlers, RFC 9457 errors, Redis Idempotency-Key, handler-level auth) deployed to Google Cloud Run in Mumbai (asia-south1) and Frankfurt (europe-west3).",
+      "confidence": "high",
+      "refs": [19, 23, 74],
+      "alternative": "Vercel Pro with Fluid Compute or SvelteKit + Hono on Fly.io.",
+      "would_change_if": "Multi-developer frontend preview workflow outweighs same-region GCP co-location with Vertex AI and Cloud KMS."
+    },
+    {
+      "id": "10-D3",
+      "area": "Database, auth, and regulatory data residency",
+      "recommendation": "Deploy two isolated regional Supabase PostgreSQL stacks (Mumbai ap-south-1 for India; Frankfurt eu-central-1 for EU/UK/Global) with FORCE RLS, PITR, Supavisor pooling, Supabase Auth (migrating to Better Auth above 100k MAU), and standalone GDPR Art. 9 / DPDP Rules 2025 / WA MHMDA explicit consent.",
+      "confidence": "high",
+      "refs": [20, 31, 33, 75, 78, 79, 80, 88, 89],
+      "alternative": "Google Cloud Firestore or Neon Serverless Postgres.",
+      "would_change_if": "Neon launches native AWS Mumbai (ap-south-1) compute with integrated regional authentication."
+    },
+    {
+      "id": "10-D4",
+      "area": "Encryption and backup-proof crypto-shredding",
+      "recommendation": "Use application-layer AES-256-GCM envelope encryption (unique 256-bit DEK per person with AAD binding) stored in an isolated non-PITR Multi-AZ key registry wrapped by weekly epoch-rotated GCP Cloud KMS KEKs; do not use deprecated Supabase pgsodium.",
+      "confidence": "high",
+      "refs": [35, 36, 37, 38, 39, 40, 73, 76],
+      "alternative": "Hardware-attested Confidential GPU TEEs (NVIDIA H100 CC / Tinfoil) for enclave-decrypted open-weight inference.",
+      "would_change_if": "Confidential GPU serverless inference becomes available in Mumbai and Europe within 1.5x of Vertex Gemini Pro pricing and matches frontier reflective quality."
+    },
+    {
+      "id": "10-D5",
+      "area": "AI provider routing, DSQ resilience, and unit economics",
+      "recommendation": "Route via regional Google Cloud Vertex AI (Gemini Flash-Lite for fast flow/safety + Gemini Pro for Bridges/synthesis) under ZDR/no-training terms with prompt caching enabled, DSQ 429/503 cross-provider failover to Claude Sonnet 5.5 on Vertex, and strict speech-to-text raw-audio deletion.",
+      "confidence": "high",
+      "refs": [50, 51, 52, 53, 62, 64, 81, 84, 85, 86, 87, 90, 91],
+      "alternative": "Anthropic Claude Haiku 5.5 + Sonnet 5.5 as primary stack.",
+      "would_change_if": "Blind pilot evaluations show Claude Sonnet achieves >=15% higher 'Did this land?' scores on Indian collectivist journeys."
+    },
+    {
+      "id": "10-D6",
+      "area": "Fail-closed multilingual safety gate",
+      "recommendation": "Run a deterministic EN/HI/Hinglish/TA/Tanglish/NL/DE crisis & minor lexicon in parallel with a fast structured LLM classifier (<350 ms p95), escalating uncertain turns to a deep model, defaulting any timeout or 5xx error to 'concern' (never 'none'), and routing to verified active helplines (Tele-MANAS 14416, never defunct KIRAN).",
+      "confidence": "high",
+      "refs": [54, 55, 56, 57, 61, 69, 70, 71, 72, 84, 86, 95],
+      "alternative": "OpenAI omni-moderation-latest + deep LLM escalation or self-hosted ShieldGemma/Llama Guard.",
+      "would_change_if": "Scale exceeds 250k MAU and a dedicated regional GPU running an Indic-calibrated open safety model achieves equal recall at lower latency."
+    },
+    {
+      "id": "10-D7",
+      "area": "Payments and notification channels",
+      "recommendation": "Use Razorpay for India (INR/UPI Intent & QR) and Paddle (Merchant of Record supporting iDEAL | Wero, PayPal, Apple Pay, cards) internationally with idempotent HMAC webhooks and 14-day 1-click refunds; use zero-pixel Resend/AWS SES email + Silent Bookmark Mode as default and keep WhatsApp strictly opt-in.",
+      "confidence": "high",
+      "refs": [9, 16, 17, 18, 27, 28, 30, 92],
+      "alternative": "Direct Stripe global entity + WhatsApp default reminders in India.",
+      "would_change_if": "Stripe opens self-serve domestic UPI in India AND Spiral incorporates a multi-country finance function to handle EU/UK VAT and US state sales taxes directly."
+    },
+    {
+      "id": "10-D8",
+      "area": "Zero-content observability and solo-founder DevSecOps",
+      "recommendation": "Use Sentry EU (beforeSend scrubber) + PostHog Cloud EU (cookieless scalar events, avoiding unsupported self-hosted ClickHouse) + 180-day non-content security logs in India, backed by Biome 2.x, Vitest, Playwright, Promptfoo, and 6h CERT-In / 72h DPBI+GDPR / 60d FTC HBNR runbooks.",
+      "confidence": "high",
+      "refs": [31, 32, 33, 45, 46, 47, 48, 49, 80, 93],
+      "alternative": "Self-hosted PostHog / Matomo on dedicated European VMs.",
+      "would_change_if": "PostHog Cloud EU removes its cookieless EU residency tier or monthly event volume exceeds 10M events/month."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Android mobile OS market share", "market": "IN", "value": "94.84%", "range": "93.9%-94.9%", "year": "2026", "type": "reported", "ref": 1},
+    {"metric": "iOS mobile OS market share", "market": "US", "value": "51.96%", "range": "51.5%-52.5%", "year": "2026", "type": "reported", "ref": 2},
+    {"metric": "Android mobile OS market share", "market": "EU", "value": "63.67%", "range": "63.0%-64.5%", "year": "2026", "type": "reported", "ref": 3},
+    {"metric": "iOS mobile OS market share", "market": "UK", "value": "50.14%", "range": "49.5%-51.0%", "year": "2026", "type": "reported", "ref": 4},
+    {"metric": "Android mobile OS market share", "market": "DE", "value": "72.29%", "range": "71.5%-73.0%", "year": "2026", "type": "reported", "ref": 5},
+    {"metric": "Android mobile OS market share", "market": "NL", "value": "68.44%", "range": "67.5%-69.5%", "year": "2026", "type": "reported", "ref": 6},
+    {"metric": "WhatsApp Business utility/auth template fee", "market": "IN", "value": "INR 0.115 + 18% GST", "range": "INR 0.115-0.136", "year": "2026", "type": "reported", "ref": 27},
+    {"metric": "Razorpay domestic UPI/card gateway fee (incl. 18% GST on fee)", "market": "IN", "value": "2.36%", "range": "2.0%-2.36%", "year": "2026", "type": "reported", "ref": 16},
+    {"metric": "Paddle Merchant of Record transaction fee", "market": "global", "value": "5.0% + $0.50", "range": "5.0% + $0.50", "year": "2026", "type": "reported", "ref": 18},
+    {"metric": "CERT-In statutory cyber-incident reporting deadline and ICT log retention", "market": "IN", "value": "6 hours / 180 days", "range": "0-6 hours reporting; 180-day India log retention", "year": "2022", "type": "reported", "ref": 32},
+    {"metric": "India DPDP Rules 2025 full substantive compliance deadline", "market": "IN", "value": "2027-05-13", "range": "Notified 2025-11-13; Consent Managers 2026-11-13", "year": "2025", "type": "reported", "ref": 78},
+    {"metric": "Tele-MANAS cumulative national helpline calls (incorporating merged KIRAN line)", "market": "IN", "value": "3.43M-4.3M+ calls", "range": ">3.43M", "year": "2026", "type": "reported", "ref": 61},
+    {"metric": "Tokens per completed 5-day Spiral journey (Fast + Deep)", "market": "global", "value": "88,739 tokens", "range": "75,000-105,000 tokens", "year": "2026", "type": "estimated", "ref": 50},
+    {"metric": "AI inference cost per completed 5-day journey (Vertex Gemini Flash-Lite + Pro)", "market": "global", "value": "$0.255 uncached ($0.14-$0.17 cached)", "range": "$0.14-$0.34", "year": "2026", "type": "estimated", "ref": 50},
+    {"metric": "Minimum India paid conversion rate to break even on free-tier AI compute", "market": "IN", "value": "5.2% uncached / 3.4% cached at INR 499 (8.7% uncached / 5.7% cached at INR 299)", "range": "3.4%-8.7%", "year": "2026", "type": "estimated", "ref": 16},
+    {"metric": "Total monthly infrastructure and AI cost at 1k / 10k / 100k / 1M MAU", "market": "global", "value": "$149-$510 / $1.42k-$2.51k / $11.9k-$22.1k / $116k-$217k", "range": "$0.12-$0.51 per MAU", "year": "2026", "type": "estimated", "ref": 20}
+  ],
+  "assumptions_to_test": [
+    "Email plus Silent Bookmark Mode and optional Web Push achieves >=55% Day 1 to Day 5 completion without a native app or default WhatsApp nudges.",
+    "With prompt caching enabled, Indian free completers achieve positive unit contribution at INR 299 (>=5.7% conversion) or INR 499 (>=3.4% conversion) after reading the complete free Day 5 synthesis.",
+    "The parallel EN/HI/Hinglish/TA/Tanglish/NL/DE safety ensemble achieves 100% recall on gold crisis cases while keeping false 'acute' pauses below 2.5% on queer, trans/kinnar, Dalit/caste, disability, and bereavement answers.",
+    "Users on shared or family-monitored phones in India rate neutral OTP/unlock emails, Quick-Exit (<100 ms), and App-PIN blur as safe on their real household devices (>=85% safety rating).",
+    "Dual-coded prompts and IndiBias/WinoQueer eval gates eliminate WEIRD individualist and caste/gender bias, achieving >=75% 'Did this land?' positive ratings across Indian and Western cohorts."
+  ],
+  "risks": [
+    {
+      "risk": "False-negative miss on implicit, somatic, or code-mixed Hinglish/Tanglish suicidal ideation, or displaying defunct helplines (KIRAN)",
+      "severity": "critical",
+      "mitigation": "Parallel South Asian somatic/code-mixed lexicon + low-threshold deep escalation + fail-closed timeout ('concern') + verified active Tele-MANAS 14416 / 988 + Trevor/Trans Lifeline footer on every screen."
+    },
+    {
+      "risk": "RLHF sycophancy, caste/dialect prejudice, or leading adaptive questions nudging vulnerable users into abrupt career, marriage, or family ruptures",
+      "severity": "critical",
+      "mitigation": "Deterministic leading-question guard, zero advice blocklist, >=2 pre-Bridge quotes across >=2 days, mandatory counter-readings, stratified 45k synthetic bias evals, and verbatim QID 29 user priorities."
+    },
+    {
+      "risk": "Lock-screen notification, shared-inbox preview, or browser back-stack outing a user's queer/trans identity, abuse, or faith doubt on a shared household phone",
+      "severity": "critical",
+      "mitigation": "Generic sender/subject text, zero content in previews, Silent Bookmark Mode, Quick-Exit + App-PIN blur, zero plaintext IndexedDB, no-referrer headers, and authenticated-only Anniversary viewing."
+    },
+    {
+      "risk": "False-positive 'acute' safety lockouts silencing queer, trans/hijra/kinnar, Dalit/Adivasi, disabled, neurodivergent, or grieving users",
+      "severity": "high",
+      "mitigation": "Context-aware two-tier LLM safety rubric explicitly separating identity/caste/grief reflection from self-harm intent, gated by IndiBias and WinoQueer counterfactual minimal pairs."
+    },
+    {
+      "risk": "Minors (16-17) bypassing the 18+ gate, breaching March 2026 Gemini API Terms, DPDP Sec. 9 (INR 200 Cr cap), and GDPR Art. 8",
+      "severity": "high",
+      "mitigation": "Mandatory neutral 18+ birth month/year gate plus in-turn age-disclosure detector that halts AI calls, purges session data without parental outing, and shows youth helplines (1098/14416/988)."
+    },
+    {
+      "risk": "Negative gross margin in India due to free Day 5 synthesis token spend, Dec 2026/Jan 2027 LLM price step-ups, or bot-driven wallet exhaustion (LLM10)",
+      "severity": "high",
+      "mitigation": "Enable prompt caching on Day 1, enforce per-person/IP Redis rate limits and GCP billing circuit breakers, and test INR 299 vs INR 499 conversion elasticity on first 200 Indian completers."
+    },
+    {
+      "risk": "Missing India's 6-hour CERT-In cyber-incident clock, universal DPDP breach notice, or US FTC HBNR 60-day notice",
+      "severity": "high",
+      "mitigation": "Automated P0 phone paging on security/error anomalies, 180-day non-content security logs in Mumbai, and pre-drafted CERT-In, DPBI, GDPR, and FTC HBNR templates in docs/runbooks."
+    }
+  ],
+  "open_questions": [
+    "What are real-world sensitivity and PPV benchmarks for Romanized Tanglish, Benglish, and Marathi-English distress idioms in private reflective writing rather than public social media?",
+    "How prevalent is shared-smartphone email inbox sharing among young women and queer/trans adults in Indian tier-2 cities, and how often do they choose Silent Bookmark Mode over email?",
+    "Which territories, if any, will India's Central Government place on the DPDP Act Section 16 negative list before May 13, 2027, and what Consent Manager API specs will DPBI mandate?",
+    "When will serverless Confidential GPU (NVIDIA H100/H200 TEE) inference launch physically inside Mumbai (asia-south1) at startup-viable per-token pricing?",
+    "What is the empirical Day 5 paid conversion rate and net contribution in India at INR 299 vs INR 499 once users receive the complete written synthesis for free?"
+  ]
+}
