@@ -23,8 +23,8 @@
 | 15 | 12 | `12-business-ops-finance-projections` | 2 | DONE | 62 | 62 | 0 | Ready (staged at end) |
 | 16 | 18 | `18-timing-pacing-attention` | 3 (Addendum) | DONE | 70 | 70 | 0 | `docs(research): add study 18` |
 | 17 | 17 | `17-conversation-language-metacognition-personality-philosophy` | 3 (Addendum) | DONE | 70 | 70 | 0 | `docs(research): add study 17` |
-| 18 | 16 | `16-device-data-access-collection-ethics` | 3 (Addendum) | IN PROGRESS | — | — | — | Pending |
-| Final | Synthesis | `INDEX.md`, `CONFLICTS.md`, `DECISIONS-DRAFT.md` | — | PENDING ADDENDUM | 1,476+ total | 1,463+ | 0 | Pending |
+| 18 | 16 | `16-device-data-access-collection-ethics` | 3 (Addendum) | DONE | 60 | 60 | 0 | `docs(research): add study 16` |
+| Final | Synthesis | `INDEX.md`, `CONFLICTS.md`, `DECISIONS-DRAFT.md` | — | DONE (`01–18`) | 1,549 total | 1,536 | 0 | `docs(research): update synthesis for studies 16-18` |
 
 ---
 
@@ -300,7 +300,23 @@
 
 ---
 
-## Programme Completion Summary (`Studies 01–15 + Studies 18 & 17 Complete; Study 16 Remaining`)
+## Addendum Run 3 — Study 16: Device data, permissions and data-collection ethics
 
-- **Completed Studies (`17 / 18`):** `01–15`, `18`, `17` (all `.md` reports, `.json` summaries, and `.csv` source registries verified).
-- **Remaining Addendum Study:** `16` (`16-device-data-access-collection-ethics`), followed by updating `INDEX.md`, `CONFLICTS.md`, and `DECISIONS-DRAFT.md`.
+- **Status:** DONE
+- **Completed:** 2026-11-28
+- **Outputs:** `research/reports/16-device-data-access-collection-ethics.md`, `research/reports/16-device-data-access-collection-ethics.json`, `research/sources/16-sources.csv`
+- **Sources:** 60 consulted · 60 verified (`✓ verified`: 20 Grade A, 16 Grade B, 4 Grade C, 20 Grade D official OS/store specs & filings = 100% primary/official) · 0 unverified
+- **Top 5 Findings:**
+  1. **Android/Web Access Boundaries & Oct 2025 Privacy Sandbox Retirement:** While Android exposes ~14 zero-permission signals (including `200 Hz` motion sensors, locale, timezone, battery, and install source), `Android 11+` package visibility and Google Play's `QUERY_ALL_PACKAGES` policy strictly prohibit Spiral from reading installed apps; Google officially retired the Privacy Sandbox ad APIs across Android and Chrome on **October 17, 2025**, and iOS (`May 2024` `PrivacyInfo.xcprivacy` + `Nov 2025` `5.1.2(i)` AI permission) blocks silent fingerprinting and unconsented AI data sharing.
+  2. **17-App Audit & Existential 2023–2025 Enforcement (`BetterHelp $7.8M`, *Flo/Meta* `CIPA` Jury Verdict, `Replika €5M`):** Across mHealth apps, `81%` shared data with Facebook/Google (`Huckvale et al. 2019`), `88%` bundled tracking code (`Tangari et al. 2021`), and `59%–75%` failed Mozilla `*Privacy Not Included`—culminating in FTC HBNR fines (`$7.8M` BetterHelp, `$1.5M` GoodRx, `>$7M` Cerebral), Italy's `€5M` GDPR fine on Replika (May 2025), and the **August 1, 2025 N.D. Cal. federal jury verdict holding Meta liable under California `CIPA § 632` (`$5,000`/violation)** for SDK interception in *Frasco v. Flo Health*.
+  3. **Digital Phenotyping Fails Accuracy (`>86%` Noise) & Chills Self-Disclosure:** Systematic reviews (`Rohani et al. 2018`, `k = 46`; `De Angel et al. 2022`, `k = 51`) show weak, contradictory sensor-mood correlations (`|r| = 0.10–0.40`) and `30%–60%` missingness, while 30-day 24/7 smartphone logging (`Stachl et al. 2020`, *PNAS*) leaves `>86%` of trait variance unexplained (`r = 0.28–0.37`). Worse, young adults view passive phenotyping as creepy surveillance (`Rooksby et al. 2019`), triggering empirical disclosure chilling effects (`Penney 2016`; `Acquisti et al. 2015`).
+  4. **Strict 16-Item Value-vs-Harm Verdict (`4 Operate`, `3 Opt-In`, `9 Never`):** Retains only ephemeral ingress IP (`country lookup only`, stripped before DB/PostHog; isolated 180d `CERT-In` non-content security log in India), coarse OS/viewport, dynamic `IANA` timezone, and lock timestamps as `Operate`; puts reminder contact, Lifetime Memory, and `C2` scalar analytics (`coarse word/IDK buckets`) behind unbundled `Opt-In`; and hard-bans `AD_ID/IDFA`, installed apps, usage stats, GPS, contacts, calendar read, sensors, keystroke timing, and ad SDKs (`Never`).
+  5. **Vulnerable-Group Protections & Plain-Language Trust Badges:** Protects Indian shared-phone women (`65%` gap, `GSMA 2025`; `Sambasivan et al. 2018`), IPV survivors (`Freed et al. 2018`), queer/trans youth, post-*Dobbs* users, and `16–17` minors via Shared-Phone Mode (`0ms` Quick-Exit, `visibilitychange` blur, `App-PIN`, `Silent Bookmark`, `spellcheck="false"`), `90-day` `NIST SP 800-88` DEK shredding, `Kelley (2009)` Privacy Nutrition Labels, and Google Play *"No data shared with third parties"* / Apple *"Data Not Used to Track You"* badges.
+- **Key Challenges to Part A & Founder Question:** Answered the founder's device-data question candidly—proving that although phones expose motion sensors, battery, hardware models, and runtime permissions, passive collection breaks Spiral's core candour mechanism and violates 2025–2026 global health-privacy laws (`WA MHMDA` inferred health data, `GDPR Art. 9`, `DPDP Sec. 6`, `EDPB 2/2023`).
+
+---
+
+## Programme Completion Summary (`All 18 Studies Complete — 01 to 18`)
+
+- **Completed Studies (`18 / 18`):** `01–15` + Addendum `16, 17, 18` (all `.md` reports, `.json` machine-readable summaries, and `.csv` source registries verified in `research/reports/` and `research/sources/`).
+- **Synthesis Outputs (`research/`):** `research/INDEX.md`, `research/CONFLICTS.md`, and `research/DECISIONS-DRAFT.md` synthesise all **18 studies (`1,536` verified sources)** across all **20 decision areas** (including Area 20: *Theory, safety and journeys*).

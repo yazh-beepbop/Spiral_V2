@@ -1,0 +1,111 @@
+{
+  "study": "16",
+  "title": "Device data, permissions and data-collection ethics",
+  "decisions": [
+    {
+      "id": "16-D1",
+      "area": "Hard ban on passive sensing, app-list probing, and third-party ad SDKs",
+      "recommendation": "Never request or access QUERY_ALL_PACKAGES/<queries>, AD_ID/IDFA, PACKAGE_USAGE_STATS, GPS location, Contacts, Calendar read, Health Connect/HealthKit, 200 Hz motion sensors, or keystroke timing, and permanently prohibit all third-party advertising and attribution SDKs (Meta, GA4, TikTok, AppsFlyer).",
+      "confidence": "high",
+      "refs": [4, 17, 18, 22, 26, 37, 38, 39, 42, 44],
+      "alternative": "Embed mobile attribution SDKs for marketing measurement or collect passive screen-time and keystroke signals to infer user mood.",
+      "would_change_if": "Never—FTC HBNR enforcement ($7.8M BetterHelp), California CIPA wiretapping verdicts (Flo/Meta 2025), Google Play policy bans, and surveillance chilling effects make passive/ad collection existential hazards."
+    },
+    {
+      "id": "16-D2",
+      "area": "Platform data-surface minimisation (PWA-first -> stripped TWA/Expo)",
+      "recommendation": "Launch Web/PWA-first with Referrer-Policy: no-referrer, zero high-entropy Client Hints headers, strictly necessary HttpOnly session cookies, and local WebCrypto IndexedDB drafts; strip AD_ID from future Play TWA manifests and ship iOS with NSPrivacyTracking=false + signed PrivacyInfo.xcprivacy.",
+      "confidence": "high",
+      "refs": [1, 6, 10, 11, 13, 14, 15],
+      "alternative": "Ship native mobile wrappers bundling default Firebase Analytics and client-side crash/replay SDKs.",
+      "would_change_if": "None—architectural zero-permission restraint reduces regulatory liability and mobile bundle weight simultaneously."
+    },
+    {
+      "id": "16-D3",
+      "area": "Cross-jurisdictional sensitive-data legal architecture",
+      "recommendation": "Classify reflections and pattern inferences as GDPR Art. 9 Special Category, WA MHMDA Consumer Health Data, and India DPDP Sec. 6 data: require standalone pre-Day-1 explicit consent (including Apple 5.1.2(i) third-party AI disclosure), link a homepage Consumer Health Data Policy, and segregate CERT-In 180-day non-content security logs in India.",
+      "confidence": "high",
+      "refs": [11, 25, 28, 29, 30, 31, 32, 33, 60],
+      "alternative": "Rely on general Terms of Service or 'legitimate interest' without standalone health/AI consent.",
+      "would_change_if": "Never—penalties reach ₹250 Cr (DPDP), €20M/4% (GDPR), private class actions (WA MHMDA / CA CIPA), and App Store rejection."
+    },
+    {
+      "id": "16-D4",
+      "area": "Minimal 3-tier data specification and 90-day crypto-shredding TTL",
+      "recommendation": "Limit collection strictly to 4 Operate items (ephemeral edge IP -> country code only, coarse OS/viewport, IANA timezone, session lock timestamps) and 3 Opt-In items (reminder contact, Lifetime Memory, C2 scalar analytics w/ coarse word/IDK buckets); destroy per-person reflection DEKs 90 days post-Day-5 (<60s on user delete or <18 cue) while isolating 7-8 year statutory tax receipts.",
+      "confidence": "high",
+      "refs": [48, 49],
+      "alternative": "Retain encrypted reflections indefinitely by default across all accounts.",
+      "would_change_if": "Year-1 user feedback showed >50% of unopted users return expecting raw text at Days 100-180, justifying an explicit 180-day TTL notice."
+    },
+    {
+      "id": "16-D5",
+      "area": "Shared-phone, IPV, queer, and minor surveillance protections",
+      "recommendation": "Ship Shared-Phone Mode (Silent Bookmark auto-default, 0ms Quick-Exit overwriting history, visibilitychange blur, App-PIN, discreet Notes & Pages alias, neutral billing descriptor, ₹0 Community Pool keepsake, spellcheck=false) and neutral 18+ zero-retention minor gates (zero parental-outing emails) at MVP.",
+      "confidence": "high",
+      "refs": [27, 31, 45, 46, 59],
+      "alternative": "Rely on standard OS screen locks and defer household-surveillance controls to post-MVP.",
+      "would_change_if": "Never—65% of Indian women lack personal smartphones (GSMA 2025) and IPV/queer outing carries severe physical harm risk."
+    },
+    {
+      "id": "16-D6",
+      "area": "Plain-language transparency and store privacy badges",
+      "recommendation": "Embed a standardized Privacy Nutrition Label (Kelley et al. 2009) and publish the plain-language 'What We Can (and Cannot) See About You' page at onboarding, qualifying for Google Play's 'No data shared with third parties' and Apple's 'Data Not Used to Track You' badges.",
+      "confidence": "high",
+      "refs": [44, 47, 50],
+      "alternative": "Use dense legalistic privacy boilerplate buried in footer links.",
+      "would_change_if": "Never—Nutrition Labels empirically improve comprehension, speed, and trust over prose policies."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Unpermissioned Android motion sensor sampling rate ceiling without HIGH_SAMPLING_RATE_SENSORS", "market": "global", "value": "200 Hz", "range": "Android 12-16 default sensor cap", "year": "2025", "type": "reported", "ref": 2},
+    {"metric": "Official retirement date of Google Privacy Sandbox ad APIs across Android and Chrome", "market": "global", "value": "2025-10-17", "range": "Topics, Protected Audience, Attribution Reporting, and IP Protection retired", "year": "2025", "type": "reported", "ref": 7},
+    {"metric": "Depression and smoking-cessation apps transmitting data to Facebook or Google", "market": "global", "value": "81% (29 of 36 apps)", "range": "92% any 3P transmission; only 41% (12/29) accurately disclosed", "year": "2019", "type": "reported", "ref": 17},
+    {"metric": "Google Play mHealth apps bundling tracking code and lacking privacy policies", "market": "global", "value": "88.0% tracking code | 28.1% no privacy policy", "range": "Cross-sectional audit of 20,991 mHealth apps", "year": "2021", "type": "reported", "ref": 18},
+    {"metric": "Mental health apps receiving Mozilla *Privacy Not Included warning labels", "market": "global", "value": "59% (19/32) to ~75%", "range": "2022-2023 Mental Health Apps Buyer's Guides", "year": "2023", "type": "reported", "ref": 20},
+    {"metric": "FTC civil penalties/refunds against mental-health and telehealth apps for ad-pixel leaks", "market": "US", "value": "$7.8M BetterHelp | $1.5M GoodRx | >$7M Cerebral | $2.5M Monument", "range": "FTC Act § 5 & Health Breach Notification Rule (2023-2024)", "year": "2023-2024", "type": "reported", "ref": 22},
+    {"metric": "Statutory damages per violation after Aug 1, 2025 Frasco v. Flo Health & Meta CIPA jury verdict", "market": "US", "value": "$5,000 per violation", "range": "California Invasion of Privacy Act § 632 unanimous federal jury verdict", "year": "2025", "type": "reported", "ref": 26},
+    {"metric": "Passive-sensing correlation range with depressive symptoms across 46 studies", "market": "global", "value": "|r| = 0.10 to 0.40", "range": "k=46 studies; contradictory directions and 30%-60% missingness (De Angel 2022)", "year": "2018-2022", "type": "reported", "ref": 37},
+    {"metric": "Individual personality variance left unexplained by 30-day invasive 24/7 smartphone logging", "market": "DE", "value": ">86% unexplained (r = 0.28-0.37 on 3/5 traits)", "range": "N=624 Android users; Agreeableness failed chance prediction", "year": "2020", "type": "reported", "ref": 39},
+    {"metric": "US adults concerned about corporate data use and AI data-security erosion", "market": "US", "value": "81% corporate concern | 71% AI security concern", "range": "Nationally representative Pew surveys", "year": "2023-2025", "type": "reported", "ref": 50},
+    {"metric": "Women in India lacking personal smartphone ownership (relying on shared/basic devices)", "market": "IN", "value": "65% (35% female vs 51% male smartphone ownership)", "range": "GSMA Mobile Gender Gap Report 2025", "year": "2025", "type": "reported", "ref": 59}
+  ],
+  "assumptions_to_test": [
+    "Pre-Day-1 Privacy Nutrition Label + explicit GDPR Art. 9 / DPDP / Apple 5.1.2(i) consent achieves >=82% Session 1 starts while increasing self-rated candour by >=20%.",
+    "Automated mitmproxy / Playwright CI network-egress gates confirm 100.0% zero third-party requests, zero leaked IPs, and zero AD_ID permissions on every build.",
+    "Shared-Phone Mode passes a 20-person Indian shared-device and IPV adversarial phone-inspection test with 0/20 traces left in browser history, task switcher, notifications, or keyboard suggestions.",
+    "Default 90-day raw-text crypto-shredding paired with Day-5 PDF export and optional Archive opt-in generates <0.5% post-90d data-loss complaints."
+  ],
+  "risks": [
+    {
+      "risk": "Accidental transitive SDK, font, or error-log leakage of IPs and URLs triggering FTC HBNR, WA MHMDA, CA CIPA ($5k/violation), or ₹250 Cr DPDP liability.",
+      "severity": "critical",
+      "mitigation": "Self-host WOFF2 fonts, lock CSP connect-src 'self', strip Sentry request bodies via beforeSend, disable PostHog autocapture/IPs, and run automated Playwright network-egress CI gates."
+    },
+    {
+      "risk": "Household, intimate-partner, or family phone snooping outing Indian women on shared phones (65% gap), IPV survivors, or LGBTQ+ youth.",
+      "severity": "critical",
+      "mitigation": "Ship 0ms Quick-Exit, visibilitychange DOM blur, App-PIN, Silent Bookmark Mode, discreet Notes & Pages alias, neutral billing descriptors, ₹0 Community Pool keepsakes, and 1-tap <60s crypto-shredding at MVP."
+    },
+    {
+      "risk": "Mobile OS keyboard (Gboard/Samsung) caching sensitive typed words into local household autocomplete strips.",
+      "severity": "high",
+      "mitigation": "Set autocomplete='off' spellcheck='false' on web inputs and enable Android IME_FLAG_NO_PERSONALIZED_LEARNING in TWA/native Shared-Phone Mode."
+    },
+    {
+      "risk": "App Store or Google Play takedown from mismatched Data Safety / Privacy Nutrition Label / Apple 5.1.2(i) AI consent disclosures.",
+      "severity": "high",
+      "mitigation": "Include Apple 5.1.2(i) third-party AI permission in Pre-Day-1 consent from Phase 1 and verify compiled dependency manifests against store forms on every release."
+    },
+    {
+      "risk": "Conflict between India CERT-In 180-day ICT log retention and Spiral's 90-day reflection deletion promise.",
+      "severity": "medium",
+      "mitigation": "Physically isolate non-content WAF/auth security logs (180d India TTL, zero user reflection links) from the AES-256-GCM reflection vault (90d DEK shred)."
+    }
+  ],
+  "open_questions": [
+    "How will India's Data Protection Board enforce Sec. 6 consent granularity and Sec. 8(5) security audits on wellness apps after full DPDP Rules commencement on May 13, 2027?",
+    "Will W3C/WHATWG introduce a standard HTML attribute equivalent to Android's IME_FLAG_NO_PERSONALIZED_LEARNING for private PWA textareas?",
+    "Which additional US states will enact Washington MHMDA-style private-right-of-action statutes covering inferred mental-wellness data in 2026-2027?"
+  ]
+}
