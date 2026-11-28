@@ -1,0 +1,135 @@
+{
+  "study": "18",
+  "title": "Timing, pacing and attention",
+  "decisions": [
+    {
+      "id": "18-D1",
+      "area": "Session length and question count",
+      "recommendation": "Revise default session length from 15-20 minutes (4-6 questions) to 'About 10 minutes' (8-12 min typical; 20 min ceiling) using 4 questions on Day 1 and Opener + 3 core + 1 adaptive question on Days 2-4, paired with a 1-tap ~5-min Low-Energy 2-question mode and an optional +1 bonus depth prompt.",
+      "confidence": "high",
+      "refs": [7, 10, 23, 25, 26, 27, 28],
+      "alternative": "Retain Part A's mandatory 15-20 minute, 4-6 question fixed session format.",
+      "would_change_if": "EXP-18-1 split-testing proved 5-6 mandatory mobile questions match 3-4 questions on Day-5 WVCC across Indian Hinglish and anxious cohorts without late-item word-length decay."
+    },
+    {
+      "id": "18-D2",
+      "area": "Per-question pacing and Unconscious Thought Theory rejection",
+      "recommendation": "Keep all questions untimed (zero countdown clocks), cue Rowe's 3-5s Wait Time via a gentle 2.5s input prominence fade-in, surface a concrete starter scaffold after 90s cursor inactivity, and reject Unconscious Thought Theory distraction mechanics.",
+      "confidence": "high",
+      "refs": [7, 18, 30, 31, 32, 33, 34],
+      "alternative": "Display per-question timers or insert 3-4 minute UTT distraction tasks prior to Day 4-5 option weighting.",
+      "would_change_if": "Large preregistered replications overturned Nieuwenstein et al. (2015) and Vadillo et al. (2015) on multi-attribute Unconscious Thought Advantage."
+    },
+    {
+      "id": "18-D3",
+      "area": "Minimum inter-session gap and shift-worker sleep override",
+      "recommendation": "Replace Part A's raw 10-hour timer with Sleep-Anchored Local Rollover (unlock_at = max(completed_at + 6h, next_local_04:00)) displayed as static 'Opens tomorrow morning', add a 1-tap 'I work night/irregular shifts' (>=7h daytime-sleep lock) override, and switch post-20:00 sessions to Containment Bridges + Masicampo-Baumeister when/where parking.",
+      "confidence": "high",
+      "refs": [36, 37, 38, 39, 41, 45, 46, 47, 48, 67, 68],
+      "alternative": "Enforce a fixed 10-hour or 24-hour server lock uniformly across all users.",
+      "would_change_if": "EXP-18-2 proved raw 10-hour wakeful locks match sleep-anchored rollover on morning habit stability, post-sleep insight, and nocturnal safety."
+    },
+    {
+      "id": "18-D4",
+      "area": "Maximum inter-session gap, context refresh, and 3-ping reminder cap",
+      "recommendation": "Set a streak-free 5-14 day completion window (21 days in Red grief/caregiver arcs), display a non-shaming Context-Refresh Card quoting the prior Bridge after >72h gaps, and cap unanswered reminders at Day +1, Day +3, and Day +14 followed by permanent outbound silence.",
+      "confidence": "high",
+      "refs": [8, 52, 53, 54, 56, 57, 58],
+      "alternative": "Require 5 consecutive calendar days or run ongoing weekly win-back reminder sequences.",
+      "would_change_if": "Live telemetry showed >3 unanswered reminders increase WVCC without elevating notification opt-outs or distress."
+    },
+    {
+      "id": "18-D5",
+      "area": "Journey length architecture",
+      "recommendation": "Keep 5 sessions as the core journey standard, guarantee standalone SSI-grade Day 1 Bridge value, and introduce an upfront 3-Session Focused Arc (for bounded single-fork Green decisions) plus an optional Day +14 Session 5+1 Integration Check-In in Wave 2+.",
+      "confidence": "high",
+      "refs": [21, 54, 59, 60, 61],
+      "alternative": "Offer only a fixed 5-session format or extend Amber/Red journeys to 7-10 mandatory sessions.",
+      "would_change_if": "Stage-1 D1->D5 completion remained <18% after 3 content iterations, triggering the 3-session core mechanic pivot."
+    },
+    {
+      "id": "18-D6",
+      "area": "Between-journey cooldown and safe Yearly Anniversary timing",
+      "recommendation": "Recommend a 14-day real-world integration buffer after Day 5 (allowing 1 immediate override for a new real-world cascade, with a hard anti-dependency cap of 2 journeys per 30 rolling days) and deliver opt-in Day +365 Anniversary reflections exclusively via PIN-gated zero-content links on unflagged Green/Amber journeys.",
+      "confidence": "high",
+      "refs": [62, 63, 64],
+      "alternative": "Allow unlimited immediate repeat journeys or send verbatim past answers inside annual email bodies.",
+      "would_change_if": "Longitudinal audits showed >2 journeys in 30 days reflect healthy distinct milestones with zero reassurance-seeking dependency."
+    },
+    {
+      "id": "18-D7",
+      "area": "Market-specific notification timing, timezone sync, and festival/exam snooze",
+      "recommendation": "Prompt users to choose their own daily reminder hour (defaulting to Silent Bookmark on shared phones), hard-block automated pings during 21:00-08:00 local quiet hours (20:00 in US mini-TCPA states), dynamically sync client IANA timezones for travellers, and provide a 1-tap 3/7/14-day Festival/Ramadan/Exam snooze.",
+      "confidence": "high",
+      "refs": [58, 65, 66, 69, 70],
+      "alternative": "Send batch reminders at a single fixed server hour anchored permanently to signup timezone.",
+      "would_change_if": "Never—violates TCPA/TRAI quiet-hour compliance and wakes travelling diaspora users at night."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Peak age of biological sustained-attention discrimination sensitivity (d')", "market": "global", "value": "~43 years (high plateau across 25-43)", "range": "N=10,430 lifespan cohort aged 10-70", "year": "2015", "type": "reported", "ref": 2},
+    {"metric": "Median and mean computer screen focus duration before window switching", "market": "US", "value": "40s median / ~47s mean", "range": "Down from ~2.5 min in 2004; ~50% self-initiated switches", "year": "2016", "type": "reported", "ref": 3},
+    {"metric": "Screen vs print reading comprehension meta-analytic effect (Hedges' g)", "market": "global", "value": "-0.21", "range": "-0.26 under time pressure vs -0.08 untimed (k=54, N=171,055)", "year": "2018", "type": "reported", "ref": 7},
+    {"metric": "Global persistent and symptomatic adult ADHD prevalence", "market": "global", "value": "2.58% persistent / 6.76% symptomatic", "range": "139.8M persistent / 366.3M symptomatic adults; highest in 18-34s", "year": "2021", "type": "reported", "ref": 14},
+    {"metric": "ADHD intra-individual reaction-time/attentional variability effect size (Hedges' g)", "market": "global", "value": "0.71-0.76", "range": "k=319 studies meta-analysis", "year": "2013", "type": "reported", "ref": 15},
+    {"metric": "Ideal median and maximum web/mobile survey duration before drop-off surge", "market": "EU", "value": "10 min ideal / 20 min maximum", "range": "10-15 min sweet spot; sharp fatigue >20 min", "year": "2017", "type": "reported", "ref": 26},
+    {"metric": "Mean smartphone copy-typing speed vs estimated reflective composition speed", "market": "global", "value": "36.2 WPM copy / 16-22 WPM reflective est.", "range": "SD=11.4 across N=37,370 volunteers; 74%+ two-thumb typists", "year": "2019", "type": "reported", "ref": 27},
+    {"metric": "Modelled Spiral mobile session duration (Opener + 3-4 core questions + Bridge)", "market": "global", "value": "9.5-12.5 minutes", "range": "6.0m concise to 19.5m deep/Hinglish; Low-Energy 2Q mode = 4.0-6.5m", "year": "2026", "type": "estimated", "ref": 27},
+    {"metric": "Hidden-rule insight rate after 8h nocturnal sleep vs 8h daytime or nocturnal wakefulness", "market": "DE", "value": "59.1% sleep vs 22.7% wake", "range": "2.6x insight multiplication (N=66); 83% vs 30% after N1 onset (Lacaux 2021)", "year": "2004-2021", "type": "reported", "ref": 38},
+    {"metric": "Divergent problem-solving incubation meta-analytic effect size (Cohen's d)", "market": "global", "value": "0.65", "range": "95% CI 0.52-0.78; 0.29 overall across k=117 studies", "year": "2009", "type": "reported", "ref": 37},
+    {"metric": "Optimal inter-session spacing-to-retention-delay ratio", "market": "global", "value": "10%-20% of retention interval", "range": "1-3 day gap optimal for 14-30 day enactment horizon (N=1,354)", "year": "2008", "type": "reported", "ref": 36},
+    {"metric": "Median participant retention survival across 100,000 remote digital health users", "market": "US", "value": "5.5 days", "range": "N>100,000 across 8 studies; >50% attrition at Day 1 -> Day 2", "year": "2020", "type": "reported", "ref": 54},
+    {"metric": "Smartphone mental-health RCT dropout rate with vs without reminders", "market": "global", "value": "17.7% with reminders vs 32.4% without", "range": "k=70 RCTs meta-analysis", "year": "2020", "type": "reported", "ref": 56},
+    {"metric": "Single-Session Intervention umbrella review pooled effect (Hedges' g)", "market": "global", "value": "-0.25 (2017 youth meta-analysis g=0.32)", "range": "24 systematic reviews, 415 clinical trials", "year": "2025", "type": "reported", "ref": 60},
+    {"metric": "Daily unpaid domestic + caregiving time among participating women aged 15-59 vs men", "market": "IN", "value": "305m domestic + 140m caregiving (women)", "range": "vs 88m domestic (6+) & 74m caregiving for men (MoSPI TUS 2024)", "year": "2024-2025", "type": "reported", "ref": 65},
+    {"metric": "Mean nocturnal total sleep time reduction during Ramadan diurnal fasting", "market": "global", "value": "-48 minutes/night (7.2h to 6.4h)", "range": "k=24 studies meta-analysis; biphasic Suhoor/Taraweeh shift", "year": "2020", "type": "reported", "ref": 66},
+    {"metric": "Share of workforce working non-daytime or shift schedules (US vs EU)", "market": "US", "value": "15% US non-daytime | 21% EU shift work", "range": "Up to ~40% in EU healthcare and 33% in transport", "year": "2023-2025", "type": "reported", "ref": 67},
+    {"metric": "Required sample size for timing split-test EXP-18-1 (+7.5 pp WVCC lift, 80% power)", "market": "global", "value": "1,060 Day-1 starters (530/arm)", "range": "22.0% to 29.5% WVCC; ~3-5 weeks at Stage-1 run rate", "year": "2026", "type": "estimated", "ref": 54}
+  ],
+  "assumptions_to_test": [
+    "Opener + 3-4 questions (~10 min) plus a 1-tap ~5-min Low-Energy 2Q mode outperforms 5-6 mandatory questions (~15-20 min) on Day-5 WVCC without lowering Clarity Anchor gains.",
+    "Sleep-Anchored Local Rollover (max(t+6h, next_local_04:00)) eliminates the 23:30 -> 07:30 morning-routine lockout while keeping same-night (<5h) insomnia binges below 2%.",
+    "Night-shift BPO, healthcare, and gig workers discover and use the 1-tap Daytime-Sleep Override (>=85% usability comprehension; >=50% D1->D2 return).",
+    "Inclusive Day 2-5 opener phrasing ('What, if anything, stayed with you since last time?') prevents insomnia guilt and alexithymic frustration (<5% discomfort).",
+    "Zero-guilt Context-Refresh Cards after 72h-14d gaps recover >=45% session completion among ADHD, caregiver, and grieving users.",
+    "A soft 14-day post-Day-5 integration buffer (with 1 real-world cascade override and a hard 2-journeys/30d cap) prevents anxious reassurance re-looping without blocking multi-event support."
+  ],
+  "risks": [
+    {
+      "risk": "Nocturnal behavioural dysregulation ('Mind After Midnight') and pre-sleep rumination triggered by late-night sessions or open loops.",
+      "severity": "critical",
+      "mitigation": "Switch post-20:00 sessions automatically to Containment Bridges + Masicampo-Baumeister next-day time/place parking, ban ticking timers, cap sessions at 3-4 core questions, and enforce fail-closed crisis routing."
+    },
+    {
+      "risk": "Iatrogenic trauma or grief exacerbation from starting structured inquiry inside acute shock windows (Weeks 1-4).",
+      "severity": "critical",
+      "mitigation": "Enforce onboarding readiness deferral gates (<2w breakup/layoff, <8-12w bereavement/diagnosis; 48-72h carve-out only for urgent legal/visa clocks), 21-day restoration pacing in Red Arc C, and 72h acute cooling locks."
+    },
+    {
+      "risk": "Shared-phone snooping in Indian households or 3 a.m. wake-up alerts for travelling diaspora users.",
+      "severity": "high",
+      "mitigation": "Auto-default shared phones to Silent Bookmark Mode, enforce 100% zero-content notification strings, dynamically sync IANA client timezones, and ban verbatim Anniversary email text."
+    },
+    {
+      "risk": "Compulsive reassurance re-looping and emotional dependency on AI reflection.",
+      "severity": "high",
+      "mitigation": "Guide completers into a 14-day real-world experiment window and enforce a hard circuit-breaker cap of 2 completed journeys per 30 rolling days."
+    },
+    {
+      "risk": "Exclusion of night-shift workers (15%-21% workforce), overburdened female caregivers (445m/day unpaid work in India), and fasting users.",
+      "severity": "medium",
+      "mitigation": "Provide a 1-tap Shift-Worker Daytime-Sleep Override, ~5-min Low-Energy 2Q Mode, keystroke IndexedDB draft persistence, and 3/7/14-day Festival/Ramadan/Exam snoozes."
+    },
+    {
+      "risk": "Statutory quiet-hour breaches under US TCPA / state Mini-TCPAs (post-20:00) or India TRAI TCCCPR.",
+      "severity": "medium",
+      "mitigation": "Avoid promotional SMS completely, send only explicitly opted-in user-timed utility/transactional reminders, and hard-suppress fallback alerts between 20:00/21:00 and 08:00 recipient local time."
+    }
+  ],
+  "open_questions": [
+    "What is the exact overnight Bridge insight gain on real-world collectivist family/career dilemmas in India compared with wakeful daytime spacing (to be measured in EXP-18-2)?",
+    "What is the real-world mobile WPM composition speed for Romanised Hinglish and Tanglish under emotional load on budget Android keyboards?",
+    "Which Context-Refresh and Low-Energy copy variants resonate best with late-diagnosed Indian ADHD and autistic adults?",
+    "What is the organic multi-month or multi-year repeat interval across distinct life transitions once Year 2-3 cohorts mature?"
+  ]
+}
