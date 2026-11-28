@@ -22,9 +22,9 @@
 | 14 | 11 | `11-data-analytics-outcomes` | 2 | DONE | 77 | 77 | 0 | Ready (staged at end) |
 | 15 | 12 | `12-business-ops-finance-projections` | 2 | DONE | 62 | 62 | 0 | Ready (staged at end) |
 | 16 | 18 | `18-timing-pacing-attention` | 3 (Addendum) | DONE | 70 | 70 | 0 | `docs(research): add study 18` |
-| 17 | 17 | `17-conversation-language-metacognition-personality-philosophy` | 3 (Addendum) | IN PROGRESS | — | — | — | Pending |
-| 18 | 16 | `16-device-data-access-collection-ethics` | 3 (Addendum) | PENDING | — | — | — | Pending |
-| Final | Synthesis | `INDEX.md`, `CONFLICTS.md`, `DECISIONS-DRAFT.md` | — | PENDING ADDENDUM | 1,406+ total | 1,393+ | 0 | Pending |
+| 17 | 17 | `17-conversation-language-metacognition-personality-philosophy` | 3 (Addendum) | DONE | 70 | 70 | 0 | `docs(research): add study 17` |
+| 18 | 16 | `16-device-data-access-collection-ethics` | 3 (Addendum) | IN PROGRESS | — | — | — | Pending |
+| Final | Synthesis | `INDEX.md`, `CONFLICTS.md`, `DECISIONS-DRAFT.md` | — | PENDING ADDENDUM | 1,476+ total | 1,463+ | 0 | Pending |
 
 ---
 
@@ -284,7 +284,23 @@
 
 ---
 
-## Programme Completion Summary (`Studies 01–15 + Study 18 Complete; Studies 17 & 16 Remaining`)
+## Addendum Run 2 — Study 17: Conversation, language, metacognition, personality and philosophy
 
-- **Completed Studies (`16 / 18`):** `01–15` + `18` (all `.md` reports, `.json` summaries, and `.csv` source registries verified).
-- **Remaining Addendum Studies:** `17` (`17-conversation-language-metacognition-personality-philosophy`), `16` (`16-device-data-access-collection-ethics`), followed by updating `INDEX.md`, `CONFLICTS.md`, and `DECISIONS-DRAFT.md`.
+- **Status:** DONE
+- **Completed:** 2026-11-28
+- **Outputs:** `research/reports/17-conversation-language-metacognition-personality-philosophy.md`, `research/reports/17-conversation-language-metacognition-personality-philosophy.json`, `research/sources/17-sources.csv`
+- **Sources:** 70 consulted · 70 verified (`✓ verified`: 29 Grade A, 40 Grade B, 1 Grade C, 0 D/E = 98.6% Grade A/B) · 0 unverified
+- **Top 5 Findings:**
+  1. **Pragmatics & Question Syntax Separate Safe Inquiry from Interrogation:** Grounded in `Sacks, Schegloff & Jefferson (1974)`, `Heritage (2012)` (`K-` epistemic humility), `Brown & Levinson (1987)`, and `Matsumoto (1988)` (Asian relational face / Indian *maryada*), smooth inquiry uses single-clause `≤28w` concrete `What/How/Which/When` prompts (`Watkins 2008`), responsive 1-clause verbatim follow-ups (`Huang et al. 2017`), and escalating disclosure (`Aron et al. 1997`) while hard-banning `"Why"` questions (`Bolden & Robinson 2011`), leading presuppositions (`Loftus & Palmer 1974`), and RLHF sycophantic praise (`Sharma et al. 2024`).
+  2. **Linguistic Signals (`LIWC`) Are Too Noisy for Labels (`r = 0.10` for `I-talk`):** Multi-lab synthesis (`Tackman et al. 2019`, `N = 4,754`) proves first-person singular pronouns explain only `1%` of distress variance (`r = 0.10`), while absolutist words (`+50%–80%` in `Al-Mosaiwi & Johnstone 2018`) stay elevated in recovery—permitting silent safety/gentleness hints only and zero user-facing diagnostic labels.
+  3. **Code-Switching (`Hinglish / Tanglish`) Is Active Emotion Regulation (`Pavlenko 2012`; `Rudra et al. 2016`):** `L1` words carry heightened autonomic skin-conductance resonance while `L2` provides safe cognitive distance for painful disclosures (`Dewaele 2004`); Indian bilinguals systematically switch to Hindi/vernacular at peak negative emotion—requiring seamless bilingual input, code-switched safety lexicons, and preserved L1 concepts inside Bridges.
+  4. **Metacognitive Safeguards Defeat Confabulation (`Nisbett & Wilson 1977`) & False Eureka (`Laukkonen et al. 2020`):** Because artificial `"Aha!"` fluency inflates perceived truth for false claims and anxious adults show metacognitive underconfidence (`Rouault et al. 2018`), Spiral uses Solomon's-Paradox self-distancing (`Grossmann & Kross 2014`), SOKA observer prompts (`Vazire 2010`), and plain verbatim-anchored Day 5 cards (`Fits/Edit/Remove`).
+  5. **Hard No-Profiling Personality Policy + 6 Secularised Philosophical Question Families:** Standard Big Five surveys fail psychometrically across 23 LMICs including India (`Laajaj et al. 2019`, `N = 94,751`), MBTI/Enneagram lack taxonomic validity (`Stein & Swan 2019`; `Hook et al. 2021`), and LLM text-inferred traits leave `88%–94%` turn variance unexplained (`Peters & Matz 2024`). Instead, Spiral organises prompts into 6 secularised philosophical families (*Phenomenology/Setiya*, *Confucian/Care*, *Sara Ahmed De-Scripting*, *Jain Anekāntavāda*, *Stoic/Nussbaum Capabilities*, and *Ruth Chang Parity + L.A. Paul Transformative Tasting*) paired with a 6-language Vocabulary Firewall.
+- **Key Challenges to Part A:** Hard-ban `"Why"` questions, AI `"I feel/think"` persona verbs, and covert personality/coping-label storage; reframe `"Is this yours, or was it handed to you?"` using Confucian/Care/SDT 3-way commitment sorting (`stand behind / renegotiate / set down`); reinforce Phase-0 rename of `"Spiral"` (*spiraal/Spirale* = IUD in NL/DE; *bhanwar/suzhal* = whirlpool in HI/TA).
+
+---
+
+## Programme Completion Summary (`Studies 01–15 + Studies 18 & 17 Complete; Study 16 Remaining`)
+
+- **Completed Studies (`17 / 18`):** `01–15`, `18`, `17` (all `.md` reports, `.json` summaries, and `.csv` source registries verified).
+- **Remaining Addendum Study:** `16` (`16-device-data-access-collection-ethics`), followed by updating `INDEX.md`, `CONFLICTS.md`, and `DECISIONS-DRAFT.md`.

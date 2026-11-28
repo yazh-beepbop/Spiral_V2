@@ -1,0 +1,123 @@
+{
+  "study": "17",
+  "title": "Conversation, language, metacognition, personality and philosophy",
+  "decisions": [
+    {
+      "id": "17-D1",
+      "area": "Question syntax, conversational pragmatics, and output lints",
+      "recommendation": "Enforce 1 single-clause question per screen (<=28w Steady/Heavy; <=20w Overwhelmed) using concrete What/How/Which/When stems, K- epistemic humility, and max 1 neutral verbatim transition clause (<=12w); hard-ban standalone 'Why' questions, double-barrels, emotional presuppositions, first-person AI mental verbs ('I feel/think'), and evaluative praise via synchronous lints.",
+      "confidence": "high",
+      "refs": [1, 4, 5, 6, 7, 8, 9, 11, 12, 33, 34],
+      "alternative": "Permit unconstrained empathetic multi-sentence LLM turns, 'Why' exploratory questions, and affirming praise.",
+      "would_change_if": "Blinded user trials proved empathetic AI praise outperforms crisp non-evaluative Socratic inquiry on WVCC without inducing sycophancy or uncanny distrust."
+    },
+    {
+      "id": "17-D2",
+      "area": "Hybrid dialogic inquiry methodology",
+      "recommendation": "Synthesise Motivational Interviewing's zero-righting-reflex autonomy stance, Clean Language's non-contaminated exact-word metaphor mirroring, concrete Socratic exception-checking, and SFBT 0-10 scaling across an Aron-style escalating self-disclosure ramp.",
+      "confidence": "high",
+      "refs": [13, 14, 15, 16],
+      "alternative": "Rely exclusively on a single questioning school (e.g., pure Clean Language scripts or standard CBT thought worksheets).",
+      "would_change_if": "Controlled dismantling trials showed pure single-school scripts outperform hybrid inquiry on turning-point decisional conflict reduction."
+    },
+    {
+      "id": "17-D3",
+      "area": "Linguistic signals governance and self-distanced reflection",
+      "recommendation": "Restrict text signals (absolutist spikes + multilingual somatic/entrapment lexicons) strictly to silent pre-AI safety/gentleness routing; ignore first-person singular pronoun counts (r=0.10, 1% variance) and never display linguistic or diagnostic labels; embed one Solomon's-Paradox self-distanced prompt on Day 3-4.",
+      "confidence": "high",
+      "refs": [18, 19, 21, 22, 47],
+      "alternative": "Display LIWC-style sentiment, pronoun, or cognitive-distortion analytics to users.",
+      "would_change_if": "Never—turn-level function-word markers have >98% individual variance noise and risk iatrogenic self-labelling."
+    },
+    {
+      "id": "17-D4",
+      "area": "Multilingual code-switching and L1 emotion preservation",
+      "recommendation": "Explicitly invite bilingual code-switching (Hinglish, Tanglish, NL/DE + EN) on Day 1, disable false-error English spellcheck squiggles, evaluate code-switched L1 distress in the pre-AI safety classifier, and preserve user-introduced L1 emotion/role words untranslated inside Bridges.",
+      "confidence": "high",
+      "refs": [26, 27, 28, 36, 37, 38],
+      "alternative": "Require monolingual English input or auto-translate L1 words into approximate English equivalents.",
+      "would_change_if": "Bilingual user evaluations showed translated English equivalents outperform preserved L1 terms on resonance."
+    },
+    {
+      "id": "17-D5",
+      "area": "Metacognitive anti-confabulation and anti-Eureka-heuristic safeguards",
+      "recommendation": "Use concrete behavioural-trace, SOKA trusted-observer, and self-distanced questions instead of causal 'Why' introspection, and guard Day 5 syntheses against the Eureka Heuristic (Laukkonen 2020) via plain hedged cards anchored in verbatim quotes + Fits/Edit/Remove controls.",
+      "confidence": "high",
+      "refs": [41, 43, 44, 45, 46, 47, 51],
+      "alternative": "Write dramatic, poetic Day 5 syntheses designed to maximise immediate emotional 'Aha!' feelings without verbatim verification.",
+      "would_change_if": "Blinded Barnum decoy experiments showed unverified poetic prose carries zero false-truth endorsement inflation."
+    },
+    {
+      "id": "17-D6",
+      "area": "Hard No-Profiling Personality Policy",
+      "recommendation": "Never administer or infer Big Five, HEXACO, MBTI, or Enneagram personality types from user text (88%-94% unexplained turn variance + non-WEIRD distortion + GDPR Art. 22 risk); adapt strictly to explicit moment-by-moment user preferences (Short vs Standard mode; Gentle vs Stretch Bridge) and concrete 14-day behavioural experiments.",
+      "confidence": "high",
+      "refs": [53, 54, 55, 56, 57, 58, 59, 60],
+      "alternative": "Infer user personality traits silently from Day 1 answers to adapt tone, or sell personality-type badges.",
+      "would_change_if": "Never—covert psychological profiling and pseudoscientific typing violate Spiral's privacy-first and scientific-integrity charter."
+    },
+    {
+      "id": "17-D7",
+      "area": "Secularised 6-family philosophical question architecture and vocabulary firewall",
+      "recommendation": "Structure question banks across 6 secularised philosophical families (Phenomenological/Atelic, Confucian/Care Commitment Sorting, Ahmed De-Scripting, Jain Anekantavada, Stoic/Nussbaum Capabilities, Chang Parity + Paul Transformative Tasting) while banning Sanskrit caste-linked terms (svadharma/karma), NL/DE spiraal/Spirale (IUD), NL zorgtraject, and crisis/exam trigger words.",
+      "confidence": "high",
+      "refs": [61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+      "alternative": "Author generic coaching prompts without philosophical structure or cross-language semantic screening.",
+      "would_change_if": "Native-speaker audits in Stages 3-4 refined regional idiom choices for specific European or Indic UI tracks."
+    }
+  ],
+  "key_numbers": [
+    {"metric": "Speed-estimate inflation and false-memory doubling from a single leading verb ('smashed' vs 'hit/contacted')", "market": "US", "value": "40.8 vs 31.8 mph (+28%) | 32% vs 14% false glass memory", "range": "N=195 classic eyewitness wording experiments", "year": "1974", "type": "reported", "ref": 8},
+    {"metric": "Motivational Interviewing sustain-talk correlation with worse outcome vs change-talk benefit", "market": "global", "value": "r = 0.19 (sustain talk) | r = -0.16 (change talk)", "range": "k=37 process studies, N=5,844", "year": "2018", "type": "reported", "ref": 14},
+    {"metric": "Multi-lab correlation of first-person singular pronouns ('I-talk') with depression/negative emotionality", "market": "global", "value": "r = 0.10 (1% variance explained)", "range": "95% CI 0.07-0.13 across N=4,754 in 6 laboratories", "year": "2019", "type": "reported", "ref": 18},
+    {"metric": "Elevation of absolutist words in anxiety/depression and suicidal-ideation online forums", "market": "global", "value": "+50% anxiety/depression | +80% suicidal ideation", "range": "63 forums, >6,400 members; remains elevated in recovery", "year": "2018", "type": "reported", "ref": 19},
+    {"metric": "Meta-analytic link between negative emotion differentiation and reduced behavioural dysregulation", "market": "global", "value": "r = -0.17 to -0.27", "range": "k=44 studies, N=5,551 (~30%+ greater regulation in Barrett 2001)", "year": "2022", "type": "reported", "ref": 38},
+    {"metric": "Undetected swapped-choice rate ('choice blindness') with fluent post-hoc confabulation", "market": "EU", "value": ">74% undetected swaps", "range": "Classic decision-mismatch paradigm in Science", "year": "2005", "type": "reported", "ref": 45},
+    {"metric": "Non-WEIRD / LMIC Big Five survey reliability audit sample including India", "market": "global", "value": "N = 94,751 across 23 LMICs (alpha dropping to 0.35-0.50)", "range": "Severe factor distortion in face-to-face non-WEIRD surveys", "year": "2019", "type": "reported", "ref": 53},
+    {"metric": "Accuracy of supervised ML vs zero-shot LLM personality inference from user text", "market": "US", "value": "r = 0.35-0.43 (Park 2015 ML) | r = 0.25-0.33 (Peters 2024 LLM)", "range": "82%-94% individual variance unexplained on brief text", "year": "2015-2024", "type": "reported", "ref": 60}
+  ],
+  "assumptions_to_test": [
+    "Crisp neutral receipts (<=12w verbatim noun anchor, zero praise) earn >=75% higher trustworthiness and non-manipulation ratings than empathetic chatbot praise across IN, NL/UK, and US users.",
+    "Constraining the 20% adaptive AI slot to <=28 words + banned-cliche lints makes human-to-AI prompt hand-offs indistinguishable from human-authored questions (<=30% guess rate).",
+    "Preserving user-typed Hinglish, Tanglish, and Dutch emotion/role concepts untranslated inside English Bridges achieves >=85% user resonance.",
+    "Ruth Chang parity-authoring + L.A. Paul reversible-tasting prompts on Day 4-5 reduce decisional conflict (SURE-4/Clarity Anchor) significantly more than pros-and-cons prompts.",
+    "Secularised Anekantavada and Confucian/Care question families earn >=90% non-sectarian cultural-safety approval across Dalit, Muslim, Hindu, Christian, Sikh, queer, and atheist reviewers."
+  ],
+  "risks": [
+    {
+      "risk": "RLHF sycophancy validating hot-state destructive impulses, blame, or hopelessness.",
+      "severity": "critical",
+      "mitigation": "Enforce hard lexical bans on evaluative agreement/praise, require multi-angle Anekantavada curiosity and Day 4 Consider-the-Opposite/Premortem checks, and run fail-closed safety routing."
+    },
+    {
+      "risk": "Code-switched L1 distress (Hinglish/Tanglish) bypassing English-centric crisis screening.",
+      "severity": "critical",
+      "mitigation": "Maintain native + Romanised Hindi, Tamil, Dutch, and German crisis lexicons and run n>=600 adversarial multilingual probes per release."
+    },
+    {
+      "risk": "Poetic AI syntheses triggering the Eureka Heuristic + Barnum effect to make confabulated patterns feel true.",
+      "severity": "high",
+      "mitigation": "Use plain hedged prose anchored in verbatim user quotes with mandatory Fits / Edit / Remove verification and a >92% unedited-Fits sycophancy alert."
+    },
+    {
+      "risk": "Philosophical or cultural misapplication (caste svadharma essentialism, spiritual bypassing, or applying 'both sides' framing to abuse).",
+      "severity": "high",
+      "mitigation": "Keep UI 100% secular, ban Sanskrit duty terms, validate material constraints first, and hard-exempt abuse, coercion, and safety threats from multi-angle perspective prompts."
+    },
+    {
+      "risk": "Covert text-based personality profiling eroding trust and triggering GDPR Art. 22 / EU AI Act scrutiny.",
+      "severity": "high",
+      "mitigation": "Enforce a Hard No-Profiling Personality Policy—zero Big Five/MBTI/Enneagram scoring or storage anywhere in the stack."
+    },
+    {
+      "risk": "Cross-language semantic landmines (spiraal/Spirale = IUD in NL/DE; zorgtraject = clinical therapy in NL; thervu = exam in Tamil).",
+      "severity": "medium",
+      "mitigation": "Rename 'Spiral' in Phase 0 and enforce the multilingual Vocabulary Guide across all product and marketing copy."
+    }
+  ],
+  "open_questions": [
+    "What is the quantitative effect size of Clean Language metaphor-mirroring and Ruth Chang parity-authoring prompts vs standard Socratic prompts in digital RCT cohorts?",
+    "What turn-level code-switching patterns distinguish Tanglish, Kanglish, Benglish, and Marathi-English turning-point disclosures from Hinglish?",
+    "Do German 18-35 users prefer informal 'Du' or selectable 'Du/Sie' register in structured non-clinical self-inquiry (to be tested prior to Stage 3 DE launch)?"
+  ]
+}
